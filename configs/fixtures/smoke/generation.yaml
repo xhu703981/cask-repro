@@ -1,0 +1,6 @@
+model: google/gemini-2.5-flash
+temperature: 0
+max_tokens: null
+prompt_file: configs/prompts/generate.txt
+context_separator: "\n\n---\n\n"
+context_char_limit: null

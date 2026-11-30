@@ -1,6 +1,6 @@
-"""Synthetic check of the paper formula and the LLM stub.
+"""Synthetic check of the paper formula, the LLM stub, and the stubbed pipeline.
 
-The rows exist only in memory. The command writes the evidence file and nothing else.
+The formula rows exist only in memory. The pipeline writes under the evidence directory.
 """
 
 from __future__ import annotations
@@ -15,6 +15,7 @@ import numpy as np
 from cask.config import load_generation, load_method_config
 from cask.llm import StubClient
 from cask.method import all_pairs_mean_cosine, estimate_k, l2_normalize, soft_support, temperature_from_b
+from cask.paths import repo_root
 
 
 class _Guard:
@@ -122,9 +123,43 @@ def run_smoke(evidence: Path) -> int:
             raise RuntimeError("numerical floors were accepted")
         if payload["openai_imported"] or payload["network_connect_attempts"] or payload["stub_max_tokens"] is not None:
             raise RuntimeError(f"smoke boundary failed: {payload}")
+        from cask.pipeline import run_pipeline
+
+        pipeline_dir = evidence.parent / "pipeline"
+        if pipeline_dir.exists():
+            raise RuntimeError(f"refuse to reuse {pipeline_dir}")
+        code = run_pipeline(repo_root() / "configs" / "smoke_pipeline.yaml", dry_run=False, run_dir=pipeline_dir, replies=None)
+        if code != 0:
+            raise RuntimeError(f"smoke pipeline exited {code}")
+        if guard.attempts or "openai" in sys.modules:
+            raise RuntimeError("smoke pipeline touched the network boundary")
+        budgets = json.loads(
+            __import__("pandas").read_csv(pipeline_dir / "budgets.csv").to_json(orient="records")
+        )
+        payload["pipeline_queries"] = len(budgets)
+        payload["pipeline_k_hat"] = [row["K_hat"] for row in budgets]
+        payload["pipeline_k_eval"] = [row["K_eval"] for row in budgets]
+        payload["pipeline_pool"] = 5
+        payload["pipeline_k_hat_exceeds_pool"] = all(row["K_hat"] > 5 for row in budgets)
+        payload["pipeline_methods"] = sorted(key.removeprefix("K_") for key in budgets[0] if key.startswith("K_"))
+        payload["dynamicrag_weights_loaded"] = False
+        payload["ab_rag_backend"] = "smoke_fixture"
+        payload["network_connect_attempts"] = len(guard.attempts)
+        payload["openai_imported"] = "openai" in sys.modules
+        payload["files_written"] = [str(evidence), str(pipeline_dir)]
+        payload["does_not_prove"] = [
+            "The synthetic passages are not AP News, Podcast, or earnings calls.",
+            "Embeddings are a local stub. No model weights were downloaded.",
+            "No OpenRouter, Gemini, or reranker request was sent.",
+            "DynamicRAG weights were not loaded. The reply is the fixture string.",
+            "AB-RAG confidence was not computed. The fixture supplies smoke_selected_k.",
+            "Shipped CSVs in results/paper were not recomputed.",
+            "A K_hat above 350 only shows that the estimator itself did not apply the evaluation pool.",
+            "A pipeline K_hat above 5 only shows that the smoke pool is applied by executed_k, after the estimator.",
+        ]
         evidence.parent.mkdir(parents=True, exist_ok=True)
         evidence.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
-        print(json.dumps({k: payload[k] for k in ("k_hat", "k_hat_exceeds_350", "stub_calls", "network_connect_attempts", "openai_imported")}))
+        print(json.dumps({k: payload[k] for k in ("k_hat", "k_hat_exceeds_350", "pipeline_queries", "pipeline_k_hat", "network_connect_attempts", "openai_imported")}))
         print(f"wrote {evidence}")
         return 0
     finally:

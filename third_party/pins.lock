@@ -1,0 +1,30 @@
+# Checkout commits for baselines whose internals this repo does not reimplement.
+# scripts/fetch_third_party.sh clones these commits under third_party/checkouts/.
+# The TAA-k Python sources and DynamicRAG/inference.py are also vendored so a
+# machine without network can load the functions the paper runners called.
+# The working snapshot did not record the commit that was on disk. These are
+# the default-branch tips retrieved when this reproduction repo was built.
+
+taa-k:
+  url: https://github.com/37-ailab/TAA-k
+  commit: 69dff2557ca0eb4f098cc0f051401b87cfb2a807
+  date: 2026-06-15
+  license: MIT
+  files_called:
+    - reranker.py
+    - TAA-k.py
+    - surprise.py
+
+ab-rag:
+  url: https://github.com/AnshKamthan/adaptive-budgeted-rag
+  commit: ca197d0a518ae7da44f1d7c9aeb30475ff7a0068
+  date: 2026-07-21
+  license: MIT
+  entry: experiments/04_adaptive_loop.py
+
+dynamicrag:
+  url: https://github.com/GasolSun36/DynamicRAG
+  commit: be08b2a93bea37c7b1ae6b589348cde5ee8b5c1e
+  date: 2025-09-28
+  license: Apache-2.0
+  entry: inference.py

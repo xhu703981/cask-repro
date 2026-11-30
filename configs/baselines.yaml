@@ -1,14 +1,22 @@
-# Named comparison settings from the paper appendix. Archived scripts still
-# contain the same numbers inline. The estimator in src/cask does not read
-# this file.
+# Named comparison settings. The estimator in src/cask/method.py does not read
+# this file. k_clip is the clip in the archived adapters. Set it to null to
+# stop clipping. The paper removed that clip from the CASK estimator only.
+evaluation_pool: 350
 adaptive_k:
+  implementation: largest_gap_ignore_tail
   ignore_extreme: 0.0
   ignore_extreme_tail: 0.1
   retrieve_more: 5
   candidate_pool: full_corpus
+  k_min: 1
+  k_clip: 300
   paper: "Appendix. Largest gap inside the top 90 percent, then add 5."
 taa_k:
   candidate_pool: 350
+  min_topn: 0
+  window_step: 1
+  k_min: 1
+  k_clip: 300
   paper: "Appendix. Upstream knee and EVT defaults, on the dense top 350 because the full corpus saturates."
 surprise:
   p: 0.1
@@ -16,19 +24,56 @@ surprise:
   right_trim: 0.05
   min_noise_ratio: 0.30
   min_excess_count: 5
+  min_topn: 0
   candidate_pool: 350
+  k_min: 1
+  k_clip: 300
   paper: "Appendix. TrueSurpriseTruncation on the dense top 350."
 self_route:
   seed_k: 10
   escalate_k: 300
+  route_max_tokens: 512
+  route_max_context_chars: 120000
+  prompt_file: configs/prompts/self_route.txt
   paper: "Appendix. Seed context is the top 10. The token unanswerable escalates to K=300."
 fixed_k:
   - 10
   - 100
   - 300
+llm_k:
+  model: google/gemini-2.5-flash
+  temperature: 0
+  max_tokens: 16
+  prompt_file: configs/prompts/llm_k.txt
+  paper: "llm_k_baseline.py. The prompt asks for an integer from 1 to 350. max_tokens 16 is that script."
+ab_rag:
+  schedule: null
+  paper_schedule:
+    K0: 5
+    k_step: 5
+    T_max: 3
+  project_scale:
+    K0: 10
+    k_step: 50
+    T_max: 9
+    tau: 0.6
+    alpha: 0.7
+    beta: 0.05
+    gamma: 0.25
+    n_consistency: 3
+    k_clip: 300
+  paper: "Not a reported CASK baseline. Upstream CONFIG is the 5/10/15 schedule. The archived adapter used project_scale and stopped early."
+dynamicrag:
+  models:
+    - gasolsun/DynamicRAG-7B
+    - gasolsun/DynamicRAG-8B
+  selected_model: null
+  candidate_pool: 40
+  k_min: 1
+  k_clip: 300
+  paper: "Not a reported CASK baseline. The stub refused to load either checkpoint."
 hybrid_rrf:
   dense_weight: 0.80
   bm25_weight: 0.20
   rrf_constant: 60
   paper: "Appendix. 0.80 / (60 + dense rank) + 0.20 / (60 + BM25 rank)."
-evaluation_pool: 350

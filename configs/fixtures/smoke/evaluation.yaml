@@ -1,0 +1,22 @@
+seed: 20260929
+bootstrap_draws: 20
+relevant_label_min: 2
+judge_answer_char_limit: null
+judge_model: google/gemini-2.5-flash
+judge_temperature: 0
+judge_max_tokens: null
+judge_prompt_file: configs/prompts/judge_v2.txt
+criteria:
+  - comprehensiveness
+  - diversity
+  - empowerment
+  - relevance
+win_score:
+  adaptive: 1.0
+  TIE: 0.5
+  baseline: 0.0
+mixture_pi_local:
+  - 0.5
+analysis_dir: paper_analysis
+overwrite_shipped: false
+shipped_copy: []

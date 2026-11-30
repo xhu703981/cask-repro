@@ -1,0 +1,7 @@
+A retrieval system will rank passages from a document collection by relevance to a question, and a language model will then answer the question using the top-ranked passages.
+
+Collection: {desc}.
+
+Question: {question}
+
+How many of the top-ranked passages should be retrieved so that the answer is comprehensive without including unnecessary passages? Reply with a single integer between 1 and 350 and nothing else.

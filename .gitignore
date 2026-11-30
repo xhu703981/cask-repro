@@ -8,7 +8,7 @@ embeddings_*/
 caches/
 bge_m3_cache.json
 models/
-third_party/
+third_party/checkouts/
 tmp/
 output/
 results/runs/*

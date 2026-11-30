@@ -14,20 +14,37 @@ from cask.paths import repo_root
 def _doctor() -> int:
     root = repo_root()
     missing = []
-    for rel in ("src/cask/method.py", "configs/cask_method.yaml", "configs/corpora.yaml", "configs/generation.yaml"):
+    for rel in (
+        "src/cask/method.py",
+        "src/cask/pipeline.py",
+        "configs/cask_method.yaml",
+        "configs/corpora.yaml",
+        "configs/generation.yaml",
+        "configs/primary_pipeline.yaml",
+        "third_party/taa-k/surprise.py",
+        "third_party/taa-k/TAA-k.py",
+        "third_party/DynamicRAG/inference.py",
+    ):
         if not (root / rel).is_file():
             missing.append(rel)
     print(f"cask {__version__}")
     print(f"python {platform.python_version()}")
     print(f"repo {root}")
-    for name in ("numpy", "pandas", "scipy", "yaml"):
+    for name in ("numpy", "pandas", "scipy", "yaml", "rank_bm25"):
         try:
             module = __import__(name)
         except ImportError:
             print(f"import {name} MISSING")
             missing.append(name)
         else:
-            version = getattr(module, "__version__", "unknown")
+            version = getattr(module, "__version__", None)
+            if version is None:
+                try:
+                    version = __import__("importlib.metadata", fromlist=["version"]).version(
+                        "rank-bm25" if name == "rank_bm25" else name
+                    )
+                except __import__("importlib.metadata", fromlist=["PackageNotFoundError"]).PackageNotFoundError:
+                    version = "unknown"
             print(f"import {name} {version}")
     key = "set" if __import__("os").environ.get("OPENROUTER_API_KEY") else "unset"
     print(f"OPENROUTER_API_KEY {key}")
@@ -57,8 +74,25 @@ def main(argv: list[str] | None = None) -> int:
     estimate.add_argument("--output", type=Path)
     estimate.add_argument("--dry-run", action="store_true")
 
-    smoke = sub.add_parser("smoke", help="Run the paper formula on synthetic scores and a stub LLM.")
+    smoke = sub.add_parser("smoke", help="Run the formula check and the stubbed pipeline. No network.")
     smoke.add_argument("--evidence", required=True, type=Path)
+
+    pipeline = sub.add_parser("pipeline", help="Run every stage, or resolve them with --dry-run.")
+    pipeline.add_argument("--config", required=True, type=Path)
+    pipeline.add_argument("--dry-run", action="store_true")
+    pipeline.add_argument("--run-dir", type=Path)
+
+    for name, help_text in (
+        ("corpus", "Resolve passage tables, query packs, and sentence maps."),
+        ("embed", "Resolve embedding model ids, revisions, and matrix paths."),
+        ("retrieve", "Resolve the dense pool, reranker, hybrid fusion, and baselines."),
+        ("generate", "Resolve the generator, prompt, and context limit."),
+        ("evaluate", "Resolve judge settings and the shipped-table copy map."),
+    ):
+        stage = sub.add_parser(name, help=help_text)
+        stage.add_argument("--config", required=True, type=Path)
+        stage.add_argument("--dry-run", action="store_true")
+        stage.add_argument("--run-dir", type=Path)
 
     args = parser.parse_args(argv)
     if args.cmd == "doctor":
@@ -81,6 +115,10 @@ def main(argv: list[str] | None = None) -> int:
         from cask.smoke import run_smoke
 
         return run_smoke(args.evidence)
+    if args.cmd in {"pipeline", "corpus", "embed", "retrieve", "generate", "evaluate"}:
+        from cask.pipeline import run_stage
+
+        return run_stage(args.cmd, args.config, dry_run=args.dry_run, run_dir=args.run_dir)
     return 2
 
 

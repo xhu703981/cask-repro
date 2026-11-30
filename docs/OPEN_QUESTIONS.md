@@ -16,7 +16,33 @@
 
 8. Taguchi, Surprise, and TAA-k adapters still clip K to `[1, 300]` after selecting a pool. The paper text describes the gap rule, the top-350 pool for Surprise and TAA-k, and the removal of the 300 estimator cap. Should a rerun keep the 300 clip on those baselines?
 
-9. Surprise and TAA-k import `third_party/taa-k`, which is not in this snapshot. AB-RAG and DynamicRAG import checkouts that are also absent. Where should those trees live?
+9. Surprise and TAA-k are the pinned files in `third_party/taa-k`. DynamicRAG's prompt and id parser are `third_party/DynamicRAG/inference.py`. AB-RAG is fetched by `scripts/fetch_third_party.sh` into `third_party/checkouts/` and is not called until `ab_rag.schedule` is set. The snapshot did not record the checkout commit used for the paper tables. The pins are the commits named in `third_party/pins.lock`.
+
+14. The chunk producer for AP News and Podcast is not in the tree. `configs/corpora.yaml` sets their tokenizer to `unknown`, so the corpus stage does not rebuild chunks. `sentence_doc_map.json` has no writer in the tree. ECT-QA's recipe is `cl100k_base`, window 600, overlap 0, from the 2026-09-27 protocol. `ingest_mhrag_ect.py` is absent.
+
+15. The TAA-k pin is commit `69dff2557ca0eb4f098cc0f051401b87cfb2a807` on the default branch at the time of this checkout. It is not a commit recorded next to the paper tables.
+
+16. `configs/baselines.yaml` leaves `dynamicrag.selected_model` null. A real run raises until it is `gasolsun/DynamicRAG-7B` or `gasolsun/DynamicRAG-8B`. The pipeline builds the vendored prompt and parses bracketed ids. It does not load the weights.
+
+17. `ab_rag.schedule` is null. The paper config records both the upstream schedule and the archived project-scale schedule and does not choose. Even after a schedule is set, `ab_rag_k` raises until something calls the checkout's own loop. Confidence is not reimplemented. The smoke fixture sets `smoke_selected_k` so the stub chain has a number. That key is not in the paper config.
+
+18. K is computed from full-corpus dense cosine, then the reranked list is sliced to K. `k_scores: dense_full_corpus` and `context_order: reranked_pool` record that. Confirm the paper run should not recompute K on reranker scores.
+
+19. `configs/generation.yaml` leaves `max_tokens` null. The pipeline reads `configs/generation_script.yaml`, where `max_tokens` is 8192, the separator is the runner's join, and `context_char_limit` is 3800000. Which file should a paper rerun use?
+
+20. The reranker `max_length` 8192 in `configs/primary_pipeline.yaml` is the library default the old script left unset. Self-route uses `route_max_context_chars` 120000 and `route_max_tokens` 512 from the adapter runner. LLM-K uses `max_tokens` 16.
+
+21. `hybrid_no_reranker_full.py` did not pin rank-bm25. `requirements.txt` now pins `rank-bm25==0.2.2`.
+
+22. `e5-large-v2` and `jina-v2-base-en` are in the old embedding script's model dict. They are not in `configs/embeddings.yaml`. Jina stays out per the experiment decision. Confirm e5 stays out as well.
+
+23. The old embedding loader called `torch.cuda.set_per_process_memory_fraction(0.7)`. That machine cap is not in `src/cask`. CUDA half precision is. See item 24.
+
+24. The GTE v1.5 loader in `src/cask/embed.py` rebuilds the RoPE buffers the way `embedding_swap_k_selection.py` does, then moves the model to CUDA and casts it to half precision when CUDA is available. The old call `torch.cuda.set_per_process_memory_fraction(0.7)` is still omitted. That was a machine cap.
+
+25. The evaluate stage writes `retrieval_summary.csv`. The shipped directory `results/paper/02_retrieval_metrics/` contains `ir_f1_significance.csv`, `k_oracle_alignment.csv`, `paired_f1_deltas.csv`, and `summary.csv`. `overwrite_shipped` is false, so a run does not replace them. Whether the new columns match those files is open.
+
+26. Adaptive-k in `src/cask/baselines.py` is the largest-gap rule from `archive/legacy_scripts/compute_taguchi_k.py`. The vendored `Adaptive-k.py` uses `_maxdiff_topn`, which has no tail ignore and no `retrieve_more`. The pipeline uses the local rule. Confirm that is the paper baseline.
 
 10. Hosting for the files in `_FULL_FILE_MANIFEST.tsv` is undecided. Options are in `ARTIFACTS.md`.
 

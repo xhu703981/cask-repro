@@ -1,0 +1,10 @@
+# Values the GTE answer runners passed to the chat API.
+# configs/generation.yaml is the manuscript reading: temperature 0 and no
+# stated output cap. This file is the script reading. The pipeline names it.
+model: google/gemini-2.5-flash
+temperature: 0
+max_tokens: 8192
+prompt_file: configs/prompts/generate.txt
+route_env: OPENROUTER_API_KEY
+context_separator: "\n\n---\n\n"
+context_char_limit: 3800000

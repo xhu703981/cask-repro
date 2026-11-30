@@ -1,0 +1,30 @@
+corpora:
+  - id: synthetic
+    chunks: 8
+    documents: 2
+    units: configs/fixtures/smoke/units.json
+    description: "eight synthetic passages in two documents"
+qtypes:
+  - data_local
+  - activity_global
+units:
+  format: json
+  columns:
+    text: text
+    document_id: document_id
+    n_tokens: n_tokens
+queries:
+  root: configs/fixtures/smoke
+  pattern: "{root}/{corpus}/queries/{qtype}.json"
+  id_field: id
+  text_field: text
+sentence_doc_map:
+  synthetic: configs/fixtures/smoke/sentence_doc_map.json
+chunk_recipe:
+  synthetic:
+    tokenizer: unknown
+    window_tokens: 600
+    overlap_tokens: 0
+    short_tail_tokens: null
+    short_tail_policy: null
+    source: "In-memory fixture. Not a paper corpus."

@@ -1,6 +1,6 @@
 # Feature map
 
-Each file is one paper stage. The cheap drive is `python -m cask plan --dry-run`, plus `python -m cask smoke` for the formula.
+Each file is one paper stage or one pipeline stage. The cheap drive is `python -m cask plan --dry-run`, `python -m cask pipeline --config configs/primary_pipeline.yaml --dry-run`, and `python -m cask smoke`.
 
 - [00_paper_formula](00_paper_formula.md)
 - [00_published_budgets](00_published_budgets.md)
@@ -22,3 +22,9 @@ Each file is one paper stage. The cheap drive is `python -m cask plan --dry-run`
 - [16_subcorpus](16_subcorpus.md)
 - [17_nfcorpus](17_nfcorpus.md)
 - [paper_formula_smoke](paper_formula_smoke.md)
+- [stage_corpus](stage_corpus.md)
+- [stage_embed](stage_embed.md)
+- [stage_retrieve](stage_retrieve.md)
+- [stage_generate](stage_generate.md)
+- [stage_evaluate](stage_evaluate.md)
+- [stage_pipeline](stage_pipeline.md)

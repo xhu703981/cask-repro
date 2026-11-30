@@ -1,0 +1,12 @@
+primary: gte-large-en-v1.5
+backend: stub
+dimension: 8
+shared_component: 0.85
+models:
+  gte-large-en-v1.5:
+    hf_id: Alibaba-NLP/gte-large-en-v1.5
+    revision: 104333d6af6f97649377c2afbde10a7704870c7b
+    query_prefix: ""
+    doc_prefix: ""
+    output_dir: embeddings_stub
+    max_seq_length: 8192

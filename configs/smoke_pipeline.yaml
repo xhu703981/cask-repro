@@ -1,0 +1,45 @@
+# Tiny end-to-end fixture. Embeddings are hashed. The LLM replies are the
+# strings below. No checkpoint is loaded.
+stages:
+  - corpus
+  - embed
+  - retrieve
+  - estimate
+  - generate
+  - evaluate
+run_dir: null
+corpora: configs/fixtures/smoke/corpora.yaml
+embeddings: configs/fixtures/smoke/embeddings.yaml
+baselines: configs/fixtures/smoke/baselines.yaml
+generation: configs/fixtures/smoke/generation.yaml
+evaluation: configs/fixtures/smoke/evaluation.yaml
+estimate: configs/experiments/00_paper_formula.yaml
+method: configs/cask_method.yaml
+k_scores: dense_full_corpus
+context_order: reranked_pool
+embed_under_run_dir: true
+rerank_cache_under_run_dir: true
+analysis_under_run_dir: true
+labels: configs/fixtures/smoke/labels.json
+labels_format: json
+replies:
+  generate: stub-answer
+  self_route: stub-answer
+  llm_k: "4"
+  dynamicrag: "[1], [2]"
+  judge: '{"comprehensiveness":{"reason":"same","winner":"TIE"},"diversity":{"reason":"same","winner":"TIE"},"empowerment":{"reason":"same","winner":"TIE"},"relevance":{"reason":"same","winner":"TIE"}}'
+  judge_reverse: '{"comprehensiveness":{"reason":"same","winner":"A"},"diversity":{"reason":"same","winner":"B"},"empowerment":{"reason":"same","winner":"TIE"},"relevance":{"reason":"same","winner":"TIE"}}'
+retrieve:
+  dense_candidate_pool: 5
+  reranker: BAAI/bge-reranker-v2-m3
+  reranker_max_length: 8192
+  reranker_batch: 4
+  reranker_backend: stub
+  rerank_cache: rerank.json
+  hybrid:
+    dense_weight: 0.80
+    bm25_weight: 0.20
+    rrf_constant: 60
+    token_pattern: "[A-Za-z0-9]+"
+    rank_origin: 1
+    tie_break: dense_rank

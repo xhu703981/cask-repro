@@ -13,7 +13,7 @@ python3 -m venv .venv
 .venv/bin/python -m cask doctor
 ```
 
-`requirements.txt` pins numpy, pandas, PyYAML, and scipy. Copy `.env.example` to the environment only when you intend to run an archived script that calls a model. The commands below do not read the key.
+`requirements.txt` pins numpy, pandas, PyYAML, scipy, and rank-bm25. A real embedding or reranker run also needs `sentence_transformers`, which is not pinned here. Copy `.env.example` to the environment only when you intend to call a model. The commands below do not read the key.
 
 ## Commands
 
@@ -24,8 +24,15 @@ python3 -m venv .venv
 | `python -m cask show --experiment 00_published_budgets` | Prints row counts for one shipped directory. |
 | `python -m cask estimate --config configs/experiments/00_paper_formula.yaml --dry-run` | Resolves the paper formula and the embedding paths. Writes nothing. |
 | `python -m cask estimate --config configs/experiments/00_paper_formula.yaml --output results/runs/00_paper_formula.csv` | Computes K-hat when the embedding files exist. Refuses to write into `results/paper`. |
-| `python -m cask smoke --evidence docs/verification/smoke_evidence.json` | Runs the formula on synthetic scores and a stub LLM client. |
-| `make test` | Runs `tests/test_cask.py`. |
+| `python -m cask pipeline --config configs/primary_pipeline.yaml --dry-run` | Resolves every stage, path, and model id. Writes nothing. |
+| `python -m cask corpus --config configs/primary_pipeline.yaml --dry-run` | Resolves passage tables, query packs, and sentence maps. |
+| `python -m cask embed --config configs/primary_pipeline.yaml --dry-run` | Resolves the four embedding models and their matrix paths. |
+| `python -m cask retrieve --config configs/primary_pipeline.yaml --dry-run` | Resolves the dense pool, the reranker, hybrid fusion, and the baselines. |
+| `python -m cask generate --config configs/primary_pipeline.yaml --dry-run` | Resolves the generator, the prompt, and the context limit. |
+| `python -m cask evaluate --config configs/primary_pipeline.yaml --dry-run` | Resolves the judge settings and the shipped-table copy map. |
+| `python -m cask smoke --evidence docs/verification/smoke_evidence.json` | Runs the formula on synthetic scores and the full chain on eight stubbed passages. |
+| `make pipeline` | Runs the primary pipeline dry-run. |
+| `make test` | Runs the unit tests. |
 | `scripts/verify_cask.sh` | Installs the env and runs the checks in `.cursor/skills/verify-cask/SKILL.md`. |
 
 `scripts/run_pipeline.py` forwards arguments to the same CLI. With no arguments it prints the plan.
@@ -44,15 +51,16 @@ The 350-candidate pool is an execution limit in those experiment files. It is no
 ## Layout
 
 ```
-src/cask/                 estimator, CLI, stub LLM client
-configs/                  method, corpora, generation, baselines, one YAML per paper stage
-configs/prompts/          generation prompt from the 2026-09-27 protocol
+src/cask/                 corpus, embed, retrieve, baselines, estimator, generate, evaluate, pipeline
+configs/                  one YAML per stage, plus primary_pipeline.yaml and the smoke fixture
+configs/prompts/          generation, self-route, LLM-K, and judge prompts
+third_party/              pinned TAA-k, Surprise, and DynamicRAG sources. AB-RAG is fetched, not vendored
 paper_cask/               manuscript, bibliography, figures
 results/paper/            shipped CSV and JSON tables
-results/runs/             outputs of a fresh estimate. gitignored except .gitkeep
+results/runs/             outputs of a fresh run. gitignored except .gitkeep
 benchmarkqed/             AutoQ question packs and older eval dumps
 data/                     small maps that were in the snapshot. See data/README.md
-archive/legacy_scripts/   original runners
+archive/legacy_scripts/   original runners, kept as history. src/cask does not import them
 archive/residual_k3/      residual-k3 budgets, IR table, protocol notes
 archive/paper_drafts/     early markdown drafts
 docs/                     result map, cap audit, open questions, verification log
@@ -64,8 +72,8 @@ docs/                     result map, cap audit, open questions, verification lo
 
 ## Verification
 
-`.cursor/skills/verify-cask/SKILL.md` is the check. A passing run shows the synthetic K-hat is above 350, the stub client is used, and no socket connect is attempted. It does not regenerate the paper tables. The log from the run that built this tree is `docs/verification/command_log.txt`.
+`.cursor/skills/verify-cask/SKILL.md` is the check. A passing run shows the synthetic K-hat is above 350, the stubbed eight-passage chain finishes with K-hat above its pool of 5, and no socket connect is attempted. It does not regenerate the paper tables and it does not download model weights. The log from the run that built this tree is `docs/verification/command_log.txt`.
 
 ## Caps
 
-`docs/CAPS_AUDIT.md` lists defaults and caps found in the tree. The estimator keeps `max(1, ceil(...))` because that is the paper formula. Pool sizes, fixed-K baselines, and the self-route values 10 and 300 are named in `configs/baselines.yaml` and `configs/primary_pipeline.yaml`. Archived scripts still contain 300-clips, `max_tokens=8192`, and a 12000-character judge cut. Those need a decision before a rerun should drop them. Questions for the author are in `docs/OPEN_QUESTIONS.md`.
+`docs/CAPS_AUDIT.md` lists defaults and caps found in the tree. The estimator keeps `max(1, ceil(...))` because that is the paper formula. Pool sizes, fixed-K baselines, the self-route values 10 and 300, the runner's `max_tokens` 8192, and the judge character limit are named in config. Floors inside `third_party/` belong to the pinned sources. Archived scripts still contain the same literals. Questions for the author are in `docs/OPEN_QUESTIONS.md`.

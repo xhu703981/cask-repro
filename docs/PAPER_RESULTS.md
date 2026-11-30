@@ -1,6 +1,8 @@
 # Paper result map
 
-Regenerate with `python -m cask plan --dry-run`. That command also prints whether each input file is in the clone.
+The full chain is `python -m cask pipeline --config configs/primary_pipeline.yaml`. `--dry-run` resolves every stage. A real run writes under `results/runs/primary` and, because `overwrite_shipped` is false, leaves `results/paper/` as shipped. The historical commands below are the scripts that produced those shipped files. `src/cask` does not import them.
+
+Regenerate the map with `python -m cask plan --dry-run`. That command also prints whether each input file is in the clone.
 
 | Id | Shipped directory | Command | API if the historical script is run |
 |---|---|---|---|
