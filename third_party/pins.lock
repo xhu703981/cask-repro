@@ -1,0 +1,28 @@
+# Checkout commits for the code the paper runs.
+
+# TAA-k and Surprise: github.com/37-ailab/TAA-k
+# The author's local HEAD in work_git_heads.tsv is this commit.
+# The parent checkout's TAA-k.py matches this tree after newline normalization.
+# No content patch.
+taa-k:
+  url: https://github.com/37-ailab/TAA-k
+  commit: 69dff2557ca0eb4f098cc0f051401b87cfb2a807
+  date: 2026-06-15
+  license: MIT
+  files_called:
+    - reranker.py
+    - TAA-k.py
+    - surprise.py
+
+# Adaptive-k: github.com/megagonlabs/adaptive-k-retrieval
+# work_git_heads.tsv records this commit. The parent zip did not include the
+# tree, so retriever.py is the upstream file at this commit and there is no
+# local patch. The pipeline runs the numpy form of find_threshold_largest_gap
+# and retrieve_more. See third_party/adaptive-k-retrieval/NOTE.md.
+adaptive-k:
+  url: https://github.com/megagonlabs/adaptive-k-retrieval
+  commit: fc86f12d7786cc68e7bd21885457c06e07c7a38c
+  date: 2025-09-15
+  license: BSD-3-Clause
+  files_called:
+    - adaptive-k-retrieval/retriever.py

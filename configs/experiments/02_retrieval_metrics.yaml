@@ -1,0 +1,12 @@
+id: 02_retrieval_metrics
+title: Retrieval F1
+kind: historical
+api: false
+command: python archive/legacy_scripts/cask_ablation.py
+shipped_dir: results/paper/02_retrieval_metrics
+historical_script: archive/legacy_scripts/cask_ablation.py
+note: No script writes results/paper/02_retrieval_metrics/summary.csv by that path. cask_ablation.py reads the top-500 annotation jsonl under results/gte_mainline and the rerank cache.
+inputs:
+  - results/gte_mainline/relevance_annotations/full_top500_remaining/annotations.jsonl
+  - caches/bge_m3_rerank_gte_top350.json
+  - results/paper/07_per_query/retrieval_oracle_per_query.csv

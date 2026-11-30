@@ -1,0 +1,10 @@
+id: 05_traffic_mixture
+title: Traffic mixture
+kind: historical
+api: false
+command: python archive/legacy_scripts/paper_significance_and_mixture.py
+shipped_dir: results/paper/05_traffic_mixture
+historical_script: archive/legacy_scripts/paper_significance_and_mixture.py
+note: Same offline script. Mixture weights are 0.2, 0.5, and 0.8 local share inside that script. They are analysis settings, not CASK parameters.
+inputs:
+  - results/gte_mainline/full_common_component_vs_surprise/per_query.csv

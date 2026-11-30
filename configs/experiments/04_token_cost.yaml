@@ -1,0 +1,11 @@
+id: 04_token_cost
+title: Token cost
+kind: historical
+api: false
+command: python archive/legacy_scripts/paper_significance_and_mixture.py
+shipped_dir: results/paper/04_token_cost
+historical_script: archive/legacy_scripts/paper_significance_and_mixture.py
+note: Same offline script as answer quality. It writes token_significance.csv under results/gte_mainline/paper_analysis/, not under results/paper/04_token_cost.
+inputs:
+  - results/gte_mainline/full_common_component_vs_surprise/per_query.csv
+  - results/gte_mainline/common_component_vs_fixed_300/per_query.csv

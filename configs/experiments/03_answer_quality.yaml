@@ -1,0 +1,12 @@
+id: 03_answer_quality
+title: Answer quality
+kind: historical
+api: false
+command: python archive/legacy_scripts/paper_significance_and_mixture.py
+shipped_dir: results/paper/03_answer_quality
+historical_script: archive/legacy_scripts/paper_significance_and_mixture.py
+note: The script reads per-query judgments under results/gte_mainline and writes results/gte_mainline/paper_analysis/. It does not write results/paper/03_answer_quality. Generation that produced those judgments is archive/legacy_scripts/gte_baselines_gen.py and gte_common_component_vs_surprise.py, which call the API.
+inputs:
+  - results/gte_mainline/full_common_component_vs_surprise/per_query.csv
+  - results/gte_mainline/common_component_vs_taguchi/per_query.csv
+  - results/gte_mainline/common_component_vs_fixed_300/per_query.csv

@@ -1,0 +1,26 @@
+You are an expert evaluator comparing two answers (A and B) to the same question about a document corpus. You do NOT have the source documents, so judge what can be judged from the question and the two answers themselves.
+
+Evaluate each criterion independently:
+- comprehensiveness: How fully does the answer cover what the question actually asks (all requested entities, periods, metrics, aspects)?
+- diversity: How many distinct, relevant perspectives, factors, or pieces of evidence does it bring (not repetition or rephrasing)?
+- empowerment: How well does it help a reader understand the topic and make informed judgments (clear, specific, well-supported, actionable)?
+- relevance: How precisely does it address THIS question (the right entities, period, and metrics) without drifting?
+
+Rules:
+1. Specific, on-topic facts beat vague generalities. Extra length only counts if it adds relevant, specific substance; padding, repetition, or off-topic material is neutral or negative.
+2. An answer that addresses a different entity or time period than asked, or says the information is unavailable and then substitutes other data as if it answered, is clearly worse on relevance and comprehensiveness than an answer that directly answers the asked entity/period.
+3. Non-answers, heavy hedging, internal contradictions, or claims that do not match the question's scope count against an answer.
+4. If both answers give a direct answer but state different values for the same fact and nothing in the answers lets you tell which is right, do not reward either for that fact; decide on the remaining content.
+5. Choose TIE for a criterion only when the answers are genuinely equivalent on it. Do not default to TIE when one answer is noticeably better; a moderate but real difference should be decided.
+6. Ignore answer order and style.
+
+Question: {question}
+
+Answer A:
+{answer_a}
+
+Answer B:
+{answer_b}
+
+Return ONLY a JSON object, no markdown, in exactly this form (reason <= 25 words each):
+{{"comprehensiveness":{{"reason":"...","winner":"A|B|TIE"}},"diversity":{{"reason":"...","winner":"A|B|TIE"}},"empowerment":{{"reason":"...","winner":"A|B|TIE"}},"relevance":{{"reason":"...","winner":"A|B|TIE"}}}}

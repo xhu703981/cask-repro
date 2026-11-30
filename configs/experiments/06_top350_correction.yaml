@@ -1,0 +1,10 @@
+id: 06_top350_correction
+title: Top-350 correction audit
+kind: historical
+api: false
+command: python -m cask show --experiment 06_top350_correction
+shipped_dir: results/paper/06_top350_correction
+historical_script: 
+note: No script in this tree writes the before/after tables. The folder records removal of an earlier cap at 300. The new estimator does not have that cap.
+inputs:
+  - results/paper/06_top350_correction/affected_queries.csv

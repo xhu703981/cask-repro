@@ -1,0 +1,846 @@
+=== doctor ===
+cask 0.1.0
+python 3.12.3
+repo /workspace
+import numpy 2.2.6
+import pandas 2.2.3
+import scipy 1.15.3
+import yaml 6.0.2
+import rank_bm25 0.2.2
+OPENROUTER_API_KEY unset
+network_calls: no
+doctor ok
+=== unittest ===
+test_dry_run_writes_nothing_and_strict_estimate_exits_2 (test_cask.CliTests.test_dry_run_writes_nothing_and_strict_estimate_exits_2) ... ok
+test_plan_lists_experiments_without_writing (test_cask.CliTests.test_plan_lists_experiments_without_writing) ... ok
+test_show_reads_shipped_budgets (test_cask.CliTests.test_show_reads_shipped_budgets) ... ok
+test_smoke_blocks_network_and_restores_sockets (test_cask.CliTests.test_smoke_blocks_network_and_restores_sockets) ... ok
+test_b_matches_the_pair_average (test_cask.MethodTests.test_b_matches_the_pair_average) ... ok
+test_baselines_are_explicit (test_cask.MethodTests.test_baselines_are_explicit) ... ok
+test_estimate_k_has_no_pool_argument (test_cask.MethodTests.test_estimate_k_has_no_pool_argument) ... ok
+test_method_yaml_has_no_caps (test_cask.MethodTests.test_method_yaml_has_no_caps) ... ok
+test_method_yaml_rejects_a_pool (test_cask.MethodTests.test_method_yaml_rejects_a_pool) ... ok
+test_size_rescale_needs_an_explicit_n_ref (test_cask.MethodTests.test_size_rescale_needs_an_explicit_n_ref) ... ok
+test_soft_support_and_k_hat_match_the_formula (test_cask.MethodTests.test_soft_support_and_k_hat_match_the_formula) ... ok
+test_wide_support_is_not_cut_at_350 (test_cask.MethodTests.test_wide_support_is_not_cut_at_350) ... ok
+test_zero_sigma_and_zero_row_raise (test_cask.MethodTests.test_zero_sigma_and_zero_row_raise) ... ok
+test_ect_chunker_merges_or_drops_the_short_tail (test_pipeline.PipelineTests.test_ect_chunker_merges_or_drops_the_short_tail) ... ok
+test_hybrid_ranks_are_one_based (test_pipeline.PipelineTests.test_hybrid_ranks_are_one_based) ... ok
+test_largest_gap_uses_the_config (test_pipeline.PipelineTests.test_largest_gap_uses_the_config) ... ok
+test_missing_primary_inputs_exit_2 (test_pipeline.PipelineTests.test_missing_primary_inputs_exit_2) ... ok
+test_primary_dry_run_names_every_stage_and_model (test_pipeline.PipelineTests.test_primary_dry_run_names_every_stage_and_model) ... ok
+test_retrieval_passages_are_not_the_autoq_cut (test_pipeline.PipelineTests.test_retrieval_passages_are_not_the_autoq_cut) ... ok
+test_smoke_pipeline_resumes (test_pipeline.PipelineTests.test_smoke_pipeline_resumes) ... ok
+test_sources_do_not_import_archive (test_pipeline.PipelineTests.test_sources_do_not_import_archive) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.572s
+
+OK
+queries: 2
+matrices_written: 3
+analysis: /tmp/tmpgmo0bmfj/run/paper_analysis
+network_calls: no
+=== smoke ===
+queries: 2
+matrices_written: 3
+analysis: /tmp/cask-verify-TJqp/pipeline/paper_analysis
+network_calls: no
+{"k_hat": 560, "k_hat_exceeds_350": true, "pipeline_queries": 2, "pipeline_k_hat": [19, 19], "network_connect_attempts": 0, "openai_imported": false}
+wrote /tmp/cask-verify-TJqp/smoke_evidence.json
+=== pipeline dry-run ===
+pipeline
+config: configs/primary_pipeline.yaml
+run_dir: results/runs/primary
+stages: corpus, embed, retrieve, estimate, generate, evaluate
+k_scores: dense_full_corpus
+context_order: reranked_pool
+estimate: 00_paper_formula formula=khat
+method: khat b=all_pairs
+stage: corpus
+network_calls: no
+units_format: parquet
+units ap_news: MISSING data/ap_news/text_units.parquet
+recipe ap_news: producer=graph_rag_distribution tokenizer=null window_tokens=600 overlap_tokens=100 rebuild=no
+upstream ap_news: Obtain data/ap_news/text_units.parquet from the GraphRAG / BenchmarkQED distribution. This stage reads that file.
+units podcast: MISSING data/podcast/text_units.parquet
+recipe podcast: producer=graph_rag_distribution tokenizer=null window_tokens=600 overlap_tokens=100 rebuild=no
+upstream podcast: Obtain data/podcast/text_units.parquet from the GraphRAG / BenchmarkQED distribution. This stage reads that file.
+autoq_not_passages podcast: tokenizer=o200k_base window_tokens=600 overlap_tokens=100 applies_to=question_generation role=diagnostic
+units ect_qa: MISSING data/ect_qa/text_units.parquet
+recipe ect_qa: producer=ingest_mhrag_ect tokenizer=cl100k_base window_tokens=600 overlap_tokens=0 rebuild=yes
+upstream ect_qa: Build data/ect_qa/text_units.parquet with tiktoken cl100k_base, window 600, no overlap, tails under 100 tokens merged when the merge still fits. Parent script ingest_mhrag_ect.py lines 14-16, 23-50, and 151. chunk_text in src/cask/corpus.py follows that function. The raw transcripts are not in this clone.
+autoq_not_passages ect_qa: tokenizer=o200k_base window_tokens=600 overlap_tokens=100 applies_to=question_generation role=main_queries
+queries: benchmarkqed id_field=id text_field=text
+queries ap_news data_local: present benchmarkqed/ap_news/queries/data_local.json
+queries ap_news activity_local: present benchmarkqed/ap_news/queries/activity_local.json
+queries ap_news data_global: present benchmarkqed/ap_news/queries/data_global.json
+queries ap_news activity_global: present benchmarkqed/ap_news/queries/activity_global.json
+queries podcast data_local: present benchmarkqed/podcast/queries/data_local.json
+queries podcast activity_local: present benchmarkqed/podcast/queries/activity_local.json
+queries podcast data_global: present benchmarkqed/podcast/queries/data_global.json
+queries podcast activity_global: present benchmarkqed/podcast/queries/activity_global.json
+queries ect_qa data_local: present benchmarkqed/ect_qa/queries/data_local.json
+queries ect_qa activity_local: present benchmarkqed/ect_qa/queries/activity_local.json
+queries ect_qa data_global: present benchmarkqed/ect_qa/queries/data_global.json
+queries ect_qa activity_global: present benchmarkqed/ect_qa/queries/activity_global.json
+sentence_doc_map ap_news: present rows=51260 data/ap_news/sentence_doc_map.json
+sentence_doc_map podcast: present rows=37753 data/podcast/sentence_doc_map.json
+sentence_doc_map ect_qa: not in the snapshot
+files_written: none
+stage: embed
+backend: sentence_transformers
+network_calls: no
+model gte-large-en-v1.5: hf_id=Alibaba-NLP/gte-large-en-v1.5 revision=104333d6af6f97649377c2afbde10a7704870c7b max_seq_length=8192 query_prefix='' doc_prefix=''
+  MISSING  embeddings_gte-large-en-v1.5/ap_news_doc_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/ap_news_data_local_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/ap_news_activity_local_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/ap_news_data_global_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/ap_news_activity_global_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/podcast_doc_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/podcast_data_local_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/podcast_activity_local_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/podcast_data_global_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/podcast_activity_global_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/ect_qa_doc_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/ect_qa_data_local_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/ect_qa_activity_local_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/ect_qa_data_global_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/ect_qa_activity_global_q_emb.npy
+model bge-m3: hf_id=BAAI/bge-m3 revision=5617a9f61b028005a4858fdac845db406aefb181 max_seq_length=8192 query_prefix='' doc_prefix=''
+  MISSING  embeddings_bge-m3/ap_news_doc_emb.npy
+  MISSING  embeddings_bge-m3/ap_news_data_local_q_emb.npy
+  MISSING  embeddings_bge-m3/ap_news_activity_local_q_emb.npy
+  MISSING  embeddings_bge-m3/ap_news_data_global_q_emb.npy
+  MISSING  embeddings_bge-m3/ap_news_activity_global_q_emb.npy
+  MISSING  embeddings_bge-m3/podcast_doc_emb.npy
+  MISSING  embeddings_bge-m3/podcast_data_local_q_emb.npy
+  MISSING  embeddings_bge-m3/podcast_activity_local_q_emb.npy
+  MISSING  embeddings_bge-m3/podcast_data_global_q_emb.npy
+  MISSING  embeddings_bge-m3/podcast_activity_global_q_emb.npy
+  MISSING  embeddings_bge-m3/ect_qa_doc_emb.npy
+  MISSING  embeddings_bge-m3/ect_qa_data_local_q_emb.npy
+  MISSING  embeddings_bge-m3/ect_qa_activity_local_q_emb.npy
+  MISSING  embeddings_bge-m3/ect_qa_data_global_q_emb.npy
+  MISSING  embeddings_bge-m3/ect_qa_activity_global_q_emb.npy
+model gte-multilingual-base: hf_id=Alibaba-NLP/gte-multilingual-base revision=9bbca17d9273fd0d03d5725c7a4b0f6b45142062 max_seq_length=8192 query_prefix='' doc_prefix=''
+  MISSING  embeddings_gte-multilingual-base/ap_news_doc_emb.npy
+  MISSING  embeddings_gte-multilingual-base/ap_news_data_local_q_emb.npy
+  MISSING  embeddings_gte-multilingual-base/ap_news_activity_local_q_emb.npy
+  MISSING  embeddings_gte-multilingual-base/ap_news_data_global_q_emb.npy
+  MISSING  embeddings_gte-multilingual-base/ap_news_activity_global_q_emb.npy
+  MISSING  embeddings_gte-multilingual-base/podcast_doc_emb.npy
+  MISSING  embeddings_gte-multilingual-base/podcast_data_local_q_emb.npy
+  MISSING  embeddings_gte-multilingual-base/podcast_activity_local_q_emb.npy
+  MISSING  embeddings_gte-multilingual-base/podcast_data_global_q_emb.npy
+  MISSING  embeddings_gte-multilingual-base/podcast_activity_global_q_emb.npy
+  MISSING  embeddings_gte-multilingual-base/ect_qa_doc_emb.npy
+  MISSING  embeddings_gte-multilingual-base/ect_qa_data_local_q_emb.npy
+  MISSING  embeddings_gte-multilingual-base/ect_qa_activity_local_q_emb.npy
+  MISSING  embeddings_gte-multilingual-base/ect_qa_data_global_q_emb.npy
+  MISSING  embeddings_gte-multilingual-base/ect_qa_activity_global_q_emb.npy
+model qwen3-embedding-0.6b: hf_id=Qwen/Qwen3-Embedding-0.6B revision=3d106eabb5535a84de3ae88f45887a78259b52de max_seq_length=8192 query_prefix='Instruct: Given a question, retrieve relevant passages that answer the question\nQuery: ' doc_prefix=''
+  MISSING  embeddings_qwen3-embedding-0.6b/ap_news_doc_emb.npy
+  MISSING  embeddings_qwen3-embedding-0.6b/ap_news_data_local_q_emb.npy
+  MISSING  embeddings_qwen3-embedding-0.6b/ap_news_activity_local_q_emb.npy
+  MISSING  embeddings_qwen3-embedding-0.6b/ap_news_data_global_q_emb.npy
+  MISSING  embeddings_qwen3-embedding-0.6b/ap_news_activity_global_q_emb.npy
+  MISSING  embeddings_qwen3-embedding-0.6b/podcast_doc_emb.npy
+  MISSING  embeddings_qwen3-embedding-0.6b/podcast_data_local_q_emb.npy
+  MISSING  embeddings_qwen3-embedding-0.6b/podcast_activity_local_q_emb.npy
+  MISSING  embeddings_qwen3-embedding-0.6b/podcast_data_global_q_emb.npy
+  MISSING  embeddings_qwen3-embedding-0.6b/podcast_activity_global_q_emb.npy
+  MISSING  embeddings_qwen3-embedding-0.6b/ect_qa_doc_emb.npy
+  MISSING  embeddings_qwen3-embedding-0.6b/ect_qa_data_local_q_emb.npy
+  MISSING  embeddings_qwen3-embedding-0.6b/ect_qa_activity_local_q_emb.npy
+  MISSING  embeddings_qwen3-embedding-0.6b/ect_qa_data_global_q_emb.npy
+  MISSING  embeddings_qwen3-embedding-0.6b/ect_qa_activity_global_q_emb.npy
+batch: 8
+shard: 256
+sentence_transformers is imported only for a real encode
+files_written: none
+stage: retrieve
+dense_candidate_pool: 350
+reranker: BAAI/bge-reranker-v2-m3
+reranker_max_length: 8192
+reranker_batch: 4
+reranker_backend: cross_encoder
+rerank_cache: MISSING caches/bge_m3_rerank_gte_top350.json
+hybrid: 0.8 dense + 0.2 bm25, rrf_constant 60, rank_origin 1, tie_break dense_rank, token_pattern [A-Za-z0-9]+
+bm25: rank_bm25.BM25Okapi
+network_calls: no
+files_written: none
+stage: baselines
+evaluation_pool: 350
+fixed_k: [10, 100, 300]
+adaptive_k: implementation=largest_gap_ignore_tail ignore_extreme=0.0 ignore_extreme_tail=0.1 retrieve_more=5 candidate_pool=full_corpus k_min=1 k_clip=300
+taa_k: candidate_pool=350 min_topn=0 window_step=1 k_min=1 k_clip=300 upstream=third_party/taa-k
+surprise: p=0.1 left_trim=0.05 right_trim=0.05 min_noise_ratio=0.3 min_excess_count=5 candidate_pool=350 k_min=1 k_clip=300 upstream=third_party/taa-k/surprise.py
+self_route: seed_k=10 escalate_k=300 route_max_tokens=512 route_max_context_chars=120000 prompt_file=configs/prompts/self_route.txt
+network_calls: no
+files_written: none
+stage: generate
+model: google/gemini-2.5-flash
+temperature: 0
+max_tokens: 8192
+prompt_file: present configs/prompts/generate.txt
+context_separator: '\n\n---\n\n'
+context_char_limit: 3800000
+network_calls: no
+files_written: none
+stage: evaluate
+judge_model: google/gemini-2.5-flash
+judge_temperature: 0
+judge_max_tokens: 8192
+judge_prompt_file: present configs/prompts/judge_v2.txt
+judge_answer_char_limit: 12000
+relevant_label_min: 2
+bootstrap_draws: 20000
+seed: 20260929
+mixture_pi_local: [0.2, 0.5, 0.8]
+analysis_dir: results/runs/primary/paper_analysis
+overwrite_shipped: False
+criteria: comprehensiveness,diversity,empowerment,relevance
+shipped_copy: answer_quality_significance.csv -> results/paper/03_answer_quality/answer_quality_significance.csv
+shipped_copy: token_significance.csv -> results/paper/04_token_cost/token_significance.csv
+shipped_copy: mixture_sensitivity.csv -> results/paper/05_traffic_mixture/mixture_sensitivity.csv
+shipped_copy: retrieval_summary.csv -> results/paper/02_retrieval_metrics/retrieval_summary.csv
+network_calls: no
+files_written: none
+files_written: none
+network_calls: no
+=== stage dry-runs ===
+stage: corpus
+network_calls: no
+units_format: parquet
+units ap_news: MISSING data/ap_news/text_units.parquet
+recipe ap_news: producer=graph_rag_distribution tokenizer=null window_tokens=600 overlap_tokens=100 rebuild=no
+upstream ap_news: Obtain data/ap_news/text_units.parquet from the GraphRAG / BenchmarkQED distribution. This stage reads that file.
+units podcast: MISSING data/podcast/text_units.parquet
+recipe podcast: producer=graph_rag_distribution tokenizer=null window_tokens=600 overlap_tokens=100 rebuild=no
+upstream podcast: Obtain data/podcast/text_units.parquet from the GraphRAG / BenchmarkQED distribution. This stage reads that file.
+autoq_not_passages podcast: tokenizer=o200k_base window_tokens=600 overlap_tokens=100 applies_to=question_generation role=diagnostic
+units ect_qa: MISSING data/ect_qa/text_units.parquet
+recipe ect_qa: producer=ingest_mhrag_ect tokenizer=cl100k_base window_tokens=600 overlap_tokens=0 rebuild=yes
+upstream ect_qa: Build data/ect_qa/text_units.parquet with tiktoken cl100k_base, window 600, no overlap, tails under 100 tokens merged when the merge still fits. Parent script ingest_mhrag_ect.py lines 14-16, 23-50, and 151. chunk_text in src/cask/corpus.py follows that function. The raw transcripts are not in this clone.
+autoq_not_passages ect_qa: tokenizer=o200k_base window_tokens=600 overlap_tokens=100 applies_to=question_generation role=main_queries
+queries: benchmarkqed id_field=id text_field=text
+queries ap_news data_local: present benchmarkqed/ap_news/queries/data_local.json
+queries ap_news activity_local: present benchmarkqed/ap_news/queries/activity_local.json
+queries ap_news data_global: present benchmarkqed/ap_news/queries/data_global.json
+queries ap_news activity_global: present benchmarkqed/ap_news/queries/activity_global.json
+queries podcast data_local: present benchmarkqed/podcast/queries/data_local.json
+queries podcast activity_local: present benchmarkqed/podcast/queries/activity_local.json
+queries podcast data_global: present benchmarkqed/podcast/queries/data_global.json
+queries podcast activity_global: present benchmarkqed/podcast/queries/activity_global.json
+queries ect_qa data_local: present benchmarkqed/ect_qa/queries/data_local.json
+queries ect_qa activity_local: present benchmarkqed/ect_qa/queries/activity_local.json
+queries ect_qa data_global: present benchmarkqed/ect_qa/queries/data_global.json
+queries ect_qa activity_global: present benchmarkqed/ect_qa/queries/activity_global.json
+sentence_doc_map ap_news: present rows=51260 data/ap_news/sentence_doc_map.json
+sentence_doc_map podcast: present rows=37753 data/podcast/sentence_doc_map.json
+sentence_doc_map ect_qa: not in the snapshot
+files_written: none
+files_written: none
+network_calls: no
+stage: embed
+backend: sentence_transformers
+network_calls: no
+model gte-large-en-v1.5: hf_id=Alibaba-NLP/gte-large-en-v1.5 revision=104333d6af6f97649377c2afbde10a7704870c7b max_seq_length=8192 query_prefix='' doc_prefix=''
+  MISSING  embeddings_gte-large-en-v1.5/ap_news_doc_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/ap_news_data_local_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/ap_news_activity_local_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/ap_news_data_global_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/ap_news_activity_global_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/podcast_doc_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/podcast_data_local_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/podcast_activity_local_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/podcast_data_global_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/podcast_activity_global_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/ect_qa_doc_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/ect_qa_data_local_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/ect_qa_activity_local_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/ect_qa_data_global_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/ect_qa_activity_global_q_emb.npy
+model bge-m3: hf_id=BAAI/bge-m3 revision=5617a9f61b028005a4858fdac845db406aefb181 max_seq_length=8192 query_prefix='' doc_prefix=''
+  MISSING  embeddings_bge-m3/ap_news_doc_emb.npy
+  MISSING  embeddings_bge-m3/ap_news_data_local_q_emb.npy
+  MISSING  embeddings_bge-m3/ap_news_activity_local_q_emb.npy
+  MISSING  embeddings_bge-m3/ap_news_data_global_q_emb.npy
+  MISSING  embeddings_bge-m3/ap_news_activity_global_q_emb.npy
+  MISSING  embeddings_bge-m3/podcast_doc_emb.npy
+  MISSING  embeddings_bge-m3/podcast_data_local_q_emb.npy
+  MISSING  embeddings_bge-m3/podcast_activity_local_q_emb.npy
+  MISSING  embeddings_bge-m3/podcast_data_global_q_emb.npy
+  MISSING  embeddings_bge-m3/podcast_activity_global_q_emb.npy
+  MISSING  embeddings_bge-m3/ect_qa_doc_emb.npy
+  MISSING  embeddings_bge-m3/ect_qa_data_local_q_emb.npy
+  MISSING  embeddings_bge-m3/ect_qa_activity_local_q_emb.npy
+  MISSING  embeddings_bge-m3/ect_qa_data_global_q_emb.npy
+  MISSING  embeddings_bge-m3/ect_qa_activity_global_q_emb.npy
+model gte-multilingual-base: hf_id=Alibaba-NLP/gte-multilingual-base revision=9bbca17d9273fd0d03d5725c7a4b0f6b45142062 max_seq_length=8192 query_prefix='' doc_prefix=''
+  MISSING  embeddings_gte-multilingual-base/ap_news_doc_emb.npy
+  MISSING  embeddings_gte-multilingual-base/ap_news_data_local_q_emb.npy
+  MISSING  embeddings_gte-multilingual-base/ap_news_activity_local_q_emb.npy
+  MISSING  embeddings_gte-multilingual-base/ap_news_data_global_q_emb.npy
+  MISSING  embeddings_gte-multilingual-base/ap_news_activity_global_q_emb.npy
+  MISSING  embeddings_gte-multilingual-base/podcast_doc_emb.npy
+  MISSING  embeddings_gte-multilingual-base/podcast_data_local_q_emb.npy
+  MISSING  embeddings_gte-multilingual-base/podcast_activity_local_q_emb.npy
+  MISSING  embeddings_gte-multilingual-base/podcast_data_global_q_emb.npy
+  MISSING  embeddings_gte-multilingual-base/podcast_activity_global_q_emb.npy
+  MISSING  embeddings_gte-multilingual-base/ect_qa_doc_emb.npy
+  MISSING  embeddings_gte-multilingual-base/ect_qa_data_local_q_emb.npy
+  MISSING  embeddings_gte-multilingual-base/ect_qa_activity_local_q_emb.npy
+  MISSING  embeddings_gte-multilingual-base/ect_qa_data_global_q_emb.npy
+  MISSING  embeddings_gte-multilingual-base/ect_qa_activity_global_q_emb.npy
+model qwen3-embedding-0.6b: hf_id=Qwen/Qwen3-Embedding-0.6B revision=3d106eabb5535a84de3ae88f45887a78259b52de max_seq_length=8192 query_prefix='Instruct: Given a question, retrieve relevant passages that answer the question\nQuery: ' doc_prefix=''
+  MISSING  embeddings_qwen3-embedding-0.6b/ap_news_doc_emb.npy
+  MISSING  embeddings_qwen3-embedding-0.6b/ap_news_data_local_q_emb.npy
+  MISSING  embeddings_qwen3-embedding-0.6b/ap_news_activity_local_q_emb.npy
+  MISSING  embeddings_qwen3-embedding-0.6b/ap_news_data_global_q_emb.npy
+  MISSING  embeddings_qwen3-embedding-0.6b/ap_news_activity_global_q_emb.npy
+  MISSING  embeddings_qwen3-embedding-0.6b/podcast_doc_emb.npy
+  MISSING  embeddings_qwen3-embedding-0.6b/podcast_data_local_q_emb.npy
+  MISSING  embeddings_qwen3-embedding-0.6b/podcast_activity_local_q_emb.npy
+  MISSING  embeddings_qwen3-embedding-0.6b/podcast_data_global_q_emb.npy
+  MISSING  embeddings_qwen3-embedding-0.6b/podcast_activity_global_q_emb.npy
+  MISSING  embeddings_qwen3-embedding-0.6b/ect_qa_doc_emb.npy
+  MISSING  embeddings_qwen3-embedding-0.6b/ect_qa_data_local_q_emb.npy
+  MISSING  embeddings_qwen3-embedding-0.6b/ect_qa_activity_local_q_emb.npy
+  MISSING  embeddings_qwen3-embedding-0.6b/ect_qa_data_global_q_emb.npy
+  MISSING  embeddings_qwen3-embedding-0.6b/ect_qa_activity_global_q_emb.npy
+batch: 8
+shard: 256
+sentence_transformers is imported only for a real encode
+files_written: none
+files_written: none
+network_calls: no
+stage: retrieve
+dense_candidate_pool: 350
+reranker: BAAI/bge-reranker-v2-m3
+reranker_max_length: 8192
+reranker_batch: 4
+reranker_backend: cross_encoder
+rerank_cache: MISSING caches/bge_m3_rerank_gte_top350.json
+hybrid: 0.8 dense + 0.2 bm25, rrf_constant 60, rank_origin 1, tie_break dense_rank, token_pattern [A-Za-z0-9]+
+bm25: rank_bm25.BM25Okapi
+network_calls: no
+files_written: none
+stage: baselines
+evaluation_pool: 350
+fixed_k: [10, 100, 300]
+adaptive_k: implementation=largest_gap_ignore_tail ignore_extreme=0.0 ignore_extreme_tail=0.1 retrieve_more=5 candidate_pool=full_corpus k_min=1 k_clip=300
+taa_k: candidate_pool=350 min_topn=0 window_step=1 k_min=1 k_clip=300 upstream=third_party/taa-k
+surprise: p=0.1 left_trim=0.05 right_trim=0.05 min_noise_ratio=0.3 min_excess_count=5 candidate_pool=350 k_min=1 k_clip=300 upstream=third_party/taa-k/surprise.py
+self_route: seed_k=10 escalate_k=300 route_max_tokens=512 route_max_context_chars=120000 prompt_file=configs/prompts/self_route.txt
+network_calls: no
+files_written: none
+files_written: none
+network_calls: no
+stage: generate
+model: google/gemini-2.5-flash
+temperature: 0
+max_tokens: 8192
+prompt_file: present configs/prompts/generate.txt
+context_separator: '\n\n---\n\n'
+context_char_limit: 3800000
+network_calls: no
+files_written: none
+files_written: none
+network_calls: no
+stage: evaluate
+judge_model: google/gemini-2.5-flash
+judge_temperature: 0
+judge_max_tokens: 8192
+judge_prompt_file: present configs/prompts/judge_v2.txt
+judge_answer_char_limit: 12000
+relevant_label_min: 2
+bootstrap_draws: 20000
+seed: 20260929
+mixture_pi_local: [0.2, 0.5, 0.8]
+analysis_dir: results/runs/primary/paper_analysis
+overwrite_shipped: False
+criteria: comprehensiveness,diversity,empowerment,relevance
+shipped_copy: answer_quality_significance.csv -> results/paper/03_answer_quality/answer_quality_significance.csv
+shipped_copy: token_significance.csv -> results/paper/04_token_cost/token_significance.csv
+shipped_copy: mixture_sensitivity.csv -> results/paper/05_traffic_mixture/mixture_sensitivity.csv
+shipped_copy: retrieval_summary.csv -> results/paper/02_retrieval_metrics/retrieval_summary.csv
+network_calls: no
+files_written: none
+files_written: none
+network_calls: no
+files_written: none
+network_calls: no
+=== estimate dry-run ===
+id: 00_paper_formula
+formula: khat
+b_definition: all_pairs
+estimator_cap: none
+evaluation_pool: 350
+l2_normalize: rows are normalized before cosine. A zero row raises.
+sigma: population standard deviation. A zero sigma raises.
+note: khat is K = max(1, ceil(T^2 * S_T)) from the paper.
+inputs:
+  MISSING  embeddings_gte-large-en-v1.5/ap_news_doc_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/podcast_doc_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/ect_qa_doc_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/ap_news_data_local_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/ap_news_activity_local_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/ap_news_data_global_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/ap_news_activity_global_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/podcast_data_local_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/podcast_activity_local_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/podcast_data_global_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/podcast_activity_global_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/ect_qa_data_local_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/ect_qa_activity_local_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/ect_qa_data_global_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/ect_qa_activity_global_q_emb.npy
+  present  benchmarkqed/ap_news/queries/data_local.json
+  present  benchmarkqed/ap_news/queries/activity_local.json
+  present  benchmarkqed/ap_news/queries/data_global.json
+  present  benchmarkqed/ap_news/queries/activity_global.json
+  present  benchmarkqed/podcast/queries/data_local.json
+  present  benchmarkqed/podcast/queries/activity_local.json
+  present  benchmarkqed/podcast/queries/data_global.json
+  present  benchmarkqed/podcast/queries/activity_global.json
+  present  benchmarkqed/ect_qa/queries/data_local.json
+  present  benchmarkqed/ect_qa/queries/activity_local.json
+  present  benchmarkqed/ect_qa/queries/data_global.json
+  present  benchmarkqed/ect_qa/queries/activity_global.json
+missing_inputs: 15
+dry_run: yes
+network_calls: no
+files_written: none
+=== estimate missing inputs ===
+id: 00_paper_formula
+formula: khat
+b_definition: all_pairs
+estimator_cap: none
+evaluation_pool: 350
+l2_normalize: rows are normalized before cosine. A zero row raises.
+sigma: population standard deviation. A zero sigma raises.
+note: khat is K = max(1, ceil(T^2 * S_T)) from the paper.
+inputs:
+  MISSING  embeddings_gte-large-en-v1.5/ap_news_doc_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/podcast_doc_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/ect_qa_doc_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/ap_news_data_local_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/ap_news_activity_local_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/ap_news_data_global_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/ap_news_activity_global_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/podcast_data_local_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/podcast_activity_local_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/podcast_data_global_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/podcast_activity_global_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/ect_qa_data_local_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/ect_qa_activity_local_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/ect_qa_data_global_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/ect_qa_activity_global_q_emb.npy
+  present  benchmarkqed/ap_news/queries/data_local.json
+  present  benchmarkqed/ap_news/queries/activity_local.json
+  present  benchmarkqed/ap_news/queries/data_global.json
+  present  benchmarkqed/ap_news/queries/activity_global.json
+  present  benchmarkqed/podcast/queries/data_local.json
+  present  benchmarkqed/podcast/queries/activity_local.json
+  present  benchmarkqed/podcast/queries/data_global.json
+  present  benchmarkqed/podcast/queries/activity_global.json
+  present  benchmarkqed/ect_qa/queries/data_local.json
+  present  benchmarkqed/ect_qa/queries/activity_local.json
+  present  benchmarkqed/ect_qa/queries/data_global.json
+  present  benchmarkqed/ect_qa/queries/activity_global.json
+missing_inputs: 15
+estimate refused because inputs are missing.
+estimate_exit=2
+=== pipeline missing inputs ===
+MISSING
+  MISSING  data/ap_news/text_units.parquet
+  MISSING  data/podcast/text_units.parquet
+  MISSING  data/ect_qa/text_units.parquet
+files_written: none
+network_calls: no
+pipeline_exit=2
+=== plan ===
+id: 00_paper_formula
+title: Paper formula budgets
+kind: estimate
+api: False
+command: python -m cask estimate --config configs/experiments/00_paper_formula.yaml --output results/runs/00_paper_formula.csv
+shipped_dir: results/paper/00_key_tables
+historical_script: archive/legacy_scripts/cask_ablation.py
+note: Computes K_hat with the paper formula and writes K_eval only in a separate column when evaluation_pool is set. The shipped CSVs in results/paper/00_key_tables were not produced by this formula.
+formula: khat
+b_definition: all_pairs
+evaluation_pool: 350
+inputs:
+  MISSING  embeddings_gte-large-en-v1.5/ap_news_doc_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/podcast_doc_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/ect_qa_doc_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/ap_news_data_local_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/ap_news_activity_local_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/ap_news_data_global_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/ap_news_activity_global_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/podcast_data_local_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/podcast_activity_local_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/podcast_data_global_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/podcast_activity_global_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/ect_qa_data_local_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/ect_qa_activity_local_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/ect_qa_data_global_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/ect_qa_activity_global_q_emb.npy
+  present  benchmarkqed/ap_news/queries/data_local.json
+  present  benchmarkqed/ap_news/queries/activity_local.json
+  present  benchmarkqed/ap_news/queries/data_global.json
+  present  benchmarkqed/ap_news/queries/activity_global.json
+  present  benchmarkqed/podcast/queries/data_local.json
+  present  benchmarkqed/podcast/queries/activity_local.json
+  present  benchmarkqed/podcast/queries/data_global.json
+  present  benchmarkqed/podcast/queries/activity_global.json
+  present  benchmarkqed/ect_qa/queries/data_local.json
+  present  benchmarkqed/ect_qa/queries/activity_local.json
+  present  benchmarkqed/ect_qa/queries/data_global.json
+  present  benchmarkqed/ect_qa/queries/activity_global.json
+missing_inputs: 15
+network_calls_from_this_command: no
+
+id: 00_published_budgets
+title: Shipped GTE budgets
+kind: estimate
+api: False
+command: python -m cask estimate --config configs/experiments/00_published_budgets.yaml --output results/runs/00_published_budgets.csv
+shipped_dir: results/paper/00_key_tables
+historical_script: archive/legacy_scripts/cask_ablation.py
+note: cask_ablation.py checks gte_budgets_360.csv against min(ceil(S_T * 3037 / N), 350). No script in this tree writes that CSV. This command writes K_hat without the pool cut, and K_eval with evaluation_pool 350.
+formula: size_rescaled_nref
+b_definition: between_document
+evaluation_pool: 350
+n_ref: 3037
+inputs:
+  MISSING  embeddings_gte-large-en-v1.5/ap_news_doc_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/podcast_doc_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/ect_qa_doc_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/ap_news_data_local_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/ap_news_activity_local_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/ap_news_data_global_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/ap_news_activity_global_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/podcast_data_local_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/podcast_activity_local_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/podcast_data_global_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/podcast_activity_global_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/ect_qa_data_local_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/ect_qa_activity_local_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/ect_qa_data_global_q_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/ect_qa_activity_global_q_emb.npy
+  present  benchmarkqed/ap_news/queries/data_local.json
+  present  benchmarkqed/ap_news/queries/activity_local.json
+  present  benchmarkqed/ap_news/queries/data_global.json
+  present  benchmarkqed/ap_news/queries/activity_global.json
+  present  benchmarkqed/podcast/queries/data_local.json
+  present  benchmarkqed/podcast/queries/activity_local.json
+  present  benchmarkqed/podcast/queries/data_global.json
+  present  benchmarkqed/podcast/queries/activity_global.json
+  present  benchmarkqed/ect_qa/queries/data_local.json
+  present  benchmarkqed/ect_qa/queries/activity_local.json
+  present  benchmarkqed/ect_qa/queries/data_global.json
+  present  benchmarkqed/ect_qa/queries/activity_global.json
+  MISSING  data/ap_news/text_units.parquet
+  MISSING  data/podcast/text_units.parquet
+  MISSING  data/ect_qa/text_units.parquet
+missing_inputs: 18
+network_calls_from_this_command: no
+
+id: 01_embedding_robustness
+title: Embedding robustness
+kind: historical
+api: False
+command: python archive/legacy_scripts/embedding_common_component_k_significance.py
+shipped_dir: results/paper/01_embedding_robustness
+historical_script: archive/legacy_scripts/embedding_common_component_k_significance.py
+note: The archived script uses n_ref 3037 and then min(K, 350). summarize_embedding_k_robustness.py joins results/gte_mainline budgets that are not in this clone. The paper formula rerun is 00_paper_formula with a different embedding_dir, which this command does not switch.
+inputs:
+  MISSING  embeddings_gte-large-en-v1.5/ap_news_doc_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/podcast_doc_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/ect_qa_doc_emb.npy
+  MISSING  embeddings_bge-m3/ap_news_doc_emb.npy
+  MISSING  embeddings_bge-m3/podcast_doc_emb.npy
+  MISSING  embeddings_bge-m3/ect_qa_doc_emb.npy
+  MISSING  embeddings_gte-multilingual-base/ap_news_doc_emb.npy
+  MISSING  embeddings_gte-multilingual-base/podcast_doc_emb.npy
+  MISSING  embeddings_gte-multilingual-base/ect_qa_doc_emb.npy
+  MISSING  embeddings_qwen3-embedding-0.6b/ap_news_doc_emb.npy
+  MISSING  embeddings_qwen3-embedding-0.6b/podcast_doc_emb.npy
+  MISSING  embeddings_qwen3-embedding-0.6b/ect_qa_doc_emb.npy
+  MISSING  data/ap_news/text_units.parquet
+  MISSING  data/podcast/text_units.parquet
+  MISSING  data/ect_qa/text_units.parquet
+  present  benchmarkqed/ap_news/queries/data_local.json
+  present  benchmarkqed/ap_news/queries/activity_local.json
+  present  benchmarkqed/ap_news/queries/data_global.json
+  present  benchmarkqed/ap_news/queries/activity_global.json
+  present  benchmarkqed/podcast/queries/data_local.json
+  present  benchmarkqed/podcast/queries/activity_local.json
+  present  benchmarkqed/podcast/queries/data_global.json
+  present  benchmarkqed/podcast/queries/activity_global.json
+  present  benchmarkqed/ect_qa/queries/data_local.json
+  present  benchmarkqed/ect_qa/queries/activity_local.json
+  present  benchmarkqed/ect_qa/queries/data_global.json
+  present  benchmarkqed/ect_qa/queries/activity_global.json
+  MISSING  results/gte_mainline/full_common_component_vs_surprise/budgets.csv
+missing_inputs: 16
+network_calls_from_this_command: no
+
+id: 02_retrieval_metrics
+title: Retrieval F1
+kind: historical
+api: False
+command: python archive/legacy_scripts/cask_ablation.py
+shipped_dir: results/paper/02_retrieval_metrics
+historical_script: archive/legacy_scripts/cask_ablation.py
+note: No script writes results/paper/02_retrieval_metrics/summary.csv by that path. cask_ablation.py reads the top-500 annotation jsonl under results/gte_mainline and the rerank cache.
+inputs:
+  MISSING  results/gte_mainline/relevance_annotations/full_top500_remaining/annotations.jsonl
+  MISSING  caches/bge_m3_rerank_gte_top350.json
+  present  results/paper/07_per_query/retrieval_oracle_per_query.csv
+missing_inputs: 2
+network_calls_from_this_command: no
+
+id: 03_answer_quality
+title: Answer quality
+kind: historical
+api: False
+command: python archive/legacy_scripts/paper_significance_and_mixture.py
+shipped_dir: results/paper/03_answer_quality
+historical_script: archive/legacy_scripts/paper_significance_and_mixture.py
+note: The script reads per-query judgments under results/gte_mainline and writes results/gte_mainline/paper_analysis/. It does not write results/paper/03_answer_quality. Generation that produced those judgments is archive/legacy_scripts/gte_baselines_gen.py and gte_common_component_vs_surprise.py, which call the API.
+inputs:
+  MISSING  results/gte_mainline/full_common_component_vs_surprise/per_query.csv
+  MISSING  results/gte_mainline/common_component_vs_taguchi/per_query.csv
+  MISSING  results/gte_mainline/common_component_vs_fixed_300/per_query.csv
+missing_inputs: 3
+network_calls_from_this_command: no
+
+id: 04_token_cost
+title: Token cost
+kind: historical
+api: False
+command: python archive/legacy_scripts/paper_significance_and_mixture.py
+shipped_dir: results/paper/04_token_cost
+historical_script: archive/legacy_scripts/paper_significance_and_mixture.py
+note: Same offline script as answer quality. It writes token_significance.csv under results/gte_mainline/paper_analysis/, not under results/paper/04_token_cost.
+inputs:
+  MISSING  results/gte_mainline/full_common_component_vs_surprise/per_query.csv
+  MISSING  results/gte_mainline/common_component_vs_fixed_300/per_query.csv
+missing_inputs: 2
+network_calls_from_this_command: no
+
+id: 05_traffic_mixture
+title: Traffic mixture
+kind: historical
+api: False
+command: python archive/legacy_scripts/paper_significance_and_mixture.py
+shipped_dir: results/paper/05_traffic_mixture
+historical_script: archive/legacy_scripts/paper_significance_and_mixture.py
+note: Same offline script. Mixture weights are 0.2, 0.5, and 0.8 local share inside that script. They are analysis settings, not CASK parameters.
+inputs:
+  MISSING  results/gte_mainline/full_common_component_vs_surprise/per_query.csv
+missing_inputs: 1
+network_calls_from_this_command: no
+
+id: 06_top350_correction
+title: Top-350 correction audit
+kind: historical
+api: False
+command: python -m cask show --experiment 06_top350_correction
+shipped_dir: results/paper/06_top350_correction
+historical_script: 
+note: No script in this tree writes the before/after tables. The folder records removal of an earlier cap at 300. The new estimator does not have that cap.
+inputs:
+  present  results/paper/06_top350_correction/affected_queries.csv
+missing_inputs: 0
+network_calls_from_this_command: no
+
+id: 07_per_query
+title: Per-query tables
+kind: historical
+api: False
+command: python -m cask show --experiment 07_per_query
+shipped_dir: results/paper/07_per_query
+historical_script: 
+note: No single script assembles results/paper/07_per_query. The CSVs are the per-query sources for the aggregate tables.
+inputs:
+  present  results/paper/07_per_query/aq_fixed_300_per_query.csv
+missing_inputs: 0
+network_calls_from_this_command: no
+
+id: 08_hybrid_no_reranker
+title: Hybrid ranker without a reranker
+kind: historical
+api: True
+command: python archive/legacy_scripts/hybrid_no_reranker_full.py
+shipped_dir: results/paper/08_hybrid_no_reranker
+historical_script: archive/legacy_scripts/hybrid_no_reranker_full.py
+note: Running this script calls the generator and the judge. Weight selection is archive/legacy_scripts/select_hybrid_weight.py. Both read results/gte_mainline. The locked weights are in configs/baselines.yaml under hybrid_rrf.
+inputs:
+  MISSING  results/gte_mainline/full_common_component_vs_surprise/budgets.csv
+  MISSING  data/ap_news/text_units.parquet
+  MISSING  data/podcast/text_units.parquet
+  MISSING  data/ect_qa/text_units.parquet
+missing_inputs: 4
+network_calls_from_this_command: no. The command only prints the plan.
+
+id: 09_judge_agreement
+title: Judge agreement
+kind: historical
+api: True
+command: python archive/legacy_scripts/judge_agreement_cask_gpt.py
+shipped_dir: results/paper/09_judge_agreement
+historical_script: archive/legacy_scripts/judge_agreement_cask_gpt.py
+note: Running this script calls a second judge. It writes under results/paper/09_judge_agreement. Answers are cut to 12000 characters in the archived script. That cut is not in the paper. See docs/CAPS_AUDIT.md.
+inputs:
+  present  results/paper/00_key_tables/gte_budgets_360.csv
+  MISSING  results/gte_mainline/full_common_component_vs_surprise/per_query.csv
+missing_inputs: 1
+network_calls_from_this_command: no. The command only prints the plan.
+
+id: 10_annotation_agreement
+title: Annotation agreement
+kind: historical
+api: True
+command: python archive/legacy_scripts/annotation_agreement_gpt.py
+shipped_dir: results/paper/10_annotation_agreement
+historical_script: archive/legacy_scripts/annotation_agreement_gpt.py
+note: Running this script calls gpt-4.1 to relabel chunks. It writes results/paper/10_annotation_agreement.
+inputs:
+  MISSING  results/gte_mainline/relevance_annotations/full_top500_remaining/annotations.jsonl
+missing_inputs: 1
+network_calls_from_this_command: no. The command only prints the plan.
+
+id: 11_ablation
+title: Formula ablation
+kind: historical
+api: False
+command: python archive/legacy_scripts/cask_ablation.py
+shipped_dir: results/paper/11_ablation
+historical_script: archive/legacy_scripts/cask_ablation.py
+note: Offline. Needs GTE embeddings, the rerank cache, and the top-500 labels. Writes results/paper/11_ablation. The script applies min(K, 350) to every variant, including the paper formula.
+inputs:
+  MISSING  embeddings_gte-large-en-v1.5/ap_news_doc_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/podcast_doc_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/ect_qa_doc_emb.npy
+  MISSING  data/ap_news/text_units.parquet
+  MISSING  data/podcast/text_units.parquet
+  MISSING  data/ect_qa/text_units.parquet
+  present  benchmarkqed/ap_news/queries/data_local.json
+  present  benchmarkqed/ap_news/queries/activity_local.json
+  present  benchmarkqed/ap_news/queries/data_global.json
+  present  benchmarkqed/ap_news/queries/activity_global.json
+  present  benchmarkqed/podcast/queries/data_local.json
+  present  benchmarkqed/podcast/queries/activity_local.json
+  present  benchmarkqed/podcast/queries/data_global.json
+  present  benchmarkqed/podcast/queries/activity_global.json
+  present  benchmarkqed/ect_qa/queries/data_local.json
+  present  benchmarkqed/ect_qa/queries/activity_local.json
+  present  benchmarkqed/ect_qa/queries/data_global.json
+  present  benchmarkqed/ect_qa/queries/activity_global.json
+  MISSING  caches/bge_m3_rerank_gte_top350.json
+missing_inputs: 7
+network_calls_from_this_command: no
+
+id: 12_reviewer_checks
+title: Reviewer checks
+kind: historical
+api: False
+command: python archive/legacy_scripts/cask_reviewer_checks.py
+shipped_dir: results/paper/12_reviewer_checks
+historical_script: archive/legacy_scripts/cask_reviewer_checks.py
+note: Offline once labels and embeddings exist. Also written by extra_checks.py, fixedk_sweep.py, phrase_ablation.py, intuition_check.py, mix_sweep.py, and within_scope_oracle.py. phrase_ablation.py can call the API.
+inputs:
+  MISSING  embeddings_gte-large-en-v1.5/ap_news_doc_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/podcast_doc_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/ect_qa_doc_emb.npy
+  MISSING  results/gte_mainline/relevance_annotations/full_top500_remaining/annotations.jsonl
+missing_inputs: 4
+network_calls_from_this_command: no
+
+id: 13_llm_k_baseline
+title: Query-only estimates
+kind: historical
+api: True
+command: python archive/legacy_scripts/llm_k_baseline.py
+shipped_dir: results/paper/13_llm_k_baseline
+historical_script: archive/legacy_scripts/llm_k_baseline.py
+note: Robustness paragraph Query-only estimates, paper_cask/main_revised.tex lines 445-446, and appendix line 523. Not one of the seven baselines. The pipeline does not run this call. The script uses max_tokens 16 and calls an API.
+inputs:
+  present  results/paper/00_key_tables/gte_budgets_360.csv
+  present  benchmarkqed/ap_news/queries/data_local.json
+  present  benchmarkqed/ap_news/queries/activity_local.json
+  present  benchmarkqed/ap_news/queries/data_global.json
+  present  benchmarkqed/ap_news/queries/activity_global.json
+  present  benchmarkqed/podcast/queries/data_local.json
+  present  benchmarkqed/podcast/queries/activity_local.json
+  present  benchmarkqed/podcast/queries/data_global.json
+  present  benchmarkqed/podcast/queries/activity_global.json
+  present  benchmarkqed/ect_qa/queries/data_local.json
+  present  benchmarkqed/ect_qa/queries/activity_local.json
+  present  benchmarkqed/ect_qa/queries/data_global.json
+  present  benchmarkqed/ect_qa/queries/activity_global.json
+missing_inputs: 0
+network_calls_from_this_command: no. The command only prints the plan.
+
+id: 14_multihop_rag
+title: MultiHop-RAG external corpus
+kind: historical
+api: False
+command: python archive/legacy_scripts/multihop_rag_ir.py
+shipped_dir: results/paper/14_multihop_rag
+historical_script: archive/legacy_scripts/multihop_rag_ir.py
+note: Offline IR on MultiHop-RAG. The corpus files are not in this clone. The manifest lists results/multihop_rag. The paper treats this as an external check, not the main table.
+inputs:
+  MISSING  results/multihop_rag
+missing_inputs: 1
+network_calls_from_this_command: no
+
+id: 15_graphrag_bench
+title: GraphRAG-Bench external corpora
+kind: historical
+api: False
+command: python archive/legacy_scripts/graphrag_bench_ir.py
+shipped_dir: results/paper/15_graphrag_bench
+historical_script: archive/legacy_scripts/graphrag_bench_ir.py
+note: Offline IR on Novel and Medical. The manifest lists results/graphrag_bench. Those files are not in this clone.
+inputs:
+  MISSING  results/graphrag_bench
+missing_inputs: 1
+network_calls_from_this_command: no
+
+id: 16_subcorpus
+title: Topic sub-corpora
+kind: historical
+api: False
+command: python archive/legacy_scripts/subcorpus_analysis.py
+shipped_dir: results/paper/16_subcorpus
+historical_script: archive/legacy_scripts/subcorpus_analysis.py
+note: Offline. functional_form.py writes the functional-form CSVs in the same folder. Both need GTE embeddings and relevance labels. K is cut with min(K, 350) inside the archived scripts.
+inputs:
+  MISSING  embeddings_gte-large-en-v1.5/ap_news_doc_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/podcast_doc_emb.npy
+  MISSING  embeddings_gte-large-en-v1.5/ect_qa_doc_emb.npy
+  MISSING  data/ap_news/text_units.parquet
+  MISSING  data/podcast/text_units.parquet
+  MISSING  data/ect_qa/text_units.parquet
+  MISSING  results/gte_mainline/relevance_annotations/full_top500_remaining/annotations.jsonl
+missing_inputs: 7
+network_calls_from_this_command: no
+
+dry_run: yes
+
+files_written: none
+=== show ===
+id: 00_published_budgets
+shipped_dir: results/paper/00_key_tables
+csv results/paper/00_key_tables/gte_budgets_360.csv data_rows=360
+csv results/paper/00_key_tables/gte_corpus_calibration.csv data_rows=3
+csv results/paper/00_key_tables/scope_qtype_summary.csv data_rows=12
+csv results/paper/00_key_tables/scope_separation.csv data_rows=4
+=== results/runs ===

@@ -1,0 +1,55 @@
+{
+  "command": "python -m cask smoke",
+  "formula": "khat",
+  "temperature_used_for_wide_scores": 1.0,
+  "raw_support": 559.7629902169887,
+  "k_hat": 560,
+  "k_hat_exceeds_350": true,
+  "evaluation_pool_applied_inside_estimator": false,
+  "zero_row_raises": true,
+  "zero_sigma_raises": true,
+  "b_of_random_unit_rows": 0.06064259364975017,
+  "stub_answer": "stub-answer",
+  "stub_calls": 1,
+  "stub_max_tokens": null,
+  "openai_imported": false,
+  "network_connect_attempts": 0,
+  "generation_model": "google/gemini-2.5-flash",
+  "generation_temperature": 0,
+  "generation_max_tokens_in_config": null,
+  "files_written": [
+    "/tmp/cask-verify-TJqp/smoke_evidence.json",
+    "/tmp/cask-verify-TJqp/pipeline"
+  ],
+  "does_not_prove": [
+    "The synthetic passages are not AP News, Podcast, or earnings calls.",
+    "Embeddings are a local stub. No model weights were downloaded.",
+    "No OpenRouter, Gemini, or reranker request was sent.",
+    "Shipped CSVs in results/paper were not recomputed.",
+    "A K_hat above 350 only shows that the estimator itself did not apply the evaluation pool.",
+    "A pipeline K_hat above 5 only shows that the smoke pool is applied by executed_k, after the estimator."
+  ],
+  "pipeline_queries": 2,
+  "pipeline_k_hat": [
+    19,
+    19
+  ],
+  "pipeline_k_eval": [
+    5,
+    5
+  ],
+  "pipeline_pool": 5,
+  "pipeline_k_hat_exceeds_pool": true,
+  "pipeline_methods": [
+    "adaptive_k",
+    "cask",
+    "eval",
+    "fixed_10",
+    "fixed_100",
+    "fixed_300",
+    "hat",
+    "self_route",
+    "surprise",
+    "taa_k"
+  ]
+}

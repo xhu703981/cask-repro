@@ -1,0 +1,47 @@
+# Named comparison settings. The estimator in src/cask/method.py does not read
+# this file. k_clip is the clip in the archived adapters. Set it to null to
+# stop clipping. The paper removed that clip from the CASK estimator only.
+evaluation_pool: 350
+adaptive_k:
+  implementation: largest_gap_ignore_tail
+  ignore_extreme: 0.0
+  ignore_extreme_tail: 0.1
+  retrieve_more: 5
+  candidate_pool: full_corpus
+  k_min: 1
+  k_clip: 300
+  paper: "Appendix. Largest gap inside the top 90 percent, then add 5."
+taa_k:
+  candidate_pool: 350
+  min_topn: 0
+  window_step: 1
+  k_min: 1
+  k_clip: 300
+  paper: "Appendix. Upstream knee and EVT defaults, on the dense top 350 because the full corpus saturates."
+surprise:
+  p: 0.1
+  left_trim: 0.05
+  right_trim: 0.05
+  min_noise_ratio: 0.30
+  min_excess_count: 5
+  min_topn: 0
+  candidate_pool: 350
+  k_min: 1
+  k_clip: 300
+  paper: "Appendix. TrueSurpriseTruncation on the dense top 350."
+self_route:
+  seed_k: 10
+  escalate_k: 300
+  route_max_tokens: 512
+  route_max_context_chars: 120000
+  prompt_file: configs/prompts/self_route.txt
+  paper: "Appendix. Seed context is the top 10. The token unanswerable escalates to K=300."
+fixed_k:
+  - 10
+  - 100
+  - 300
+hybrid_rrf:
+  dense_weight: 0.80
+  bm25_weight: 0.20
+  rrf_constant: 60
+  paper: "Appendix. 0.80 / (60 + dense rank) + 0.20 / (60 + BM25 rank)."

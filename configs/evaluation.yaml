@@ -1,0 +1,35 @@
+# Judge v2 and the aggregation in paper_significance_and_mixture.py.
+# judge_answer_char_limit 12000 is the slice in run_aq_k_ablation.py.
+# bootstrap_draws 20000 and seed 20260929 are that script's settings.
+seed: 20260929
+bootstrap_draws: 20000
+relevant_label_min: 2
+judge_answer_char_limit: 12000
+judge_model: google/gemini-2.5-flash
+judge_temperature: 0
+judge_max_tokens: 8192
+judge_prompt_file: configs/prompts/judge_v2.txt
+criteria:
+  - comprehensiveness
+  - diversity
+  - empowerment
+  - relevance
+win_score:
+  adaptive: 1.0
+  TIE: 0.5
+  baseline: 0.0
+mixture_pi_local:
+  - 0.2
+  - 0.5
+  - 0.8
+analysis_dir: results/runs/primary/paper_analysis
+overwrite_shipped: false
+shipped_copy:
+  - from: answer_quality_significance.csv
+    to: results/paper/03_answer_quality/answer_quality_significance.csv
+  - from: token_significance.csv
+    to: results/paper/04_token_cost/token_significance.csv
+  - from: mixture_sensitivity.csv
+    to: results/paper/05_traffic_mixture/mixture_sensitivity.csv
+  - from: retrieval_summary.csv
+    to: results/paper/02_retrieval_metrics/retrieval_summary.csv

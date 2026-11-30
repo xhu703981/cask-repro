@@ -1,0 +1,10 @@
+[
+  {"document_id": "d0", "text": "alpha revenue rose in the first quarter after the product launch", "n_tokens": 12},
+  {"document_id": "d0", "text": "alpha margin stayed flat while costs increased", "n_tokens": 8},
+  {"document_id": "d0", "text": "the alpha plant in ohio added a second shift", "n_tokens": 10},
+  {"document_id": "d0", "text": "alpha guided the next quarter above the prior year", "n_tokens": 10},
+  {"document_id": "d1", "text": "beta closed two clinics and cut staff in march", "n_tokens": 10},
+  {"document_id": "d1", "text": "beta revenue fell and the board paused buybacks", "n_tokens": 9},
+  {"document_id": "d1", "text": "a winter storm delayed beta shipments for three weeks", "n_tokens": 10},
+  {"document_id": "d1", "text": "beta said demand returned in the following month", "n_tokens": 9}
+]

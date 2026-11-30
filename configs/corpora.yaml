@@ -1,0 +1,89 @@
+# Study design for the three corpora in the paper. Chunk counts are the
+# reported sizes. They are not used to clip K.
+corpora:
+  - id: ap_news
+    chunks: 3037
+    documents: 1397
+    units: data/ap_news/text_units.parquet
+    description: "1,397 Associated Press health news articles, split into 3,037 passages of about 600 tokens"
+  - id: podcast
+    chunks: 1829
+    documents: 60
+    units: data/podcast/text_units.parquet
+    description: "transcripts of 60 episodes of a technology interview podcast, split into 1,829 passages of about 600 tokens"
+  - id: ect_qa
+    chunks: 3148
+    documents: 480
+    units: data/ect_qa/text_units.parquet
+    description: "480 earnings-call transcripts of 24 public companies (2020-2024), split into 3,148 passages of about 600 tokens"
+qtypes:
+  - data_local
+  - activity_local
+  - data_global
+  - activity_global
+units:
+  format: parquet
+  columns:
+    text: text
+    document_id: document_id
+    n_tokens: n_tokens
+queries:
+  root: benchmarkqed
+  pattern: "{root}/{corpus}/queries/{qtype}.json"
+  id_field: id
+  text_field: text
+sentence_doc_map:
+  ap_news: data/ap_news/sentence_doc_map.json
+  podcast: data/podcast/sentence_doc_map.json
+  ect_qa: null
+# Retrieval passages are the parquet files above. AutoQ's o200k_base 600/100
+# cut is question generation. It is recorded under autoq_internal and is not
+# the passage tokenizer.
+chunk_recipe:
+  ap_news:
+    producer: graph_rag_distribution
+    tokenizer: null
+    window_tokens: 600
+    overlap_tokens: 100
+    short_tail_tokens: null
+    short_tail_policy: null
+    rebuild_in_this_repo: false
+    n_tokens_in_table: "record: median 600, min 102, max 600, total 1,480,648"
+    upstream: "Obtain data/ap_news/text_units.parquet from the GraphRAG / BenchmarkQED distribution. This stage reads that file."
+    evidence: "benchmarkqed/ap_news/EXPERIMENT_RECORD.md lines 8-10. paper_cask/main_revised.tex line 163 and Table tab:corpora line 172 (3,037 chunks, 1,397 documents). benchmarkqed/ap_news/ has settings_pairwise.yaml and no settings_autoq.yaml. Protocol archive/residual_k3/docs/EXPERIMENT_PROTOCOL_mainline.md line 19."
+  podcast:
+    producer: graph_rag_distribution
+    tokenizer: null
+    window_tokens: 600
+    overlap_tokens: 100
+    short_tail_tokens: null
+    short_tail_policy: null
+    rebuild_in_this_repo: false
+    n_tokens_in_table: "record: median 618, min 125, max 623, total 1,116,090; the record says this counter differs slightly from cl100k"
+    upstream: "Obtain data/podcast/text_units.parquet from the GraphRAG / BenchmarkQED distribution. This stage reads that file."
+    autoq_internal:
+      tokenizer: o200k_base
+      window_tokens: 600
+      overlap_tokens: 100
+      applies_to: question_generation
+      role: diagnostic
+      evidence: "benchmarkqed/podcast/settings_autoq_full.yaml and settings_autoq_pilot.yaml lines 1-4. EXPERIMENT_RECORD.md line 21 says that AutoQ run is diagnostic and is not the main table. The settings read an existing text_units.csv."
+    evidence: "benchmarkqed/podcast/EXPERIMENT_RECORD.md lines 9-10. paper_cask/main_revised.tex line 163 and Table tab:corpora line 173 (1,829 chunks, 60 documents). Protocol line 20."
+  ect_qa:
+    producer: ingest_mhrag_ect
+    tokenizer: cl100k_base
+    window_tokens: 600
+    overlap_tokens: 0
+    short_tail_tokens: 100
+    short_tail_policy: merge_into_previous_or_drop
+    rebuild_in_this_repo: true
+    n_tokens_in_table: "record: median 600, min 102, max 600, total 1,782,860, 3,148 chunks, 480 documents"
+    upstream: "Build data/ect_qa/text_units.parquet with tiktoken cl100k_base, window 600, no overlap, tails under 100 tokens merged when the merge still fits. Parent script ingest_mhrag_ect.py lines 14-16, 23-50, and 151. chunk_text in src/cask/corpus.py follows that function. The raw transcripts are not in this clone."
+    autoq_internal:
+      tokenizer: o200k_base
+      window_tokens: 600
+      overlap_tokens: 100
+      applies_to: question_generation
+      role: main_queries
+      evidence: "benchmarkqed/ect_qa/settings_autoq.yaml lines 1-4. EXPERIMENT_RECORD.md line 20. prep_autoq_new_corpora.py line 18 writes that block, and lines 57-66 export the already built parquet to input/text_units.csv. Protocol line 31."
+    evidence: "benchmarkqed/ect_qa/EXPERIMENT_RECORD.md lines 9-11 and 110. paper_cask/main_revised.tex line 163 and Table tab:corpora line 174."

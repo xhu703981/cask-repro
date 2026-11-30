@@ -1,0 +1,15 @@
+id: 00_paper_formula
+title: Paper formula budgets
+kind: estimate
+api: false
+formula: khat
+b_definition: all_pairs
+evaluation_pool: 350
+command: python -m cask estimate --config configs/experiments/00_paper_formula.yaml --output results/runs/00_paper_formula.csv
+shipped_dir: results/paper/00_key_tables
+historical_script: archive/legacy_scripts/cask_ablation.py
+note: Computes K_hat with the paper formula and writes K_eval only in a separate column when evaluation_pool is set. The shipped CSVs in results/paper/00_key_tables were not produced by this formula.
+inputs:
+  - embeddings_gte-large-en-v1.5/{corpus}_doc_emb.npy
+  - embeddings_gte-large-en-v1.5/{corpus}_{qtype}_q_emb.npy
+  - benchmarkqed/{corpus}/queries/{qtype}.json

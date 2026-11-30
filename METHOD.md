@@ -1,14 +1,23 @@
-﻿# Method card: ungated residual-k3
+﻿# Method
 
-**Claim.** Fixed-K forces a bad tradeoff (weak on global queries or wasteful on local). Residual-k3 assigns depth per query so quality stays competitive with a deep fixed budget while using fewer tokens on average. Primary evaluation is non-inferior quality + significant token savings (esp. vs fixed-300), stratified by local/global — not "beat every fixed baseline winrate."
+CASK estimates the number of passages to give a query. The manuscript states it in `paper_cask/main_revised.tex`.
 
-**Algorithm (per query).**
-1. Dense scores `c = D q`; order by descending cosine.
-2. Soft-support `K0 = support(c)` with `support(c) = sum exp((c - max(c)) / std(c))`.
-3. Thin QR on top-`k*=3` doc vectors; project corpus onto orthogonal complement; renormalize → `D'`.
-4. `K3 = clip(ceil(support(D' q)), 1, 300)`.
-5. Rerank dense top-350 with bge-reranker-v2-m3; feed top-`K3` chunks to the generator.
+Passages and the query are unit-norm embeddings. Cosine is their dot product. `l2_normalize` in `src/cask/method.py` enforces unit length and raises on a zero row.
 
-**Complexity.** K selection is `O(N d k*)` with `k*=3` → `O(Nd)` (same order as one dense pass). End-to-end dominated by reranker + LLM.
+`b` is the mean pairwise cosine,
 
-**Time complexity note:** see chat 2026-09-24.
+`b = (||sum_i d_i||^2 - N) / (N * (N - 1))`.
+
+The temperature is `T = sqrt(b / (1 - b))`. `b` must be strictly between 0 and 1. The code does not clamp it.
+
+For scores `s_i`, `z_i = (max s - s_i) / sigma(s)`. Sigma is the population standard deviation of the N scores. A zero sigma raises. The code does not substitute `1e-10`.
+
+Soft support is `S_T = sum_i exp(-z_i / T)`.
+
+The estimate is `K_hat = max(1, ceil(T^2 * S_T))`. The `max(1, ...)` and the ceiling are the paper formula. The function `estimate_k` takes scores and a temperature. It has no pool size, no `n_ref`, and no maximum K.
+
+The main experiment then sets `K_eval = min(K_hat, 350)`. Every compared method reads the same reranked list of 350 passages. That 350 is an execution limit. It is set in `configs/primary_pipeline.yaml` and in estimate configs that ask for a `K_eval` column. It is not in `configs/cask_method.yaml`.
+
+## Earlier rule used by the shipped tables
+
+`results/paper/00_key_tables/gte_budgets_360.csv` matches `max(1, ceil(S_T * 3037 / N))`, with `b` averaged over pairs from different documents, and then the 350 pool cut. `archive/legacy_scripts/cask_ablation.py` checks that identity. The manuscript replaced this rule with `T^2 * S_T` and the all-pairs `b`. The old rule is only `configs/experiments/00_published_budgets.yaml`, where `n_ref` is set to 3037 in the file.

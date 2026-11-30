@@ -1,0 +1,43 @@
+# Main experiment chain. Numbers here are execution settings, not estimator parameters.
+embedding_model: Alibaba-NLP/gte-large-en-v1.5
+embedding_dir: embeddings_gte-large-en-v1.5
+dense_candidate_pool: 350
+reranker: BAAI/bge-reranker-v2-m3
+generator_config: configs/generation_script.yaml
+paper: "paper_cask/main_revised.tex, experimental setup paragraph"
+stages:
+  - corpus
+  - embed
+  - retrieve
+  - estimate
+  - generate
+  - evaluate
+run_dir: results/runs/primary
+corpora: configs/corpora.yaml
+embeddings: configs/embeddings.yaml
+baselines: configs/baselines.yaml
+generation: configs/generation_script.yaml
+evaluation: configs/evaluation.yaml
+estimate: configs/experiments/00_paper_formula.yaml
+method: configs/cask_method.yaml
+k_scores: dense_full_corpus
+context_order: reranked_pool
+embed_under_run_dir: false
+rerank_cache_under_run_dir: false
+analysis_under_run_dir: false
+labels: results/gte_mainline/relevance_annotations/full_top500_evaluation/annotations.jsonl
+labels_format: jsonl
+retrieve:
+  dense_candidate_pool: 350
+  reranker: BAAI/bge-reranker-v2-m3
+  reranker_max_length: 8192
+  reranker_batch: 4
+  reranker_backend: cross_encoder
+  rerank_cache: caches/bge_m3_rerank_gte_top350.json
+  hybrid:
+    dense_weight: 0.80
+    bm25_weight: 0.20
+    rrf_constant: 60
+    token_pattern: "[A-Za-z0-9]+"
+    rank_origin: 1
+    tie_break: dense_rank

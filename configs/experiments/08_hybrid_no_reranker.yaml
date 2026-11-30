@@ -1,0 +1,13 @@
+id: 08_hybrid_no_reranker
+title: Hybrid ranker without a reranker
+kind: historical
+api: true
+command: python archive/legacy_scripts/hybrid_no_reranker_full.py
+shipped_dir: results/paper/08_hybrid_no_reranker
+historical_script: archive/legacy_scripts/hybrid_no_reranker_full.py
+note: Running this script calls the generator and the judge. Weight selection is archive/legacy_scripts/select_hybrid_weight.py. Both read results/gte_mainline. The locked weights are in configs/baselines.yaml under hybrid_rrf.
+inputs:
+  - results/gte_mainline/full_common_component_vs_surprise/budgets.csv
+  - data/ap_news/text_units.parquet
+  - data/podcast/text_units.parquet
+  - data/ect_qa/text_units.parquet

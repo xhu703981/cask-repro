@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Paper figures for CASK. All numbers are read from `result for paper/`; rerun after the
+"""Paper figures for CASK. All numbers are read from `results/paper/`; rerun after the
 package is regenerated with the final K formula."""
 from pathlib import Path
 
@@ -7,7 +7,7 @@ import matplotlib.pyplot as plt
 import pandas as pd
 
 HERE = Path(__file__).resolve().parent
-PKG = HERE.parents[1] / "result for paper"
+PKG = HERE.parents[1] / "results" / "paper"
 BLUE, ORANGE = "#2a78d6", "#eb6834"      # validated categorical pair (CVD dE 24.7)
 INK, MUTED, GRID = "#1f1f1f", "#6b6b6b", "#e4e4e4"
 CORPORA = [("ap_news", "AP News"), ("podcast", "Podcast"), ("ect_qa", "Earnings calls")]
