@@ -1,0 +1,4 @@
+primary_google/gemini-2.5-flash,adaptive,TIE,baseline
+adaptive,75,4,0
+TIE,34,57,13
+baseline,2,4,21

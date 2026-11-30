@@ -1,0 +1,12 @@
+{
+  "alpha_dense": 0.8,
+  "alpha_bm25": 0.19999999999999996,
+  "rrf_k": 60,
+  "selection_split": "pre-existing pilot 60",
+  "selection_metric": "mean lower-bound nDCG@K0",
+  "holdout_n": 300,
+  "holdout_delta_ndcg_vs_dense": 0.012525797947914512,
+  "holdout_delta_ci_lo": 0.009499653718922814,
+  "holdout_delta_ci_hi": 0.015624341610952051,
+  "holdout_p_vs_dense": 0.0
+}

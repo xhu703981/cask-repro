@@ -1,0 +1,5 @@
+corpus,qtype,scope,question_id,K,iterations_used,stop_reason,final_conf,c_tok,c_con,v_ret,K0,k_step,T_max,tau,candidate_pool,model,signal1_kind,prompt_tokens,completion_tokens,total_tokens,context_tokens,wall_sec
+ap_news,data_local,local,fbfde739-1902-4b2d-bc37-1057036779f1,300,9,budget_exhausted,0.2807,0.3333,0.8065,0.0281,10,40,9,0.6,350,google/gemini-2.5-flash,self_consistency,2507498,26757,2534255,166349,160.877
+ap_news,data_local,local,d284bcbd-bae5-4131-8d47-051578d1d85c,300,9,budget_exhausted,0.2806,0.3333,0.6214,0.0646,10,40,9,0.6,350,google/gemini-2.5-flash,self_consistency,1966842,6918,1973760,161615,104.445
+ap_news,data_local,local,50d1fa27-c4e4-4e08-8b3f-c8cf6c3c74e1,300,9,budget_exhausted,0.2747,0.3333,0.7877,0.0077,10,40,9,0.6,350,google/gemini-2.5-flash,self_consistency,2216174,19119,2235293,166105,122.787
+ap_news,data_local,local,560ae821-dca5-4ef5-a408-75c5dec0303b,300,9,budget_exhausted,0.2821,0.3333,0.7927,0.0365,10,40,9,0.6,350,google/gemini-2.5-flash,self_consistency,2532460,19107,2551567,162705,87.927

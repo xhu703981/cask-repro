@@ -1,0 +1,1439 @@
+[
+    {
+        "id": "1d4b3c8f-fbbd-465c-a305-f4a647952e45",
+        "text": "What ethical implications of AI in healthcare does Kevin Scott highlight in his discussions?",
+        "question_type": "activity_local",
+        "references": [
+            "Kevin Scott: (The Chief Technology Officer of Microsoft, who emphasizes the need for AI to provide human-centered benefits and discusses the ethical implications of AI in healthcare. His perspective is relevant for analyzing how AI can enhance healthcare accessibility and quality.)",
+            "David Kirtley: (A technology innovator who discusses the importance of building on previous work in technology and the ethical implications of new inventions. His perspective is relevant to understanding how AI technologies in healthcare should be developed with respect to existing ethical frameworks and societal impacts.)",
+            "Fei-Fei Li: (A prominent AI researcher who discusses the importance of human-centered AI and its implications in various fields, including healthcare. Her insights on the ethical considerations of AI development are crucial for understanding how AI can be applied responsibly in healthcare settings.)",
+            "Human-Centered AI: (A concept that focuses on designing AI systems that prioritize human welfare and ethical considerations. This is particularly relevant in healthcare, where AI applications must consider patient rights and equitable access to services.)",
+            "AI in Healthcare: (The application of artificial intelligence technologies in healthcare settings, which raises various ethical considerations regarding accessibility, quality of care, and the potential for bias. This topic is central to the user's task of analyzing ethical discussions in podcasts.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "AI Researchers interested in the ethical implications of AI development.",
+            "task": "Analyze podcast discussions on the ethical considerations of AI in healthcare.",
+            "entities": [
+                "Kevin Scott: The Chief Technology Officer of Microsoft, who emphasizes the need for AI to provide human-centered benefits and discusses the ethical implications of AI in healthcare."
+            ],
+            "reference_count": 5,
+            "reference_coverage": 0.2,
+            "min_reference_similarity": 0.5350946780673353,
+            "max_reference_similarity": 0.7291563901531228,
+            "mean_reference_similarity": 0.6313811297747357,
+            "intra_inter_similarity_ratio": 1.4237134984499915
+        }
+    },
+    {
+        "id": "0ee0bd55-92b7-430a-9991-a696f65bb97b",
+        "text": "How does Fei-Fei Li address the concept of human-centered AI in relation to ethical considerations in healthcare?",
+        "question_type": "activity_local",
+        "references": [
+            "Kevin Scott: (The Chief Technology Officer of Microsoft, who emphasizes the need for AI to provide human-centered benefits and discusses the ethical implications of AI in healthcare. His perspective is relevant for analyzing how AI can enhance healthcare accessibility and quality.)",
+            "David Kirtley: (A technology innovator who discusses the importance of building on previous work in technology and the ethical implications of new inventions. His perspective is relevant to understanding how AI technologies in healthcare should be developed with respect to existing ethical frameworks and societal impacts.)",
+            "Fei-Fei Li: (A prominent AI researcher who discusses the importance of human-centered AI and its implications in various fields, including healthcare. Her insights on the ethical considerations of AI development are crucial for understanding how AI can be applied responsibly in healthcare settings.)",
+            "Human-Centered AI: (A concept that focuses on designing AI systems that prioritize human welfare and ethical considerations. This is particularly relevant in healthcare, where AI applications must consider patient rights and equitable access to services.)",
+            "AI in Healthcare: (The application of artificial intelligence technologies in healthcare settings, which raises various ethical considerations regarding accessibility, quality of care, and the potential for bias. This topic is central to the user's task of analyzing ethical discussions in podcasts.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "AI Researchers interested in the ethical implications of AI development.",
+            "task": "Analyze podcast discussions on the ethical considerations of AI in healthcare.",
+            "entities": [
+                "Fei-Fei Li: A prominent AI researcher who discusses the importance of human-centered AI and its implications in various fields, including healthcare."
+            ],
+            "reference_count": 5,
+            "reference_coverage": 0.2,
+            "min_reference_similarity": 0.49833542155646315,
+            "max_reference_similarity": 0.8373780796060766,
+            "mean_reference_similarity": 0.6510065073072709,
+            "intra_inter_similarity_ratio": 1.4981804378256616
+        }
+    },
+    {
+        "id": "9b523193-2be3-4230-97f6-3d8b10418561",
+        "text": "How does Fei-Fei Li's emphasis on human-centered AI contribute to interdisciplinary approaches in addressing the ethical implications of AI development?",
+        "question_type": "activity_local",
+        "references": [
+            "Human-Centered AI: (A concept that focuses on designing AI systems that prioritize human benefits and ethical considerations, making it a key topic in discussions about AI ethics.)",
+            "Reid Hoffman: (Reid Hoffman, co-founder of LinkedIn, emphasizes the importance of learning from past experiences and the role of ethical considerations in business strategies. His perspective on the intersection of technology and ethics is relevant for AI researchers exploring ethical implications.)",
+            "Fei-Fei Li: (A prominent figure in AI research, Fei-Fei Li emphasizes the importance of human-centered AI and interdisciplinary approaches, which are crucial for understanding the ethical implications of AI development.)",
+            "Kevin Scott: (As a leader in AI technology, Kevin Scott discusses the need for a multidisciplinary effort in AI development, highlighting the roles of ethicists, philosophers, and other fields in shaping AI ethics.)",
+            "Interdisciplinary Approaches: (Refers to the collaboration of various fields such as philosophy, ethics, and economics in AI development, which is essential for addressing the ethical implications of AI technologies.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "AI Researchers interested in the ethical implications of AI development.",
+            "task": "Compile a report on interdisciplinary approaches to AI ethics from the dataset.",
+            "entities": [
+                "Human-Centered AI: A concept that focuses on designing AI systems that prioritize human benefits and ethical considerations, making it a key topic in discussions about AI ethics.",
+                "Fei-Fei Li: A prominent figure in AI research, Fei-Fei Li emphasizes the importance of human-centered AI and interdisciplinary approaches, which are crucial for understanding the ethical implications of AI development."
+            ],
+            "reference_count": 5,
+            "reference_coverage": 0.4,
+            "min_reference_similarity": 0.4799754509461591,
+            "max_reference_similarity": 0.8486040516016662,
+            "mean_reference_similarity": 0.6579149919373991,
+            "intra_inter_similarity_ratio": 1.4817994224703277
+        }
+    },
+    {
+        "id": "5fd8795c-db80-4f10-82c3-d09f9352eaea",
+        "text": "What role does Kevin Scott attribute to interdisciplinary approaches in shaping the ethical framework for AI development?",
+        "question_type": "activity_local",
+        "references": [
+            "Human-Centered AI: (A concept that focuses on designing AI systems that prioritize human benefits and ethical considerations, making it a key topic in discussions about AI ethics.)",
+            "Reid Hoffman: (Reid Hoffman, co-founder of LinkedIn, emphasizes the importance of learning from past experiences and the role of ethical considerations in business strategies. His perspective on the intersection of technology and ethics is relevant for AI researchers exploring ethical implications.)",
+            "Fei-Fei Li: (A prominent figure in AI research, Fei-Fei Li emphasizes the importance of human-centered AI and interdisciplinary approaches, which are crucial for understanding the ethical implications of AI development.)",
+            "Kevin Scott: (As a leader in AI technology, Kevin Scott discusses the need for a multidisciplinary effort in AI development, highlighting the roles of ethicists, philosophers, and other fields in shaping AI ethics.)",
+            "Interdisciplinary Approaches: (Refers to the collaboration of various fields such as philosophy, ethics, and economics in AI development, which is essential for addressing the ethical implications of AI technologies.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "AI Researchers interested in the ethical implications of AI development.",
+            "task": "Compile a report on interdisciplinary approaches to AI ethics from the dataset.",
+            "entities": [
+                "Kevin Scott: As a leader in AI technology, Kevin Scott discusses the need for a multidisciplinary effort in AI development, highlighting the roles of ethicists, philosophers, and other fields in shaping AI ethics.",
+                "Interdisciplinary Approaches: Refers to the collaboration of various fields such as philosophy, ethics, and economics in AI development, which is essential for addressing the ethical implications of AI technologies."
+            ],
+            "reference_count": 5,
+            "reference_coverage": 0.4,
+            "min_reference_similarity": 0.48697809668701275,
+            "max_reference_similarity": 0.8115747905210391,
+            "mean_reference_similarity": 0.6046829230871352,
+            "intra_inter_similarity_ratio": 1.460647673439764
+        }
+    },
+    {
+        "id": "f458bb04-c3d1-4083-bb49-981284876b55",
+        "text": "How does Fei-Fei Li's emphasis on human-centered AI influence public opinion on the ethical implications of AI development?",
+        "question_type": "activity_local",
+        "references": [
+            "Fei-Fei Li: (A prominent figure in AI research who emphasizes the importance of human-centered AI and interdisciplinary collaboration in AI development, which is crucial for addressing ethical implications in AI. Her work directly relates to understanding public opinion on AI ethics.)",
+            "Interdisciplinary collaboration: (The approach of involving various fields such as philosophy, ethics, and economics in AI development, which is vital for addressing ethical concerns and shaping public opinion. This collaboration is key to understanding the broader implications of AI ethics.)",
+            "Kevin Scott: (A key voice in AI discussions who advocates for the ethical use of AI technologies to enhance human benefits, highlighting the need for equitable distribution of AI's advantages. His insights are vital for analyzing trends in public opinion regarding AI ethics.)",
+            "Human-centered AI: (A concept that focuses on designing AI systems that prioritize human values and ethics, essential for understanding public opinion on AI ethics. This concept is central to discussions about the ethical implications of AI development.)",
+            "Reid Hoffman: (Co-founder of LinkedIn and a prominent figure in the tech industry, he discusses the balance between innovation and ethical considerations in business strategies. His insights are relevant to understanding the ethical implications of AI development and the public's perception of technology's role in society.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "AI Researchers interested in the ethical implications of AI development.",
+            "task": "Identify trends in public opinion regarding AI ethics from the transcripts.",
+            "entities": [
+                "Fei-Fei Li: A prominent figure in AI research who emphasizes the importance of human-centered AI and interdisciplinary collaboration in AI development.",
+                "Human-centered AI: A concept that focuses on designing AI systems that prioritize human values and ethics."
+            ],
+            "reference_count": 5,
+            "reference_coverage": 0.4,
+            "min_reference_similarity": 0.497723342780243,
+            "max_reference_similarity": 0.8133621258535605,
+            "mean_reference_similarity": 0.6009329162261625,
+            "intra_inter_similarity_ratio": 1.4791172207634433
+        }
+    },
+    {
+        "id": "e513eb6f-e233-4489-93dd-72947787c471",
+        "text": "In what ways does Kevin Scott's advocacy for ethical AI use reflect trends in public opinion shaped by interdisciplinary collaboration?",
+        "question_type": "activity_local",
+        "references": [
+            "Fei-Fei Li: (A prominent figure in AI research who emphasizes the importance of human-centered AI and interdisciplinary collaboration in AI development, which is crucial for addressing ethical implications in AI. Her work directly relates to understanding public opinion on AI ethics.)",
+            "Interdisciplinary collaboration: (The approach of involving various fields such as philosophy, ethics, and economics in AI development, which is vital for addressing ethical concerns and shaping public opinion. This collaboration is key to understanding the broader implications of AI ethics.)",
+            "Kevin Scott: (A key voice in AI discussions who advocates for the ethical use of AI technologies to enhance human benefits, highlighting the need for equitable distribution of AI's advantages. His insights are vital for analyzing trends in public opinion regarding AI ethics.)",
+            "Human-centered AI: (A concept that focuses on designing AI systems that prioritize human values and ethics, essential for understanding public opinion on AI ethics. This concept is central to discussions about the ethical implications of AI development.)",
+            "Reid Hoffman: (Co-founder of LinkedIn and a prominent figure in the tech industry, he discusses the balance between innovation and ethical considerations in business strategies. His insights are relevant to understanding the ethical implications of AI development and the public's perception of technology's role in society.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "AI Researchers interested in the ethical implications of AI development.",
+            "task": "Identify trends in public opinion regarding AI ethics from the transcripts.",
+            "entities": [
+                "Kevin Scott: A key voice in AI discussions who advocates for the ethical use of AI technologies to enhance human benefits.",
+                "Interdisciplinary collaboration: The approach of involving various fields such as philosophy, ethics, and economics in AI development."
+            ],
+            "reference_count": 5,
+            "reference_coverage": 0.4,
+            "min_reference_similarity": 0.5294188353430321,
+            "max_reference_similarity": 0.761942812926458,
+            "mean_reference_similarity": 0.6023770958335254,
+            "intra_inter_similarity_ratio": 1.4391704710076112
+        }
+    },
+    {
+        "id": "14311ecd-47ee-4c89-9688-053f2afe13d6",
+        "text": "How can Kevin Scott's perspectives on the societal impacts of AI inform lesson plans that address ethical considerations in AI education?",
+        "question_type": "activity_local",
+        "references": [
+            "Kevin Scott: (The Chief Technology Officer of Microsoft, who discusses the societal impacts of AI and the importance of human-centered benefits. His perspectives can guide educators in creating lesson plans that address ethical considerations and the societal implications of AI.)",
+            "Fei-Fei Li: (A prominent figure in AI research, known for her work on ImageNet and human-centered AI. Her insights into the intersection of AI and human intelligence can help educators develop lessons that emphasize the importance of interdisciplinary approaches in AI education.)",
+            "Human-Centered AI: (An approach to AI that emphasizes the importance of designing AI systems that prioritize human needs and ethical considerations. This concept is crucial for educators to incorporate into their curriculum to foster responsible AI development.)",
+            "Danielle Feinberg: (Danielle Feinberg is a passionate advocate for mentoring young computer scientists and promoting STEM education. She shares her experiences from working at Pixar to inspire students about the intersection of technology and creativity, making her insights valuable for educators looking to integrate AI topics into their curriculum.)",
+            "ImageNet: (A large visual database designed for use in visual object recognition software research. It serves as a foundational dataset in AI education, providing a practical example for lessons on machine learning and computer vision.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "Educators looking to integrate AI topics into their curriculum.",
+            "task": "Develop lesson plans based on the dataset's insights into AI and education.",
+            "entities": [
+                "Kevin Scott: The Chief Technology Officer of Microsoft, who discusses the societal impacts of AI and the importance of human-centered benefits."
+            ],
+            "reference_count": 5,
+            "reference_coverage": 0.2,
+            "min_reference_similarity": 0.29006486706302037,
+            "max_reference_similarity": 0.7693205044183097,
+            "mean_reference_similarity": 0.5023298344292619,
+            "intra_inter_similarity_ratio": 1.192559826032303
+        }
+    },
+    {
+        "id": "f55f429b-5084-472b-a448-176d89937d37",
+        "text": "In what ways can Fei-Fei Li's insights into human-centered AI enhance interdisciplinary approaches in AI lesson plans for educators?",
+        "question_type": "activity_local",
+        "references": [
+            "Kevin Scott: (The Chief Technology Officer of Microsoft, who discusses the societal impacts of AI and the importance of human-centered benefits. His perspectives can guide educators in creating lesson plans that address ethical considerations and the societal implications of AI.)",
+            "Fei-Fei Li: (A prominent figure in AI research, known for her work on ImageNet and human-centered AI. Her insights into the intersection of AI and human intelligence can help educators develop lessons that emphasize the importance of interdisciplinary approaches in AI education.)",
+            "Human-Centered AI: (An approach to AI that emphasizes the importance of designing AI systems that prioritize human needs and ethical considerations. This concept is crucial for educators to incorporate into their curriculum to foster responsible AI development.)",
+            "Danielle Feinberg: (Danielle Feinberg is a passionate advocate for mentoring young computer scientists and promoting STEM education. She shares her experiences from working at Pixar to inspire students about the intersection of technology and creativity, making her insights valuable for educators looking to integrate AI topics into their curriculum.)",
+            "ImageNet: (A large visual database designed for use in visual object recognition software research. It serves as a foundational dataset in AI education, providing a practical example for lessons on machine learning and computer vision.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "Educators looking to integrate AI topics into their curriculum.",
+            "task": "Develop lesson plans based on the dataset's insights into AI and education.",
+            "entities": [
+                "Fei-Fei Li: A prominent figure in AI research, known for her work on ImageNet and human-centered AI."
+            ],
+            "reference_count": 5,
+            "reference_coverage": 0.2,
+            "min_reference_similarity": 0.33937233424161195,
+            "max_reference_similarity": 0.7805400945380279,
+            "mean_reference_similarity": 0.5614777684212479,
+            "intra_inter_similarity_ratio": 1.400812820416609
+        }
+    },
+    {
+        "id": "cd7e6600-a7e0-487d-8a89-8335c88954e9",
+        "text": "How can the innovative approaches of Simone Giertz and Danielle Feinberg inspire educators to create engaging resources for teaching AI concepts?",
+        "question_type": "activity_local",
+        "references": [
+            "Simone Giertz: (Simone Giertz is a creator known for her innovative projects and engaging content that demystifies technology. Her approach to encouraging creativity and understanding in technology can serve as a model for educators looking to make AI concepts accessible and exciting for students.)",
+            "Fei-Fei Li: (A prominent figure in AI research, Fei-Fei Li discusses the intersection of AI with human intelligence and the importance of human-centered AI, making her insights valuable for educators looking to teach AI concepts.)",
+            "Natural Language Processing: (A key area of AI that involves the interaction between computers and human language, relevant for educators to include in discussions about AI applications and technologies.)",
+            "Danielle Feinberg: (Danielle Feinberg is a computer scientist and director of photography at Pixar, known for her passion for mentoring young computer scientists and promoting STEM education. Her work in engaging students with the math, science, and coding behind animated films can serve as an inspiring example for educators looking to teach AI concepts through creative mediums.)",
+            "Human-centered AI: (A concept discussed by various speakers, emphasizing the need for AI development to consider human benefits and ethical implications, which is crucial for educators to address in their curriculum.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "Educators looking to integrate AI topics into their curriculum.",
+            "task": "Create a resource guide for teaching AI concepts using podcast transcripts.",
+            "entities": [
+                "Simone Giertz: a creator known for her innovative projects and engaging content that demystifies technology",
+                "Danielle Feinberg: a computer scientist and director of photography at Pixar, known for her passion for mentoring young computer scientists"
+            ],
+            "reference_count": 5,
+            "reference_coverage": 0.4,
+            "min_reference_similarity": 0.39947687202772786,
+            "max_reference_similarity": 0.722597657735622,
+            "mean_reference_similarity": 0.5655999450068873,
+            "intra_inter_similarity_ratio": 1.461239290651161
+        }
+    },
+    {
+        "id": "bd349db4-d114-4c0d-9172-424d585b9d6a",
+        "text": "What insights from Fei-Fei Li on human-centered AI can educators incorporate into their curriculum to address ethical implications in AI?",
+        "question_type": "activity_local",
+        "references": [
+            "Simone Giertz: (Simone Giertz is a creator known for her innovative projects and engaging content that demystifies technology. Her approach to encouraging creativity and understanding in technology can serve as a model for educators looking to make AI concepts accessible and exciting for students.)",
+            "Fei-Fei Li: (A prominent figure in AI research, Fei-Fei Li discusses the intersection of AI with human intelligence and the importance of human-centered AI, making her insights valuable for educators looking to teach AI concepts.)",
+            "Natural Language Processing: (A key area of AI that involves the interaction between computers and human language, relevant for educators to include in discussions about AI applications and technologies.)",
+            "Danielle Feinberg: (Danielle Feinberg is a computer scientist and director of photography at Pixar, known for her passion for mentoring young computer scientists and promoting STEM education. Her work in engaging students with the math, science, and coding behind animated films can serve as an inspiring example for educators looking to teach AI concepts through creative mediums.)",
+            "Human-centered AI: (A concept discussed by various speakers, emphasizing the need for AI development to consider human benefits and ethical implications, which is crucial for educators to address in their curriculum.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "Educators looking to integrate AI topics into their curriculum.",
+            "task": "Create a resource guide for teaching AI concepts using podcast transcripts.",
+            "entities": [
+                "Fei-Fei Li: a prominent figure in AI research discussing human-centered AI",
+                "Human-centered AI: a concept emphasizing the need for AI development to consider human benefits and ethical implications"
+            ],
+            "reference_count": 5,
+            "reference_coverage": 0.4,
+            "min_reference_similarity": 0.45073791006080577,
+            "max_reference_similarity": 0.8216523340659747,
+            "mean_reference_similarity": 0.5851565662192559,
+            "intra_inter_similarity_ratio": 1.314606440312332
+        }
+    },
+    {
+        "id": "6e2e3b6e-3157-4b70-a798-89e36f7738f2",
+        "text": "How do Neil deGrasse Tyson and Kevin Scott highlight the role of mentorship in inspiring students within STEM fields?",
+        "question_type": "activity_local",
+        "references": [
+            "Neil deGrasse Tyson: (Neil deGrasse Tyson is an influential astrophysicist who emphasizes the importance of role models in education. His perspective on inspiring the next generation aligns with the goals of mentorship programs in STEM.)",
+            "Kevin Scott: (Kevin Scott is a prominent figure in technology and education, discussing the importance of mentorship and the impact of role models in STEM fields. His insights can help evaluate the effectiveness of mentorship programs.)",
+            "Danielle Feinberg: (Danielle Feinberg is a passionate advocate for mentoring young computer scientists and promoting STEM education. She shares her experiences from Pixar to inspire the next generation, making her relevant to evaluating mentorship programs in STEM.)",
+            "Fei-Fei Li: (A prominent figure in AI research, Fei-Fei Li emphasizes the importance of human-centered AI and interdisciplinary approaches, which are crucial for developing effective mentorship programs in STEM fields that integrate AI topics.)",
+            "Human-centered AI: (This concept focuses on designing AI systems that prioritize human benefits and ethical considerations, which is essential for developing effective mentorship programs in STEM that prepare students for responsible AI use.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "Educators looking to integrate AI topics into their curriculum.",
+            "task": "Evaluate the effectiveness of mentorship programs in STEM as discussed in the dataset.",
+            "entities": [
+                "Neil deGrasse Tyson: influential astrophysicist emphasizing the importance of role models in education",
+                "Kevin Scott: prominent figure in technology discussing the impact of role models in STEM"
+            ],
+            "reference_count": 5,
+            "reference_coverage": 0.4,
+            "min_reference_similarity": 0.3891123741962377,
+            "max_reference_similarity": 0.7662256483341348,
+            "mean_reference_similarity": 0.5408934563967576,
+            "intra_inter_similarity_ratio": 2.964893380679901,
+            "is_representative": true
+        }
+    },
+    {
+        "id": "026369f5-c697-4762-8a55-0101778dd932",
+        "text": "In what ways do Danielle Feinberg and Fei-Fei Li contribute to the understanding of effective mentorship programs in STEM that incorporate AI topics?",
+        "question_type": "activity_local",
+        "references": [
+            "Neil deGrasse Tyson: (Neil deGrasse Tyson is an influential astrophysicist who emphasizes the importance of role models in education. His perspective on inspiring the next generation aligns with the goals of mentorship programs in STEM.)",
+            "Kevin Scott: (Kevin Scott is a prominent figure in technology and education, discussing the importance of mentorship and the impact of role models in STEM fields. His insights can help evaluate the effectiveness of mentorship programs.)",
+            "Danielle Feinberg: (Danielle Feinberg is a passionate advocate for mentoring young computer scientists and promoting STEM education. She shares her experiences from Pixar to inspire the next generation, making her relevant to evaluating mentorship programs in STEM.)",
+            "Fei-Fei Li: (A prominent figure in AI research, Fei-Fei Li emphasizes the importance of human-centered AI and interdisciplinary approaches, which are crucial for developing effective mentorship programs in STEM fields that integrate AI topics.)",
+            "Human-centered AI: (This concept focuses on designing AI systems that prioritize human benefits and ethical considerations, which is essential for developing effective mentorship programs in STEM that prepare students for responsible AI use.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "Educators looking to integrate AI topics into their curriculum.",
+            "task": "Evaluate the effectiveness of mentorship programs in STEM as discussed in the dataset.",
+            "entities": [
+                "Danielle Feinberg: advocate for mentoring young computer scientists and promoting STEM education",
+                "Fei-Fei Li: prominent figure in AI research emphasizing human-centered AI"
+            ],
+            "reference_count": 5,
+            "reference_coverage": 0.4,
+            "min_reference_similarity": 0.4117340897466739,
+            "max_reference_similarity": 0.7566179724538871,
+            "mean_reference_similarity": 0.5797590219584287,
+            "intra_inter_similarity_ratio": 1.6651909136446352
+        }
+    },
+    {
+        "id": "c457b16c-74cc-4fe2-9e4a-6fc345e60e34",
+        "text": "How does the ImageNet dataset contribute to advancements in medical imaging and diagnostics through AI applications?",
+        "question_type": "activity_local",
+        "references": [
+            "ImageNet: (A large dataset used for training AI models in object recognition, which has implications for medical imaging and diagnostics in healthcare. Understanding its role can help healthcare professionals leverage AI for better diagnostic tools.)",
+            "David Baker: (A researcher involved in the design of proteins for drug development, highlighting the role of AI in biomedicine. His work represents a significant application of AI in healthcare, particularly in drug discovery and development.)",
+            "Kevin Scott: (A key advocate for the application of AI in various fields, including healthcare. He discusses the potential of AI to improve healthcare accessibility and quality, making his insights relevant for healthcare professionals exploring AI applications.)",
+            "Fei-Fei Li: (A prominent figure in AI research, particularly in the intersection of AI and healthcare. Her work emphasizes the importance of human-centered AI, which is crucial for developing AI applications that enhance healthcare delivery.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "Healthcare professionals exploring AI applications in their field.",
+            "task": "Review case studies from the dataset on AI's impact on healthcare delivery.",
+            "entities": [
+                "ImageNet: A large dataset used for training AI models in object recognition, which has implications for medical imaging and diagnostics in healthcare."
+            ],
+            "reference_count": 4,
+            "reference_coverage": 0.25,
+            "min_reference_similarity": 0.3763550413449783,
+            "max_reference_similarity": 0.7815692161755297,
+            "mean_reference_similarity": 0.496461083527992,
+            "intra_inter_similarity_ratio": 1.5113612574296802
+        }
+    },
+    {
+        "id": "833beb92-da66-4cfc-87fe-249e1feaffd2",
+        "text": "What insights does Fei-Fei Li provide regarding the development of human-centered AI applications in healthcare delivery?",
+        "question_type": "activity_local",
+        "references": [
+            "ImageNet: (A large dataset used for training AI models in object recognition, which has implications for medical imaging and diagnostics in healthcare. Understanding its role can help healthcare professionals leverage AI for better diagnostic tools.)",
+            "David Baker: (A researcher involved in the design of proteins for drug development, highlighting the role of AI in biomedicine. His work represents a significant application of AI in healthcare, particularly in drug discovery and development.)",
+            "Kevin Scott: (A key advocate for the application of AI in various fields, including healthcare. He discusses the potential of AI to improve healthcare accessibility and quality, making his insights relevant for healthcare professionals exploring AI applications.)",
+            "Fei-Fei Li: (A prominent figure in AI research, particularly in the intersection of AI and healthcare. Her work emphasizes the importance of human-centered AI, which is crucial for developing AI applications that enhance healthcare delivery.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "Healthcare professionals exploring AI applications in their field.",
+            "task": "Review case studies from the dataset on AI's impact on healthcare delivery.",
+            "entities": [
+                "Fei-Fei Li: A prominent figure in AI research, particularly in the intersection of AI and healthcare."
+            ],
+            "reference_count": 4,
+            "reference_coverage": 0.25,
+            "min_reference_similarity": 0.4319428197440677,
+            "max_reference_similarity": 0.7831628481801984,
+            "mean_reference_similarity": 0.5788057122685252,
+            "intra_inter_similarity_ratio": 1.3039744261679218
+        }
+    },
+    {
+        "id": "d3102acf-78fc-4504-93c3-cd6bb0f3ab5f",
+        "text": "What are the key considerations for healthcare professionals when implementing AI technologies to improve patient care in clinical settings?",
+        "question_type": "activity_local",
+        "references": [
+            "AI in Healthcare: (The application of artificial intelligence technologies in clinical settings to improve patient care, streamline operations, and enhance decision-making processes. This is highly relevant as healthcare professionals are exploring best practices for implementing AI technologies effectively in their field.)",
+            "Clinical Decision Support Systems (CDSS): (AI-driven tools that assist healthcare providers in making clinical decisions by analyzing data and providing evidence-based recommendations. Understanding CDSS is essential for healthcare professionals looking to implement AI technologies in clinical settings.)",
+            "Interoperability in Healthcare AI: (The ability of different AI systems and healthcare technologies to work together and share data seamlessly. This is important for healthcare professionals to consider when implementing AI solutions to ensure they can integrate with existing systems.)",
+            "Data Privacy and Security in AI: (Concerns and regulations surrounding the protection of patient data when implementing AI technologies in healthcare. This is relevant as healthcare professionals must ensure compliance and safeguard patient information during AI integration.)",
+            "Best Practices for AI Implementation: (Guidelines and strategies for effectively integrating AI technologies into clinical workflows, ensuring that healthcare professionals can leverage AI to enhance patient outcomes and operational efficiency. This is crucial for the user's task of identifying effective methods for AI adoption in healthcare.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "Healthcare professionals exploring AI applications in their field.",
+            "task": "Identify best practices for implementing AI technologies in clinical settings.",
+            "entities": [
+                "AI in Healthcare: The application of artificial intelligence technologies in clinical settings to improve patient care, streamline operations, and enhance decision-making processes."
+            ],
+            "reference_count": 5,
+            "reference_coverage": 0.2,
+            "min_reference_similarity": 0.3989867022143849,
+            "max_reference_similarity": 0.7565512575859957,
+            "mean_reference_similarity": 0.6433118798050715,
+            "intra_inter_similarity_ratio": 1.4266760790024373
+        }
+    },
+    {
+        "id": "05810197-006a-4afd-8fd6-3896f4339273",
+        "text": "What best practices should healthcare professionals follow to ensure successful integration of AI technologies into their clinical workflows?",
+        "question_type": "activity_local",
+        "references": [
+            "AI in Healthcare: (The application of artificial intelligence technologies in clinical settings to improve patient care, streamline operations, and enhance decision-making processes. This is highly relevant as healthcare professionals are exploring best practices for implementing AI technologies effectively in their field.)",
+            "Clinical Decision Support Systems (CDSS): (AI-driven tools that assist healthcare providers in making clinical decisions by analyzing data and providing evidence-based recommendations. Understanding CDSS is essential for healthcare professionals looking to implement AI technologies in clinical settings.)",
+            "Interoperability in Healthcare AI: (The ability of different AI systems and healthcare technologies to work together and share data seamlessly. This is important for healthcare professionals to consider when implementing AI solutions to ensure they can integrate with existing systems.)",
+            "Data Privacy and Security in AI: (Concerns and regulations surrounding the protection of patient data when implementing AI technologies in healthcare. This is relevant as healthcare professionals must ensure compliance and safeguard patient information during AI integration.)",
+            "Best Practices for AI Implementation: (Guidelines and strategies for effectively integrating AI technologies into clinical workflows, ensuring that healthcare professionals can leverage AI to enhance patient outcomes and operational efficiency. This is crucial for the user's task of identifying effective methods for AI adoption in healthcare.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "Healthcare professionals exploring AI applications in their field.",
+            "task": "Identify best practices for implementing AI technologies in clinical settings.",
+            "entities": [
+                "Best Practices for AI Implementation: Guidelines and strategies for effectively integrating AI technologies into clinical workflows, ensuring that healthcare professionals can leverage AI to enhance patient outcomes and operational efficiency."
+            ],
+            "reference_count": 5,
+            "reference_coverage": 0.2,
+            "min_reference_similarity": 0.39490895321439834,
+            "max_reference_similarity": 0.8157567401359994,
+            "mean_reference_similarity": 0.6489180531371563,
+            "intra_inter_similarity_ratio": 1.5650292872000084
+        }
+    },
+    {
+        "id": "22822b92-4d21-4024-b4da-4b61a5acbb63",
+        "text": "What potential benefits does AI in patient care offer in terms of transforming healthcare technology and improving patient outcomes?",
+        "question_type": "activity_local",
+        "references": [
+            "Healthcare Technology: (Technological innovations used in the healthcare sector, including AI, that can transform patient care delivery. This is relevant as it encompasses the tools and systems that healthcare professionals will need to evaluate for potential benefits and risks.)",
+            "AI in Patient Care: (The application of artificial intelligence technologies in healthcare settings to improve patient outcomes, streamline processes, and enhance decision-making. This is relevant as healthcare professionals are exploring how AI can benefit patient care and what risks may arise from its implementation.)",
+            "Patient Safety: (The prevention of errors and adverse effects to patients associated with healthcare. Understanding the implications of AI on patient safety is crucial for healthcare professionals assessing the risks of AI applications in patient care.)",
+            "Data Privacy: (The protection of personal health information in the context of AI applications in healthcare. This is relevant as healthcare professionals must understand the risks associated with data handling and patient confidentiality when implementing AI solutions.)",
+            "Ethical Considerations in AI: (The moral implications and responsibilities associated with the use of AI in healthcare, including issues of bias, privacy, and consent. This is important for healthcare professionals to consider when assessing the risks of AI in patient care.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "Healthcare professionals exploring AI applications in their field.",
+            "task": "Assess the potential benefits and risks of AI in patient care as discussed in the podcasts.",
+            "entities": [
+                "Healthcare Technology: Technological innovations used in the healthcare sector, including AI, that can transform patient care delivery.",
+                "AI in Patient Care: The application of artificial intelligence technologies in healthcare settings to improve patient outcomes, streamline processes, and enhance decision-making."
+            ],
+            "reference_count": 5,
+            "reference_coverage": 0.4,
+            "min_reference_similarity": 0.5733149017705023,
+            "max_reference_similarity": 0.7733421609576325,
+            "mean_reference_similarity": 0.6484089601139172,
+            "intra_inter_similarity_ratio": 1.6155649078041585,
+            "is_representative": true
+        }
+    },
+    {
+        "id": "459301ea-a702-4faa-baf3-6e3eb3215aa7",
+        "text": "What risks related to patient safety, data privacy, and ethical considerations should healthcare professionals be aware of when implementing AI in patient care?",
+        "question_type": "activity_local",
+        "references": [
+            "Healthcare Technology: (Technological innovations used in the healthcare sector, including AI, that can transform patient care delivery. This is relevant as it encompasses the tools and systems that healthcare professionals will need to evaluate for potential benefits and risks.)",
+            "AI in Patient Care: (The application of artificial intelligence technologies in healthcare settings to improve patient outcomes, streamline processes, and enhance decision-making. This is relevant as healthcare professionals are exploring how AI can benefit patient care and what risks may arise from its implementation.)",
+            "Patient Safety: (The prevention of errors and adverse effects to patients associated with healthcare. Understanding the implications of AI on patient safety is crucial for healthcare professionals assessing the risks of AI applications in patient care.)",
+            "Data Privacy: (The protection of personal health information in the context of AI applications in healthcare. This is relevant as healthcare professionals must understand the risks associated with data handling and patient confidentiality when implementing AI solutions.)",
+            "Ethical Considerations in AI: (The moral implications and responsibilities associated with the use of AI in healthcare, including issues of bias, privacy, and consent. This is important for healthcare professionals to consider when assessing the risks of AI in patient care.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "Healthcare professionals exploring AI applications in their field.",
+            "task": "Assess the potential benefits and risks of AI in patient care as discussed in the podcasts.",
+            "entities": [
+                "Patient Safety: The prevention of errors and adverse effects to patients associated with healthcare.",
+                "Data Privacy: The protection of personal health information in the context of AI applications in healthcare.",
+                "Ethical Considerations in AI: The moral implications and responsibilities associated with the use of AI in healthcare, including issues of bias, privacy, and consent."
+            ],
+            "reference_count": 5,
+            "reference_coverage": 0.6,
+            "min_reference_similarity": 0.5408793292444819,
+            "max_reference_similarity": 0.8224475024038602,
+            "mean_reference_similarity": 0.7199220507911541,
+            "intra_inter_similarity_ratio": 1.5919189381277608
+        }
+    },
+    {
+        "id": "ff181157-ff02-4a27-a33b-623da40d2416",
+        "text": "How does Fei-Fei Li's emphasis on human-centered AI relate to advancements in Natural Language Processing?",
+        "question_type": "activity_local",
+        "references": [
+            "Fei-Fei Li: (A prominent figure in AI research, Fei-Fei Li discusses the importance of human-centered AI and the interdisciplinary nature of AI development, which is crucial for understanding current trends in AI technology advancements.)",
+            "ImageNet: (A large dataset used for training AI models in object recognition, ImageNet represents a significant advancement in AI technology, particularly in the field of computer vision, which is a current trend in AI research.)",
+            "Reid Hoffman: (Reid Hoffman is a co-founder of LinkedIn and a significant voice in the tech entrepreneurship space. His perspectives on business models and scaling companies are crucial for understanding how AI technology can be integrated into business strategies, which is essential for analyzing current trends in AI advancements.)",
+            "Kevin Scott: (Kevin Scott is a prominent figure in the tech industry, known for his insights on AI and technology advancements. His discussions often revolve around the impact of AI on business strategies and the importance of building on existing technologies, making him highly relevant for analyzing trends in AI technology advancements.)",
+            "Natural Language Processing (NLP): (A field of AI focused on the interaction between computers and human language, NLP is mentioned as a sophisticated system being developed, highlighting a key area of advancement in AI technology.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "Tech entrepreneurs interested in the latest advancements in AI technology.",
+            "task": "Analyze trends in AI technology advancements mentioned in the dataset.",
+            "entities": [
+                "Fei-Fei Li: A prominent figure in AI research discussing human-centered AI",
+                "Natural Language Processing: A field of AI focused on the interaction between computers and human language"
+            ],
+            "reference_count": 5,
+            "reference_coverage": 0.4,
+            "min_reference_similarity": 0.3017463476576919,
+            "max_reference_similarity": 0.7116177249093302,
+            "mean_reference_similarity": 0.4745499960338961,
+            "intra_inter_similarity_ratio": 1.28862519420184
+        }
+    },
+    {
+        "id": "8e0c2a67-e0fa-4dce-9787-c7ee90de10d0",
+        "text": "What role does ImageNet play in the current trends of AI technology advancements as discussed by Kevin Scott?",
+        "question_type": "activity_local",
+        "references": [
+            "Fei-Fei Li: (A prominent figure in AI research, Fei-Fei Li discusses the importance of human-centered AI and the interdisciplinary nature of AI development, which is crucial for understanding current trends in AI technology advancements.)",
+            "ImageNet: (A large dataset used for training AI models in object recognition, ImageNet represents a significant advancement in AI technology, particularly in the field of computer vision, which is a current trend in AI research.)",
+            "Reid Hoffman: (Reid Hoffman is a co-founder of LinkedIn and a significant voice in the tech entrepreneurship space. His perspectives on business models and scaling companies are crucial for understanding how AI technology can be integrated into business strategies, which is essential for analyzing current trends in AI advancements.)",
+            "Kevin Scott: (Kevin Scott is a prominent figure in the tech industry, known for his insights on AI and technology advancements. His discussions often revolve around the impact of AI on business strategies and the importance of building on existing technologies, making him highly relevant for analyzing trends in AI technology advancements.)",
+            "Natural Language Processing (NLP): (A field of AI focused on the interaction between computers and human language, NLP is mentioned as a sophisticated system being developed, highlighting a key area of advancement in AI technology.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "Tech entrepreneurs interested in the latest advancements in AI technology.",
+            "task": "Analyze trends in AI technology advancements mentioned in the dataset.",
+            "entities": [
+                "Kevin Scott: A prominent figure in the tech industry known for insights on AI advancements",
+                "ImageNet: A large dataset used for training AI models in object recognition"
+            ],
+            "reference_count": 5,
+            "reference_coverage": 0.4,
+            "min_reference_similarity": 0.3352770607111706,
+            "max_reference_similarity": 0.6844705866700272,
+            "mean_reference_similarity": 0.49059563626969566,
+            "intra_inter_similarity_ratio": 1.3556838543752485
+        }
+    },
+    {
+        "id": "0302403e-bd74-44a1-bbeb-d42c1975a530",
+        "text": "What insights does Reid Hoffman provide about learning from past business models that could help tech entrepreneurs identify new AI opportunities?",
+        "question_type": "activity_local",
+        "references": [
+            "Reid Hoffman: (Co-founder of LinkedIn and a prominent figure in the tech industry, Reid discusses the importance of learning from past business models and strategies, which can inspire entrepreneurs to identify new opportunities in AI and technology.)",
+            "Kevin Scott: (As the Chief Technology Officer of Microsoft, Kevin Scott shares insights on leveraging AI in coding and business strategies, making his discussions highly relevant for tech entrepreneurs looking to explore AI-driven business opportunities.)",
+            "Fei-Fei Li: (A prominent figure in AI research, Fei-Fei Li discusses the importance of human-centered AI and interdisciplinary approaches, which can inspire tech entrepreneurs to explore business opportunities that prioritize ethical AI development.)",
+            "ImageNet: (A large dataset used for training AI models in object recognition, ImageNet represents a foundational technology in AI that entrepreneurs can leverage to develop new applications and services.)",
+            "Natural Language Processing: (A field of AI focused on the interaction between computers and human language, advancements in natural language processing can lead to new business applications in customer service, content creation, and more.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "Tech entrepreneurs interested in the latest advancements in AI technology.",
+            "task": "Identify potential business opportunities based on AI discussions in the podcasts.",
+            "entities": [
+                "Reid Hoffman: Co-founder of LinkedIn and a prominent figure in the tech industry, Reid discusses the importance of learning from past business models and strategies, which can inspire entrepreneurs to identify new opportunities in AI and technology."
+            ],
+            "reference_count": 5,
+            "reference_coverage": 0.2,
+            "min_reference_similarity": 0.2931435856875996,
+            "max_reference_similarity": 0.7988296076370021,
+            "mean_reference_similarity": 0.5258184271836441,
+            "intra_inter_similarity_ratio": 1.34103086795345
+        }
+    },
+    {
+        "id": "913229d8-94b9-4cae-991d-117a4799705b",
+        "text": "How does Kevin Scott suggest tech entrepreneurs can leverage AI in their coding practices to create new business strategies?",
+        "question_type": "activity_local",
+        "references": [
+            "Reid Hoffman: (Co-founder of LinkedIn and a prominent figure in the tech industry, Reid discusses the importance of learning from past business models and strategies, which can inspire entrepreneurs to identify new opportunities in AI and technology.)",
+            "Kevin Scott: (As the Chief Technology Officer of Microsoft, Kevin Scott shares insights on leveraging AI in coding and business strategies, making his discussions highly relevant for tech entrepreneurs looking to explore AI-driven business opportunities.)",
+            "Fei-Fei Li: (A prominent figure in AI research, Fei-Fei Li discusses the importance of human-centered AI and interdisciplinary approaches, which can inspire tech entrepreneurs to explore business opportunities that prioritize ethical AI development.)",
+            "ImageNet: (A large dataset used for training AI models in object recognition, ImageNet represents a foundational technology in AI that entrepreneurs can leverage to develop new applications and services.)",
+            "Natural Language Processing: (A field of AI focused on the interaction between computers and human language, advancements in natural language processing can lead to new business applications in customer service, content creation, and more.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "Tech entrepreneurs interested in the latest advancements in AI technology.",
+            "task": "Identify potential business opportunities based on AI discussions in the podcasts.",
+            "entities": [
+                "Kevin Scott: As the Chief Technology Officer of Microsoft, Kevin Scott shares insights on leveraging AI in coding and business strategies, making his discussions highly relevant for tech entrepreneurs looking to explore AI-driven business opportunities."
+            ],
+            "reference_count": 5,
+            "reference_coverage": 0.2,
+            "min_reference_similarity": 0.2932891175446757,
+            "max_reference_similarity": 0.7703393151828629,
+            "mean_reference_similarity": 0.4944177019803021,
+            "intra_inter_similarity_ratio": 1.272136069398852
+        }
+    },
+    {
+        "id": "aeb2a448-fb24-4690-9e45-af960677c39f",
+        "text": "What insights do Fei-Fei Li and Kevin Scott provide regarding the interdisciplinary approaches needed to address the challenges of scaling AI technologies?",
+        "question_type": "activity_local",
+        "references": [
+            "Fei-Fei Li: (A prominent figure in AI research, Fei-Fei Li discusses the importance of human-centered AI and the interdisciplinary approach needed to address the challenges of AI development. Her insights are relevant for understanding the societal implications and scaling challenges of AI technologies.)",
+            "Supercomputers: (Supercomputers are essential for training large AI models, and their role in AI development highlights the infrastructure challenges faced when scaling AI technologies. This is relevant for tech entrepreneurs looking to understand the operational aspects of AI.)",
+            "Kevin Scott: (As a key voice in AI technology, Kevin Scott emphasizes the need for a multidisciplinary effort in AI development to ensure equitable benefits. His perspective on the challenges of scaling AI technologies is crucial for tech entrepreneurs.)",
+            "ImageNet: (A large dataset used for training AI models in object recognition, ImageNet represents a significant advancement in AI technology. Understanding its role is essential for evaluating the challenges of scaling AI technologies.)",
+            "Reid Hoffman: (Reid Hoffman discusses the challenges of scaling companies, particularly in the context of LinkedIn, emphasizing the need for proper infrastructure and the right talent to achieve growth. His insights are relevant as they highlight the complexities and strategies involved in scaling AI technologies effectively.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "Tech entrepreneurs interested in the latest advancements in AI technology.",
+            "task": "Evaluate the challenges of scaling AI technologies as highlighted in the dataset.",
+            "entities": [
+                "Fei-Fei Li: A prominent figure in AI research who discusses the importance of human-centered AI and the interdisciplinary approach needed to address the challenges of AI development.",
+                "Kevin Scott: A key voice in AI technology who emphasizes the need for a multidisciplinary effort in AI development to ensure equitable benefits."
+            ],
+            "reference_count": 5,
+            "reference_coverage": 0.4,
+            "min_reference_similarity": 0.4338504874925979,
+            "max_reference_similarity": 0.7494445417571302,
+            "mean_reference_similarity": 0.5904577637997466,
+            "intra_inter_similarity_ratio": 1.4341959633883274
+        }
+    },
+    {
+        "id": "6f1c92c3-90a4-497a-921f-a9adcdcc636d",
+        "text": "How do supercomputers and Reid Hoffman's insights on infrastructure contribute to understanding the operational challenges of scaling AI technologies?",
+        "question_type": "activity_local",
+        "references": [
+            "Fei-Fei Li: (A prominent figure in AI research, Fei-Fei Li discusses the importance of human-centered AI and the interdisciplinary approach needed to address the challenges of AI development. Her insights are relevant for understanding the societal implications and scaling challenges of AI technologies.)",
+            "Supercomputers: (Supercomputers are essential for training large AI models, and their role in AI development highlights the infrastructure challenges faced when scaling AI technologies. This is relevant for tech entrepreneurs looking to understand the operational aspects of AI.)",
+            "Kevin Scott: (As a key voice in AI technology, Kevin Scott emphasizes the need for a multidisciplinary effort in AI development to ensure equitable benefits. His perspective on the challenges of scaling AI technologies is crucial for tech entrepreneurs.)",
+            "ImageNet: (A large dataset used for training AI models in object recognition, ImageNet represents a significant advancement in AI technology. Understanding its role is essential for evaluating the challenges of scaling AI technologies.)",
+            "Reid Hoffman: (Reid Hoffman discusses the challenges of scaling companies, particularly in the context of LinkedIn, emphasizing the need for proper infrastructure and the right talent to achieve growth. His insights are relevant as they highlight the complexities and strategies involved in scaling AI technologies effectively.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "Tech entrepreneurs interested in the latest advancements in AI technology.",
+            "task": "Evaluate the challenges of scaling AI technologies as highlighted in the dataset.",
+            "entities": [
+                "Supercomputers: Essential for training large AI models, highlighting the infrastructure challenges faced when scaling AI technologies.",
+                "Reid Hoffman: Discusses the challenges of scaling companies, emphasizing the need for proper infrastructure and the right talent."
+            ],
+            "reference_count": 5,
+            "reference_coverage": 0.4,
+            "min_reference_similarity": 0.3956183836072189,
+            "max_reference_similarity": 0.6898105012872717,
+            "mean_reference_similarity": 0.5502174630085174,
+            "intra_inter_similarity_ratio": 1.4795950342732003
+        }
+    },
+    {
+        "id": "8565d8e5-aff8-473d-b16b-17e10101b0a1",
+        "text": "How does Kevin Scott's emphasis on ethical considerations in AI development contribute to the philosophical debates on AI's influence on human decision-making?",
+        "question_type": "activity_local",
+        "references": [
+            "Kevin Scott: (As a technology leader, Kevin Scott emphasizes the need for AI to provide human-centered benefits and the importance of ethical considerations in AI development. His views contribute to the philosophical discourse on AI's impact on human choices.)",
+            "Fei-Fei Li: (A prominent figure in AI research, Fei-Fei Li discusses the importance of human-centered AI and the interdisciplinary approach needed to ensure AI benefits society. Her insights are relevant to philosophical debates on AI's role in human decision-making.)",
+            "Human-Centered AI: (This concept refers to the design and implementation of AI systems that prioritize human values and societal benefits. It is central to discussions about how AI should influence human decision-making, making it highly relevant to philosophical debates on the implications of AI in society.)",
+            "Ethics in AI: (The ethical considerations surrounding AI's development and deployment are crucial for understanding its role in society and decision-making processes. This makes it a significant aspect of philosophical discussions regarding AI's impact on human choices.)",
+            "Interdisciplinary Approach: (The call for collaboration among various fields such as philosophy, ethics, and economics in AI development highlights the complexity of AI's societal implications, making it a key topic in philosophical debates about AI's influence on human decision-making.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "Philosophers examining the implications of AI on society.",
+            "task": "Explore philosophical debates on AI's role in human decision-making from the dataset.",
+            "entities": [
+                "Kevin Scott: a technology leader emphasizing the need for AI to provide human-centered benefits and the importance of ethical considerations in AI development"
+            ],
+            "reference_count": 5,
+            "reference_coverage": 0.2,
+            "min_reference_similarity": 0.5703354324749093,
+            "max_reference_similarity": 0.817927217877627,
+            "mean_reference_similarity": 0.6745144414951267,
+            "intra_inter_similarity_ratio": 1.587033200405933
+        }
+    },
+    {
+        "id": "aa4cdaf9-5300-4ba5-a046-3aded4d83f25",
+        "text": "In what ways do the concepts of Human-Centered AI and Ethics in AI intersect in discussions about AI's role in shaping human choices?",
+        "question_type": "activity_local",
+        "references": [
+            "Kevin Scott: (As a technology leader, Kevin Scott emphasizes the need for AI to provide human-centered benefits and the importance of ethical considerations in AI development. His views contribute to the philosophical discourse on AI's impact on human choices.)",
+            "Fei-Fei Li: (A prominent figure in AI research, Fei-Fei Li discusses the importance of human-centered AI and the interdisciplinary approach needed to ensure AI benefits society. Her insights are relevant to philosophical debates on AI's role in human decision-making.)",
+            "Human-Centered AI: (This concept refers to the design and implementation of AI systems that prioritize human values and societal benefits. It is central to discussions about how AI should influence human decision-making, making it highly relevant to philosophical debates on the implications of AI in society.)",
+            "Ethics in AI: (The ethical considerations surrounding AI's development and deployment are crucial for understanding its role in society and decision-making processes. This makes it a significant aspect of philosophical discussions regarding AI's impact on human choices.)",
+            "Interdisciplinary Approach: (The call for collaboration among various fields such as philosophy, ethics, and economics in AI development highlights the complexity of AI's societal implications, making it a key topic in philosophical debates about AI's influence on human decision-making.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "Philosophers examining the implications of AI on society.",
+            "task": "Explore philosophical debates on AI's role in human decision-making from the dataset.",
+            "entities": [
+                "Human-Centered AI: the design and implementation of AI systems that prioritize human values and societal benefits",
+                "Ethics in AI: the ethical considerations surrounding AI's development and deployment"
+            ],
+            "reference_count": 5,
+            "reference_coverage": 0.4,
+            "min_reference_similarity": 0.5810743878070677,
+            "max_reference_similarity": 0.7464940596451801,
+            "mean_reference_similarity": 0.6582031996693211,
+            "intra_inter_similarity_ratio": 1.5495219258856874
+        }
+    },
+    {
+        "id": "db19e825-15bb-40dd-ad3e-e3ccff1cf020",
+        "text": "What ethical dilemmas related to the responsibility of AI creators are discussed in the podcasts?",
+        "question_type": "activity_local",
+        "references": [
+            "Ethical Dilemmas in AI: (The discussions in the podcasts often touch on the ethical implications of AI, such as the responsibility of creators in ensuring their technologies do not harm society, and the potential for AI to exacerbate inequalities. These dilemmas are central to the philosophical examination of AI's impact on society.)",
+            "Business Models in AI: (The conversation about the business models surrounding AI technologies raises ethical questions about profit motives versus societal good. This is crucial for philosophers examining how AI should be developed and deployed in a way that prioritizes ethical considerations.)",
+            "Ethics in AI: (The discussion around the ethical implications of AI technologies, including fairness, accountability, and the potential societal impacts, which are crucial for philosophers examining AI's role in society.)",
+            "Human-Centered AI: (A concept emphasizing that AI development should prioritize human benefits and equitable distribution of its advantages, highlighting the ethical responsibility in AI's impact on society. This is crucial for philosophers exploring the ethical dimensions of AI.)",
+            "Impact on Future Generations: (Neil deGrasse Tyson emphasizes the importance of creating a positive impact on future generations through education and technology. This highlights ethical considerations regarding the long-term effects of AI on society and the responsibility of current creators to consider these impacts.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "Philosophers examining the implications of AI on society.",
+            "task": "Compile a list of ethical dilemmas related to AI discussed in the podcasts.",
+            "entities": [
+                "Ethical Dilemmas in AI: The discussions in the podcasts often touch on the ethical implications of AI, such as the responsibility of creators in ensuring their technologies do not harm society, and the potential for AI to exacerbate inequalities."
+            ],
+            "reference_count": 5,
+            "reference_coverage": 0.2,
+            "min_reference_similarity": 0.5183711034764248,
+            "max_reference_similarity": 0.8595143261891119,
+            "mean_reference_similarity": 0.6430028727445437,
+            "intra_inter_similarity_ratio": 1.6215797684801103,
+            "is_representative": true
+        }
+    },
+    {
+        "id": "30a19343-4563-4de8-9d0f-841e0302c95e",
+        "text": "How do the podcasts address the ethical responsibilities associated with developing human-centered AI?",
+        "question_type": "activity_local",
+        "references": [
+            "Ethical Dilemmas in AI: (The discussions in the podcasts often touch on the ethical implications of AI, such as the responsibility of creators in ensuring their technologies do not harm society, and the potential for AI to exacerbate inequalities. These dilemmas are central to the philosophical examination of AI's impact on society.)",
+            "Business Models in AI: (The conversation about the business models surrounding AI technologies raises ethical questions about profit motives versus societal good. This is crucial for philosophers examining how AI should be developed and deployed in a way that prioritizes ethical considerations.)",
+            "Ethics in AI: (The discussion around the ethical implications of AI technologies, including fairness, accountability, and the potential societal impacts, which are crucial for philosophers examining AI's role in society.)",
+            "Human-Centered AI: (A concept emphasizing that AI development should prioritize human benefits and equitable distribution of its advantages, highlighting the ethical responsibility in AI's impact on society. This is crucial for philosophers exploring the ethical dimensions of AI.)",
+            "Impact on Future Generations: (Neil deGrasse Tyson emphasizes the importance of creating a positive impact on future generations through education and technology. This highlights ethical considerations regarding the long-term effects of AI on society and the responsibility of current creators to consider these impacts.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "Philosophers examining the implications of AI on society.",
+            "task": "Compile a list of ethical dilemmas related to AI discussed in the podcasts.",
+            "entities": [
+                "Human-Centered AI: A concept emphasizing that AI development should prioritize human benefits and equitable distribution of its advantages, highlighting the ethical responsibility in AI's impact on society."
+            ],
+            "reference_count": 5,
+            "reference_coverage": 0.2,
+            "min_reference_similarity": 0.5208059213026751,
+            "max_reference_similarity": 0.7532423698065484,
+            "mean_reference_similarity": 0.6365051218828508,
+            "intra_inter_similarity_ratio": 1.5212610267745963
+        }
+    },
+    {
+        "id": "3fd6965d-4ac9-4ec5-9d4a-b0d38ebe1436",
+        "text": "How does the concept of Human-Centered AI contribute to the ethical considerations in the philosophical discourse on AI's impact on society?",
+        "question_type": "activity_local",
+        "references": [
+            "Human-Centered AI: (This concept focuses on designing AI systems that prioritize human benefits and ethical considerations, making it a key topic in the philosophical discourse surrounding AI's impact on society.)",
+            "Kevin Scott: (As a technology leader, Kevin Scott emphasizes the need for a multidisciplinary approach to AI, involving philosophers and ethicists, which is directly relevant to analyzing the intersection of AI and philosophy.)",
+            "Danny Hillis: (Danny Hillis is a computer scientist known for his work in parallel computing and AI. His reflections on the complexity of technology and its philosophical implications are significant for understanding AI's role in society.)",
+            "Fei-Fei Li: (A prominent figure in AI research, Fei-Fei Li discusses the importance of human-centered AI and the interdisciplinary nature of AI development, which is crucial for understanding the philosophical implications of AI on society.)",
+            "Reid Hoffman: (Reid Hoffman, co-founder of LinkedIn, often discusses the strategic implications of technology and entrepreneurship. His views on how technology can shape societal structures are pertinent to philosophical discussions about AI's impact on society.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "Philosophers examining the implications of AI on society.",
+            "task": "Analyze the intersection of AI and philosophy as presented in the dataset.",
+            "entities": [
+                "Human-Centered AI: This concept focuses on designing AI systems that prioritize human benefits and ethical considerations, making it a key topic in the philosophical discourse surrounding AI's impact on society."
+            ],
+            "reference_count": 5,
+            "reference_coverage": 0.2,
+            "min_reference_similarity": 0.40868341374487316,
+            "max_reference_similarity": 0.8482531555540115,
+            "mean_reference_similarity": 0.5816888550166657,
+            "intra_inter_similarity_ratio": 1.31366544549282
+        }
+    },
+    {
+        "id": "e32df45e-0ff3-487d-a985-d61705754dc0",
+        "text": "What insights does Fei-Fei Li provide regarding the interdisciplinary nature of AI development and its philosophical implications?",
+        "question_type": "activity_local",
+        "references": [
+            "Human-Centered AI: (This concept focuses on designing AI systems that prioritize human benefits and ethical considerations, making it a key topic in the philosophical discourse surrounding AI's impact on society.)",
+            "Kevin Scott: (As a technology leader, Kevin Scott emphasizes the need for a multidisciplinary approach to AI, involving philosophers and ethicists, which is directly relevant to analyzing the intersection of AI and philosophy.)",
+            "Danny Hillis: (Danny Hillis is a computer scientist known for his work in parallel computing and AI. His reflections on the complexity of technology and its philosophical implications are significant for understanding AI's role in society.)",
+            "Fei-Fei Li: (A prominent figure in AI research, Fei-Fei Li discusses the importance of human-centered AI and the interdisciplinary nature of AI development, which is crucial for understanding the philosophical implications of AI on society.)",
+            "Reid Hoffman: (Reid Hoffman, co-founder of LinkedIn, often discusses the strategic implications of technology and entrepreneurship. His views on how technology can shape societal structures are pertinent to philosophical discussions about AI's impact on society.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "Philosophers examining the implications of AI on society.",
+            "task": "Analyze the intersection of AI and philosophy as presented in the dataset.",
+            "entities": [
+                "Fei-Fei Li: A prominent figure in AI research, Fei-Fei Li discusses the importance of human-centered AI and the interdisciplinary nature of AI development, which is crucial for understanding the philosophical implications of AI on society."
+            ],
+            "reference_count": 5,
+            "reference_coverage": 0.2,
+            "min_reference_similarity": 0.4499157787793493,
+            "max_reference_similarity": 0.8431406064563837,
+            "mean_reference_similarity": 0.5752257036461035,
+            "intra_inter_similarity_ratio": 1.3023340663070864
+        }
+    },
+    {
+        "id": "4853b256-1bd3-4dc2-a58a-1464a74bc10d",
+        "text": "How does the quantity of data available for training influence the effectiveness of machine learning algorithms in AI advancements?",
+        "question_type": "activity_local",
+        "references": [
+            "Data Quantity: (Data quantity refers to the volume of data available for analysis and model training. In AI development, having a large quantity of data can enhance model performance by providing more examples for learning, which is crucial for understanding how data influences AI advancements.)",
+            "Machine Learning: (Machine learning is a subset of AI that focuses on the development of algorithms that allow computers to learn from and make predictions based on data. The quality and quantity of data are critical factors that influence the effectiveness of machine learning models, making it relevant to the user's investigation.)",
+            "AI Advancements: (AI advancements encompass the progress and improvements made in artificial intelligence technologies, often driven by the availability and quality of data. Understanding these advancements is key for data scientists interested in the significance of data in AI development.)",
+            "ImageNet: (A large visual database designed for use in visual object recognition software research, ImageNet provides a substantial dataset that has been crucial for training AI models, highlighting the significance of data quality and quantity in AI development.)",
+            "Data Quality: (Data quality refers to the condition of a dataset, including its accuracy, completeness, reliability, and relevance. High-quality data is essential for training AI models effectively, as it directly impacts the performance and outcomes of AI systems, making it highly relevant to the user's task.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "Data scientists interested in the significance of data in AI development.",
+            "task": "Investigate the role of data quality and quantity in AI advancements from the dataset.",
+            "entities": [
+                "Data Quantity: Data quantity refers to the volume of data available for analysis and model training.",
+                "Machine Learning: Machine learning is a subset of AI that focuses on the development of algorithms that allow computers to learn from and make predictions based on data."
+            ],
+            "reference_count": 5,
+            "reference_coverage": 0.4,
+            "min_reference_similarity": 0.4347107282164582,
+            "max_reference_similarity": 0.6486712815301667,
+            "mean_reference_similarity": 0.5483521684621075,
+            "intra_inter_similarity_ratio": 1.7143731262889779,
+            "is_representative": true
+        }
+    },
+    {
+        "id": "072b6b4f-5ecc-4d1f-a899-ab6703138644",
+        "text": "In what ways does high data quality contribute to the progress of AI advancements?",
+        "question_type": "activity_local",
+        "references": [
+            "Data Quantity: (Data quantity refers to the volume of data available for analysis and model training. In AI development, having a large quantity of data can enhance model performance by providing more examples for learning, which is crucial for understanding how data influences AI advancements.)",
+            "Machine Learning: (Machine learning is a subset of AI that focuses on the development of algorithms that allow computers to learn from and make predictions based on data. The quality and quantity of data are critical factors that influence the effectiveness of machine learning models, making it relevant to the user's investigation.)",
+            "AI Advancements: (AI advancements encompass the progress and improvements made in artificial intelligence technologies, often driven by the availability and quality of data. Understanding these advancements is key for data scientists interested in the significance of data in AI development.)",
+            "ImageNet: (A large visual database designed for use in visual object recognition software research, ImageNet provides a substantial dataset that has been crucial for training AI models, highlighting the significance of data quality and quantity in AI development.)",
+            "Data Quality: (Data quality refers to the condition of a dataset, including its accuracy, completeness, reliability, and relevance. High-quality data is essential for training AI models effectively, as it directly impacts the performance and outcomes of AI systems, making it highly relevant to the user's task.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "Data scientists interested in the significance of data in AI development.",
+            "task": "Investigate the role of data quality and quantity in AI advancements from the dataset.",
+            "entities": [
+                "Data Quality: Data quality refers to the condition of a dataset, including its accuracy, completeness, reliability, and relevance.",
+                "AI Advancements: AI advancements encompass the progress and improvements made in artificial intelligence technologies."
+            ],
+            "reference_count": 5,
+            "reference_coverage": 0.4,
+            "min_reference_similarity": 0.4586227925487192,
+            "max_reference_similarity": 0.6988826368500299,
+            "mean_reference_similarity": 0.56051690929057,
+            "intra_inter_similarity_ratio": 1.425041352390067
+        }
+    },
+    {
+        "id": "1c9495f3-8aed-4da7-bf15-a67a19d08af2",
+        "text": "How does Fei-Fei Li describe the relationship between supercomputers and the advancement of AI capabilities?",
+        "question_type": "activity_local",
+        "references": [
+            "Fei-Fei Li: (A prominent figure in AI research, Fei-Fei Li discusses the importance of computational power and data in driving AI progress, highlighting their role in enhancing AI capabilities.)",
+            "Supercomputers: (Supercomputers are mentioned as essential tools for training sophisticated AI models, illustrating the critical role of computational power in enhancing AI capabilities.)",
+            "ImageNet: (A large dataset used for training AI models in object recognition, ImageNet represents a significant advancement in AI capabilities, showcasing the relationship between data and computational power in AI development.)",
+            "AI: (Artificial Intelligence, a field that heavily relies on computational power to enhance capabilities and performance, making it central to discussions about technology and innovation.)",
+            "Kevin Scott: (As a key speaker in the discussions, Kevin Scott emphasizes the significance of computational models and the investment in supercomputers for training AI systems, which directly relates to the impact of computational power on AI capabilities.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "Data scientists interested in the significance of data in AI development.",
+            "task": "Analyze discussions on computational power and its impact on AI capabilities.",
+            "entities": [
+                "Fei-Fei Li: A prominent figure in AI research who discusses the importance of computational power and data in driving AI progress.",
+                "Supercomputers: Essential tools for training sophisticated AI models, illustrating the critical role of computational power in enhancing AI capabilities."
+            ],
+            "reference_count": 5,
+            "reference_coverage": 0.4,
+            "min_reference_similarity": 0.40856374832923104,
+            "max_reference_similarity": 0.697319994521747,
+            "mean_reference_similarity": 0.5638175695677325,
+            "intra_inter_similarity_ratio": 1.5923106792588988
+        }
+    },
+    {
+        "id": "e702dd28-0c9d-4cdc-a3fc-34575d639da9",
+        "text": "What insights does Kevin Scott provide regarding the role of ImageNet in the context of computational power and AI training?",
+        "question_type": "activity_local",
+        "references": [
+            "Fei-Fei Li: (A prominent figure in AI research, Fei-Fei Li discusses the importance of computational power and data in driving AI progress, highlighting their role in enhancing AI capabilities.)",
+            "Supercomputers: (Supercomputers are mentioned as essential tools for training sophisticated AI models, illustrating the critical role of computational power in enhancing AI capabilities.)",
+            "ImageNet: (A large dataset used for training AI models in object recognition, ImageNet represents a significant advancement in AI capabilities, showcasing the relationship between data and computational power in AI development.)",
+            "AI: (Artificial Intelligence, a field that heavily relies on computational power to enhance capabilities and performance, making it central to discussions about technology and innovation.)",
+            "Kevin Scott: (As a key speaker in the discussions, Kevin Scott emphasizes the significance of computational models and the investment in supercomputers for training AI systems, which directly relates to the impact of computational power on AI capabilities.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "Data scientists interested in the significance of data in AI development.",
+            "task": "Analyze discussions on computational power and its impact on AI capabilities.",
+            "entities": [
+                "Kevin Scott: A key speaker who emphasizes the significance of computational models and investment in supercomputers for training AI systems.",
+                "ImageNet: A large dataset used for training AI models in object recognition, showcasing the relationship between data and computational power."
+            ],
+            "reference_count": 5,
+            "reference_coverage": 0.4,
+            "min_reference_similarity": 0.47013779254128885,
+            "max_reference_similarity": 0.6731029953364916,
+            "mean_reference_similarity": 0.5544950469900092,
+            "intra_inter_similarity_ratio": 1.6363948669581847
+        }
+    },
+    {
+        "id": "200433f8-b46d-4b4b-9efe-d439e70c1546",
+        "text": "How does robustness contribute to the overall evaluation of AI performance metrics in real-world applications?",
+        "question_type": "activity_local",
+        "references": [
+            "Robustness: (A key metric that refers to the ability of an AI system to perform reliably under a variety of conditions, which is essential for ensuring that AI applications are dependable and effective. This is important for evaluating AI performance.)",
+            "Data and Compute: (Data and compute are critical components driving advancements in AI. The availability of large datasets and powerful computing resources are key metrics for evaluating the performance and scalability of AI systems, making them essential for the user's task.)",
+            "AI Performance Metrics: (Metrics used to evaluate the performance of AI systems, which are crucial for data scientists to assess the effectiveness and efficiency of AI models in real-world applications. This is directly relevant to the task of identifying key metrics for evaluating AI performance.)",
+            "Fault Tolerance: (The capability of an AI system to continue functioning correctly even in the event of a failure, which is a critical aspect of evaluating AI performance in high-stakes environments. This metric is relevant for assessing the reliability of AI systems.)",
+            "Human-Centered AI: (Human-centered AI refers to the design and implementation of AI systems that prioritize human needs and ethical considerations. This concept is essential for evaluating AI performance in terms of societal impact and fairness, making it a significant metric.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "Data scientists interested in the significance of data in AI development.",
+            "task": "Identify key metrics for evaluating AI performance as mentioned in the podcasts.",
+            "entities": [
+                "Robustness: A key metric that refers to the ability of an AI system to perform reliably under a variety of conditions",
+                "AI Performance Metrics: Metrics used to evaluate the performance of AI systems"
+            ],
+            "reference_count": 5,
+            "reference_coverage": 0.4,
+            "min_reference_similarity": 0.4141424646139227,
+            "max_reference_similarity": 0.7826437455094994,
+            "mean_reference_similarity": 0.564132725636175,
+            "intra_inter_similarity_ratio": 1.5760206804669812,
+            "is_representative": true
+        }
+    },
+    {
+        "id": "0ee9fb30-5b0d-445c-bbf3-bf4bf1e39f60",
+        "text": "What role do data and compute play in enhancing the fault tolerance of AI systems?",
+        "question_type": "activity_local",
+        "references": [
+            "Robustness: (A key metric that refers to the ability of an AI system to perform reliably under a variety of conditions, which is essential for ensuring that AI applications are dependable and effective. This is important for evaluating AI performance.)",
+            "Data and Compute: (Data and compute are critical components driving advancements in AI. The availability of large datasets and powerful computing resources are key metrics for evaluating the performance and scalability of AI systems, making them essential for the user's task.)",
+            "AI Performance Metrics: (Metrics used to evaluate the performance of AI systems, which are crucial for data scientists to assess the effectiveness and efficiency of AI models in real-world applications. This is directly relevant to the task of identifying key metrics for evaluating AI performance.)",
+            "Fault Tolerance: (The capability of an AI system to continue functioning correctly even in the event of a failure, which is a critical aspect of evaluating AI performance in high-stakes environments. This metric is relevant for assessing the reliability of AI systems.)",
+            "Human-Centered AI: (Human-centered AI refers to the design and implementation of AI systems that prioritize human needs and ethical considerations. This concept is essential for evaluating AI performance in terms of societal impact and fairness, making it a significant metric.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "Data scientists interested in the significance of data in AI development.",
+            "task": "Identify key metrics for evaluating AI performance as mentioned in the podcasts.",
+            "entities": [
+                "Data and Compute: Critical components driving advancements in AI",
+                "Fault Tolerance: The capability of an AI system to continue functioning correctly even in the event of a failure"
+            ],
+            "reference_count": 5,
+            "reference_coverage": 0.4,
+            "min_reference_similarity": 0.344953377479148,
+            "max_reference_similarity": 0.6724221091445617,
+            "mean_reference_similarity": 0.5136891817784719,
+            "intra_inter_similarity_ratio": 1.4247340755086682,
+            "is_representative": true
+        }
+    },
+    {
+        "id": "603ae0fe-2f75-4c16-a22f-dab3257bb13b",
+        "text": "What insights does Reid Hoffman provide on effective mentorship practices in technology that can enhance mentoring strategies in computer science?",
+        "question_type": "activity_local",
+        "references": [
+            "Reid Hoffman: (Reid Hoffman, co-founder of LinkedIn, shares insights on entrepreneurship and mentorship in technology. His experiences in scaling companies and mentoring others in the tech space are relevant for those looking to enhance their mentoring strategies.)",
+            "Christina Warren: (Christina Warren is a tech journalist and commentator who discusses the importance of mentorship and inspiration in technology. Her perspectives on engaging the next generation in STEM fields are beneficial for mentors seeking to improve their strategies.)",
+            "Danielle Feinberg: (Danielle Feinberg is a passionate mentor in computer science who actively engages with younger generations to inspire them about STEM fields, particularly through her work at Pixar. Her dedication to mentoring and education makes her insights valuable for improving mentoring strategies in computer science.)",
+            "Kevin Scott: (Kevin Scott is a prominent figure in the tech industry and a host of the 'Behind the Tech' podcast, where he discusses mentorship and the importance of building on the work of others in technology. His experiences and discussions provide insights into effective mentorship practices.)",
+            "Fei-Fei Li: (A prominent figure in AI and computer science, Fei-Fei Li emphasizes the importance of human-centered AI and interdisciplinary collaboration, which are crucial for effective mentorship in STEM fields, particularly in computer science.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "Mentors in STEM fields looking to improve their mentoring strategies.",
+            "task": "Review insights on effective mentorship practices in computer science from the dataset.",
+            "entities": [
+                "Reid Hoffman: Reid Hoffman, co-founder of LinkedIn, shares insights on entrepreneurship and mentorship in technology."
+            ],
+            "reference_count": 5,
+            "reference_coverage": 0.2,
+            "min_reference_similarity": 0.43492239902225416,
+            "max_reference_similarity": 0.7490794215363773,
+            "mean_reference_similarity": 0.5341869525637073,
+            "intra_inter_similarity_ratio": 2.1306245253230838,
+            "is_representative": true
+        }
+    },
+    {
+        "id": "6d366d0f-a64d-4526-a48e-54a58dba7392",
+        "text": "How does Danielle Feinberg's approach to mentoring in computer science contribute to inspiring younger generations in STEM?",
+        "question_type": "activity_local",
+        "references": [
+            "Reid Hoffman: (Reid Hoffman, co-founder of LinkedIn, shares insights on entrepreneurship and mentorship in technology. His experiences in scaling companies and mentoring others in the tech space are relevant for those looking to enhance their mentoring strategies.)",
+            "Christina Warren: (Christina Warren is a tech journalist and commentator who discusses the importance of mentorship and inspiration in technology. Her perspectives on engaging the next generation in STEM fields are beneficial for mentors seeking to improve their strategies.)",
+            "Danielle Feinberg: (Danielle Feinberg is a passionate mentor in computer science who actively engages with younger generations to inspire them about STEM fields, particularly through her work at Pixar. Her dedication to mentoring and education makes her insights valuable for improving mentoring strategies in computer science.)",
+            "Kevin Scott: (Kevin Scott is a prominent figure in the tech industry and a host of the 'Behind the Tech' podcast, where he discusses mentorship and the importance of building on the work of others in technology. His experiences and discussions provide insights into effective mentorship practices.)",
+            "Fei-Fei Li: (A prominent figure in AI and computer science, Fei-Fei Li emphasizes the importance of human-centered AI and interdisciplinary collaboration, which are crucial for effective mentorship in STEM fields, particularly in computer science.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "Mentors in STEM fields looking to improve their mentoring strategies.",
+            "task": "Review insights on effective mentorship practices in computer science from the dataset.",
+            "entities": [
+                "Danielle Feinberg: Danielle Feinberg is a passionate mentor in computer science who actively engages with younger generations to inspire them about STEM fields."
+            ],
+            "reference_count": 5,
+            "reference_coverage": 0.2,
+            "min_reference_similarity": 0.37238789530920235,
+            "max_reference_similarity": 0.8143245536777463,
+            "mean_reference_similarity": 0.5317778012746329,
+            "intra_inter_similarity_ratio": 2.2659221508413836
+        }
+    },
+    {
+        "id": "8e16bea4-ffd5-441e-bd2b-8513d7f13887",
+        "text": "What strategies does Danielle Feinberg use to engage younger generations in STEM fields that could be incorporated into a mentorship program framework?",
+        "question_type": "activity_local",
+        "references": [
+            "Danielle Feinberg: (Danielle Feinberg is a passionate mentor in computer science who actively engages with younger generations to inspire them about STEM fields, particularly through her work at Pixar. Her dedication to mentoring and education makes her a relevant figure for developing a mentorship program framework.)",
+            "Neil deGrasse Tyson: (Neil deGrasse Tyson is an astrophysicist and science communicator who emphasizes the importance of role models in education. His insights on inspiring the next generation through visibility and mentorship are crucial for creating effective mentoring strategies in STEM.)",
+            "Kevin Scott: (Kevin Scott, the Chief Technology Officer at Microsoft, shares insights on the importance of collaboration and mentorship in technology. His experiences and discussions about fostering talent in STEM are relevant for developing a mentorship program framework.)",
+            "Fei-Fei Li: (A prominent figure in AI research, Fei-Fei Li emphasizes the importance of human-centered AI and interdisciplinary collaboration, which are crucial for developing effective mentorship strategies in STEM fields.)",
+            "Reid Hoffman: (Reid Hoffman, co-founder of LinkedIn, discusses the importance of learning from others and building on previous work, which is essential for mentorship. His experiences in entrepreneurship and scaling companies provide valuable lessons for mentors in STEM fields.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "Mentors in STEM fields looking to improve their mentoring strategies.",
+            "task": "Develop a mentorship program framework based on the discussions in the podcasts.",
+            "entities": [
+                "Danielle Feinberg: Danielle Feinberg is a passionate mentor in computer science who actively engages with younger generations to inspire them about STEM fields, particularly through her work at Pixar."
+            ],
+            "reference_count": 5,
+            "reference_coverage": 0.2,
+            "min_reference_similarity": 0.4327868621978169,
+            "max_reference_similarity": 0.7210994655048891,
+            "mean_reference_similarity": 0.5301294254091032,
+            "intra_inter_similarity_ratio": 2.4156877985649383
+        }
+    },
+    {
+        "id": "ae185dc6-f5d7-489c-9a30-ca519d36d68f",
+        "text": "How does Neil deGrasse Tyson suggest role models can enhance the effectiveness of mentorship in STEM education?",
+        "question_type": "activity_local",
+        "references": [
+            "Danielle Feinberg: (Danielle Feinberg is a passionate mentor in computer science who actively engages with younger generations to inspire them about STEM fields, particularly through her work at Pixar. Her dedication to mentoring and education makes her a relevant figure for developing a mentorship program framework.)",
+            "Neil deGrasse Tyson: (Neil deGrasse Tyson is an astrophysicist and science communicator who emphasizes the importance of role models in education. His insights on inspiring the next generation through visibility and mentorship are crucial for creating effective mentoring strategies in STEM.)",
+            "Kevin Scott: (Kevin Scott, the Chief Technology Officer at Microsoft, shares insights on the importance of collaboration and mentorship in technology. His experiences and discussions about fostering talent in STEM are relevant for developing a mentorship program framework.)",
+            "Fei-Fei Li: (A prominent figure in AI research, Fei-Fei Li emphasizes the importance of human-centered AI and interdisciplinary collaboration, which are crucial for developing effective mentorship strategies in STEM fields.)",
+            "Reid Hoffman: (Reid Hoffman, co-founder of LinkedIn, discusses the importance of learning from others and building on previous work, which is essential for mentorship. His experiences in entrepreneurship and scaling companies provide valuable lessons for mentors in STEM fields.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "Mentors in STEM fields looking to improve their mentoring strategies.",
+            "task": "Develop a mentorship program framework based on the discussions in the podcasts.",
+            "entities": [
+                "Neil deGrasse Tyson: Neil deGrasse Tyson is an astrophysicist and science communicator who emphasizes the importance of role models in education."
+            ],
+            "reference_count": 5,
+            "reference_coverage": 0.2,
+            "min_reference_similarity": 0.4337647693988278,
+            "max_reference_similarity": 0.757034571054914,
+            "mean_reference_similarity": 0.5187203637672527,
+            "intra_inter_similarity_ratio": 2.537410184534453
+        }
+    },
+    {
+        "id": "3c945bb8-81d4-4ca3-977a-259e720cbd4f",
+        "text": "How does Danielle Feinberg's engagement with students in computer science illustrate the impact of mentorship on their success in STEM?",
+        "question_type": "activity_local",
+        "references": [
+            "Danielle Feinberg: (Danielle Feinberg is a passionate mentor in computer science who actively engages with younger generations to inspire them about STEM fields. Her experiences from Pixar excite students about math, science, and coding, making her a key figure in assessing mentorship's impact on student success in STEM.)",
+            "Neil deGrasse Tyson: (Neil deGrasse Tyson is an astrophysicist and science communicator who emphasizes the importance of role models in education. His insights on how educators can impact the next generation align with the task of assessing mentorship's role in student success in STEM.)",
+            "David Baker: (David Baker is an expert in protein design and engineering, representing the intersection of biology and technology. His work showcases how mentorship in STEM can lead to innovative solutions and advancements in scientific research, making him relevant to the assessment of mentorship's impact.)",
+            "Fei-Fei Li: (Fei-Fei Li is a prominent figure in AI research who emphasizes the importance of human-centered AI. This focus is relevant for mentors in STEM as it highlights the need for interdisciplinary approaches that can positively impact student success.)",
+            "Kevin Scott: (Kevin Scott is a technology executive who discusses the importance of mentorship and collaboration in STEM fields. His experiences and conversations about inspiring the next generation of tech leaders are crucial for understanding the impact of mentorship on student success.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "Mentors in STEM fields looking to improve their mentoring strategies.",
+            "task": "Assess the impact of mentorship on student success in STEM as highlighted in the dataset.",
+            "entities": [
+                "Danielle Feinberg: Danielle Feinberg is a passionate mentor in computer science who actively engages with younger generations to inspire them about STEM fields."
+            ],
+            "reference_count": 5,
+            "reference_coverage": 0.2,
+            "min_reference_similarity": 0.4101753095643881,
+            "max_reference_similarity": 0.8238003620967205,
+            "mean_reference_similarity": 0.5555166545710931,
+            "intra_inter_similarity_ratio": 2.5926852587996043
+        }
+    },
+    {
+        "id": "ea2e40dd-7a49-41d8-a684-5f7f0d50f6ed",
+        "text": "In what ways does Neil deGrasse Tyson highlight the role of mentorship as a critical factor in shaping student success in STEM fields?",
+        "question_type": "activity_local",
+        "references": [
+            "Danielle Feinberg: (Danielle Feinberg is a passionate mentor in computer science who actively engages with younger generations to inspire them about STEM fields. Her experiences from Pixar excite students about math, science, and coding, making her a key figure in assessing mentorship's impact on student success in STEM.)",
+            "Neil deGrasse Tyson: (Neil deGrasse Tyson is an astrophysicist and science communicator who emphasizes the importance of role models in education. His insights on how educators can impact the next generation align with the task of assessing mentorship's role in student success in STEM.)",
+            "David Baker: (David Baker is an expert in protein design and engineering, representing the intersection of biology and technology. His work showcases how mentorship in STEM can lead to innovative solutions and advancements in scientific research, making him relevant to the assessment of mentorship's impact.)",
+            "Fei-Fei Li: (Fei-Fei Li is a prominent figure in AI research who emphasizes the importance of human-centered AI. This focus is relevant for mentors in STEM as it highlights the need for interdisciplinary approaches that can positively impact student success.)",
+            "Kevin Scott: (Kevin Scott is a technology executive who discusses the importance of mentorship and collaboration in STEM fields. His experiences and conversations about inspiring the next generation of tech leaders are crucial for understanding the impact of mentorship on student success.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "Mentors in STEM fields looking to improve their mentoring strategies.",
+            "task": "Assess the impact of mentorship on student success in STEM as highlighted in the dataset.",
+            "entities": [
+                "Neil deGrasse Tyson: Neil deGrasse Tyson is an astrophysicist and science communicator who emphasizes the importance of role models in education."
+            ],
+            "reference_count": 5,
+            "reference_coverage": 0.2,
+            "min_reference_similarity": 0.40409400706174403,
+            "max_reference_similarity": 0.7623127761376147,
+            "mean_reference_similarity": 0.5248328716184476,
+            "intra_inter_similarity_ratio": 2.6626271623423845
+        }
+    },
+    {
+        "id": "8c23cdea-d937-479d-9965-59bdbdeecb69",
+        "text": "How is Natural Language Processing reshaping creative writing and content generation for creative professionals?",
+        "question_type": "activity_local",
+        "references": [
+            "Natural Language Processing: (A field of AI that focuses on the interaction between computers and humans through natural language. Its advancements are reshaping creative writing, content generation, and communication, making it a key area of interest for creative professionals exploring AI.)",
+            "Danielle Feinberg: (Danielle Feinberg is a computer scientist known for her work at Pixar, where she integrates technology and creativity in animation. Her passion for mentoring young computer scientists and promoting STEM education highlights how AI and technology can enhance creative processes in filmmaking and animation.)",
+            "Human-Centered AI: (This concept refers to the design and implementation of AI systems that prioritize human needs and ethical considerations. It is relevant to the task as it underscores the importance of integrating human creativity and values into AI development.)",
+            "Fei-Fei Li: (A prominent figure in AI research, Fei-Fei Li discusses the intersection of AI with human-centered design and creativity, emphasizing the importance of interdisciplinary approaches in AI development. Her insights are relevant as they highlight how AI can enhance creative processes rather than replace them.)",
+            "Kevin Scott: (As a key voice in AI technology, Kevin Scott emphasizes the role of AI as a tool for enhancing human creativity and problem-solving. His perspective on AI's potential to augment rather than threaten creative processes is crucial for understanding AI's influence in creative fields.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "Creative professionals exploring the intersection of AI and creativity.",
+            "task": "Analyze how AI is influencing creative processes in various fields from the dataset.",
+            "entities": [
+                "Natural Language Processing: A field of AI that focuses on the interaction between computers and humans through natural language."
+            ],
+            "reference_count": 5,
+            "reference_coverage": 0.2,
+            "min_reference_similarity": 0.23693793309982425,
+            "max_reference_similarity": 0.6695475875149055,
+            "mean_reference_similarity": 0.39372064249430966,
+            "intra_inter_similarity_ratio": 1.6535095071842034,
+            "is_representative": true
+        }
+    },
+    {
+        "id": "df1597b4-7c4b-428c-b4f5-8acdd715f1e0",
+        "text": "What insights does Fei-Fei Li provide regarding the role of AI in enhancing creative processes?",
+        "question_type": "activity_local",
+        "references": [
+            "Natural Language Processing: (A field of AI that focuses on the interaction between computers and humans through natural language. Its advancements are reshaping creative writing, content generation, and communication, making it a key area of interest for creative professionals exploring AI.)",
+            "Danielle Feinberg: (Danielle Feinberg is a computer scientist known for her work at Pixar, where she integrates technology and creativity in animation. Her passion for mentoring young computer scientists and promoting STEM education highlights how AI and technology can enhance creative processes in filmmaking and animation.)",
+            "Human-Centered AI: (This concept refers to the design and implementation of AI systems that prioritize human needs and ethical considerations. It is relevant to the task as it underscores the importance of integrating human creativity and values into AI development.)",
+            "Fei-Fei Li: (A prominent figure in AI research, Fei-Fei Li discusses the intersection of AI with human-centered design and creativity, emphasizing the importance of interdisciplinary approaches in AI development. Her insights are relevant as they highlight how AI can enhance creative processes rather than replace them.)",
+            "Kevin Scott: (As a key voice in AI technology, Kevin Scott emphasizes the role of AI as a tool for enhancing human creativity and problem-solving. His perspective on AI's potential to augment rather than threaten creative processes is crucial for understanding AI's influence in creative fields.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "Creative professionals exploring the intersection of AI and creativity.",
+            "task": "Analyze how AI is influencing creative processes in various fields from the dataset.",
+            "entities": [
+                "Fei-Fei Li: A prominent figure in AI research who discusses the intersection of AI with human-centered design and creativity."
+            ],
+            "reference_count": 5,
+            "reference_coverage": 0.2,
+            "min_reference_similarity": 0.39871307467313843,
+            "max_reference_similarity": 0.8276239493485917,
+            "mean_reference_similarity": 0.5631004240174954,
+            "intra_inter_similarity_ratio": 1.396715075197811
+        }
+    },
+    {
+        "id": "1ee5a286-821f-494a-8a37-99618c2256cb",
+        "text": "What examples did Kevin Scott and Danielle Feinberg provide regarding the successful application of AI in enhancing creativity within their respective fields?",
+        "question_type": "activity_local",
+        "references": [
+            "Kevin Scott: (As a key figure in AI discussions, Kevin Scott emphasizes the role of AI as a tool for enhancing human creativity and problem-solving. His perspective is crucial for understanding how AI can be applied beneficially in creative industries.)",
+            "Danielle Feinberg: (Danielle Feinberg is a director of photography at Pixar who is passionate about mentoring young computer scientists and inspiring them through the intersection of technology and creativity in filmmaking. Her work at Pixar exemplifies the successful application of AI in creative industries, particularly in animation and visual storytelling.)",
+            "Jacob Collier: (Jacob Collier is a musician and producer who utilizes technology and AI in his music creation process. His innovative use of technology to enhance musical performance and composition showcases the potential of AI in the music industry, making him a relevant example for creative professionals.)",
+            "Phil Spencer: (Phil Spencer is a prominent figure in the gaming industry, known for his leadership at Xbox. His insights into the integration of technology and creativity in game development illustrate successful AI applications in interactive entertainment, which is crucial for creative professionals in the gaming sector.)",
+            "Fei-Fei Li: (A prominent figure in AI research, Fei-Fei Li discusses the intersection of AI with human-centered design and creativity, emphasizing the importance of interdisciplinary approaches in AI development. Her insights are relevant as they highlight how AI can enhance creative processes rather than replace them.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "Creative professionals exploring the intersection of AI and creativity.",
+            "task": "Compile examples of successful AI applications in creative industries discussed in the podcasts.",
+            "entities": [
+                "Kevin Scott: a key figure in AI discussions emphasizing AI as a tool for enhancing human creativity",
+                "Danielle Feinberg: a director of photography at Pixar who exemplifies the successful application of AI in animation and visual storytelling"
+            ],
+            "reference_count": 5,
+            "reference_coverage": 0.4,
+            "min_reference_similarity": 0.3509330344269881,
+            "max_reference_similarity": 0.7411379204135198,
+            "mean_reference_similarity": 0.5326146302218262,
+            "intra_inter_similarity_ratio": 1.4544802902169698
+        }
+    },
+    {
+        "id": "c7ec7805-c332-46c0-ac9d-511f02040c71",
+        "text": "How do Jacob Collier and Phil Spencer illustrate the integration of AI in their creative processes within music and gaming, respectively?",
+        "question_type": "activity_local",
+        "references": [
+            "Kevin Scott: (As a key figure in AI discussions, Kevin Scott emphasizes the role of AI as a tool for enhancing human creativity and problem-solving. His perspective is crucial for understanding how AI can be applied beneficially in creative industries.)",
+            "Danielle Feinberg: (Danielle Feinberg is a director of photography at Pixar who is passionate about mentoring young computer scientists and inspiring them through the intersection of technology and creativity in filmmaking. Her work at Pixar exemplifies the successful application of AI in creative industries, particularly in animation and visual storytelling.)",
+            "Jacob Collier: (Jacob Collier is a musician and producer who utilizes technology and AI in his music creation process. His innovative use of technology to enhance musical performance and composition showcases the potential of AI in the music industry, making him a relevant example for creative professionals.)",
+            "Phil Spencer: (Phil Spencer is a prominent figure in the gaming industry, known for his leadership at Xbox. His insights into the integration of technology and creativity in game development illustrate successful AI applications in interactive entertainment, which is crucial for creative professionals in the gaming sector.)",
+            "Fei-Fei Li: (A prominent figure in AI research, Fei-Fei Li discusses the intersection of AI with human-centered design and creativity, emphasizing the importance of interdisciplinary approaches in AI development. Her insights are relevant as they highlight how AI can enhance creative processes rather than replace them.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "Creative professionals exploring the intersection of AI and creativity.",
+            "task": "Compile examples of successful AI applications in creative industries discussed in the podcasts.",
+            "entities": [
+                "Jacob Collier: a musician and producer utilizing technology and AI in music creation",
+                "Phil Spencer: a prominent figure in the gaming industry known for his leadership at Xbox"
+            ],
+            "reference_count": 5,
+            "reference_coverage": 0.4,
+            "min_reference_similarity": 0.28798679110608405,
+            "max_reference_similarity": 0.6745677104129139,
+            "mean_reference_similarity": 0.4896340903821656,
+            "intra_inter_similarity_ratio": 1.652927861063102,
+            "is_representative": true
+        }
+    },
+    {
+        "id": "c8dc0ea7-e30b-431d-82f3-df09f1750cf0",
+        "text": "How does ImageNet contribute to the enhancement of creativity in fields such as art and design through its object recognition capabilities?",
+        "question_type": "activity_local",
+        "references": [
+            "ImageNet: (A large dataset used for training AI models in object recognition, ImageNet represents a significant advancement in AI's ability to understand and interpret visual data. This capability is essential for enhancing creative applications in fields such as art and design.)",
+            "Fei-Fei Li: (A prominent figure in AI research, Fei-Fei Li discusses the intersection of human intelligence and AI, emphasizing the importance of human-centered AI. Her insights are relevant as they explore how AI can enhance creativity and innovation by modeling human intelligence and fostering interdisciplinary collaboration.)",
+            "Danielle Feinberg: (Danielle Feinberg is known for her work at Pixar, where she integrates technology with creativity in animation. Her passion for mentoring and inspiring the next generation of computer scientists highlights the role of AI in fostering creativity and innovation.)",
+            "Kevin Scott: (As a key voice in AI development, Kevin Scott highlights the potential of AI as a tool for enhancing human capabilities rather than replacing them. His perspective is crucial for understanding how AI can be leveraged to foster creativity and innovation in various fields.)",
+            "Human-centered AI: (This concept emphasizes the development of AI technologies that prioritize human benefits and ethical considerations. It is relevant to the task as it underlines the importance of integrating creativity and innovation into AI development.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "Creative professionals exploring the intersection of AI and creativity.",
+            "task": "Evaluate the potential for AI to enhance creativity and innovation as mentioned in the dataset.",
+            "entities": [
+                "ImageNet: A large dataset used for training AI models in object recognition, representing a significant advancement in AI's ability to understand and interpret visual data."
+            ],
+            "reference_count": 5,
+            "reference_coverage": 0.2,
+            "min_reference_similarity": 0.3068605119037302,
+            "max_reference_similarity": 0.714930925484949,
+            "mean_reference_similarity": 0.40925173334314646,
+            "intra_inter_similarity_ratio": 1.6973617288254375,
+            "is_representative": true
+        }
+    },
+    {
+        "id": "89877902-0672-492a-802c-4c513c61a0dd",
+        "text": "What insights does Fei-Fei Li provide regarding the role of human-centered AI in fostering creativity and innovation?",
+        "question_type": "activity_local",
+        "references": [
+            "ImageNet: (A large dataset used for training AI models in object recognition, ImageNet represents a significant advancement in AI's ability to understand and interpret visual data. This capability is essential for enhancing creative applications in fields such as art and design.)",
+            "Fei-Fei Li: (A prominent figure in AI research, Fei-Fei Li discusses the intersection of human intelligence and AI, emphasizing the importance of human-centered AI. Her insights are relevant as they explore how AI can enhance creativity and innovation by modeling human intelligence and fostering interdisciplinary collaboration.)",
+            "Danielle Feinberg: (Danielle Feinberg is known for her work at Pixar, where she integrates technology with creativity in animation. Her passion for mentoring and inspiring the next generation of computer scientists highlights the role of AI in fostering creativity and innovation.)",
+            "Kevin Scott: (As a key voice in AI development, Kevin Scott highlights the potential of AI as a tool for enhancing human capabilities rather than replacing them. His perspective is crucial for understanding how AI can be leveraged to foster creativity and innovation in various fields.)",
+            "Human-centered AI: (This concept emphasizes the development of AI technologies that prioritize human benefits and ethical considerations. It is relevant to the task as it underlines the importance of integrating creativity and innovation into AI development.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "Creative professionals exploring the intersection of AI and creativity.",
+            "task": "Evaluate the potential for AI to enhance creativity and innovation as mentioned in the dataset.",
+            "entities": [
+                "Fei-Fei Li: A prominent figure in AI research who discusses the intersection of human intelligence and AI, emphasizing the importance of human-centered AI."
+            ],
+            "reference_count": 5,
+            "reference_coverage": 0.2,
+            "min_reference_similarity": 0.35937168268617037,
+            "max_reference_similarity": 0.7971961576358698,
+            "mean_reference_similarity": 0.5981804665627546,
+            "intra_inter_similarity_ratio": 1.5384358909870244
+        }
+    },
+    {
+        "id": "214817d3-f5dd-44cd-adda-a1490a00be97",
+        "text": "How does the principle of Human-Centered AI influence the current frameworks of AI regulation?",
+        "question_type": "activity_local",
+        "references": [
+            "Human-Centered AI: (This concept emphasizes the need for AI technologies to be developed with a focus on human benefits and ethical considerations. It is a central theme in discussions about AI regulation, making it highly relevant for policy makers.)",
+            "Licensing in AI: (The complexities of licensing in AI development, including issues of data ownership and intellectual property, are critical for policy makers to understand. Effective regulation must address these licensing challenges to foster innovation while ensuring compliance and ethical standards.)",
+            "AI Regulation: (The concept of AI regulation encompasses the policies and frameworks that govern the development and deployment of artificial intelligence technologies. This is highly relevant to policy makers as they seek to address the regulatory challenges posed by AI, ensuring safety, ethical use, and accountability in AI systems.)",
+            "Ethics in AI: (The ethical implications of AI technologies are a major concern for policy makers. Discussions around ethics in AI highlight the need for regulations that ensure fair and equitable outcomes from AI systems.)",
+            "Robustness and Reliability: (The emphasis on robustness and reliability in AI systems is essential for ensuring that these technologies function safely and effectively in real-world applications. Policy makers need to consider these factors when developing regulations to mitigate risks associated with AI failures.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "Policy makers interested in the regulation of AI technologies.",
+            "task": "Review discussions on the regulatory challenges of AI technologies from the dataset.",
+            "entities": [
+                "Human-Centered AI: This concept emphasizes the need for AI technologies to be developed with a focus on human benefits and ethical considerations.",
+                "AI Regulation: The concept of AI regulation encompasses the policies and frameworks that govern the development and deployment of artificial intelligence technologies."
+            ],
+            "reference_count": 5,
+            "reference_coverage": 0.4,
+            "min_reference_similarity": 0.5164943759555781,
+            "max_reference_similarity": 0.7679752848422713,
+            "mean_reference_similarity": 0.6174474417869369,
+            "intra_inter_similarity_ratio": 1.5368135398599445
+        }
+    },
+    {
+        "id": "cab8b661-5f3e-4563-a60a-93d48d642ebd",
+        "text": "What licensing challenges must be addressed to ensure the robustness and reliability of AI technologies?",
+        "question_type": "activity_local",
+        "references": [
+            "Human-Centered AI: (This concept emphasizes the need for AI technologies to be developed with a focus on human benefits and ethical considerations. It is a central theme in discussions about AI regulation, making it highly relevant for policy makers.)",
+            "Licensing in AI: (The complexities of licensing in AI development, including issues of data ownership and intellectual property, are critical for policy makers to understand. Effective regulation must address these licensing challenges to foster innovation while ensuring compliance and ethical standards.)",
+            "AI Regulation: (The concept of AI regulation encompasses the policies and frameworks that govern the development and deployment of artificial intelligence technologies. This is highly relevant to policy makers as they seek to address the regulatory challenges posed by AI, ensuring safety, ethical use, and accountability in AI systems.)",
+            "Ethics in AI: (The ethical implications of AI technologies are a major concern for policy makers. Discussions around ethics in AI highlight the need for regulations that ensure fair and equitable outcomes from AI systems.)",
+            "Robustness and Reliability: (The emphasis on robustness and reliability in AI systems is essential for ensuring that these technologies function safely and effectively in real-world applications. Policy makers need to consider these factors when developing regulations to mitigate risks associated with AI failures.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "Policy makers interested in the regulation of AI technologies.",
+            "task": "Review discussions on the regulatory challenges of AI technologies from the dataset.",
+            "entities": [
+                "Licensing in AI: The complexities of licensing in AI development, including issues of data ownership and intellectual property.",
+                "Robustness and Reliability: The emphasis on robustness and reliability in AI systems is essential for ensuring that these technologies function safely and effectively."
+            ],
+            "reference_count": 5,
+            "reference_coverage": 0.4,
+            "min_reference_similarity": 0.4709331152583571,
+            "max_reference_similarity": 0.7588145731569483,
+            "mean_reference_similarity": 0.6280657566273924,
+            "intra_inter_similarity_ratio": 1.478615517090223
+        }
+    },
+    {
+        "id": "c2d0057a-4ab7-4c5c-8f29-f1784a7cc97c",
+        "text": "What are the key ethical considerations that policymakers should address when regulating AI technologies in healthcare?",
+        "question_type": "activity_local",
+        "references": [
+            "Ethics in AI: (The study of moral implications and responsibilities in AI development, particularly relevant for policymakers to ensure that AI technologies in healthcare are developed and implemented ethically.)",
+            "Human-Centered AI: (This concept focuses on designing AI systems that prioritize human welfare and ethical considerations, which is essential for policy recommendations in healthcare applications of AI.)",
+            "Kevin Scott: (As a leader in AI technology, Kevin Scott discusses the potential of AI to enhance healthcare by making it more accessible and affordable, highlighting the ethical implications of AI deployment in this sector.)",
+            "Fei-Fei Li: (A prominent figure in AI research, Fei-Fei Li emphasizes the importance of human-centered AI, which is crucial for developing ethical AI applications in healthcare that prioritize human benefits and equitable access.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "Policy makers interested in the regulation of AI technologies.",
+            "task": "Identify policy recommendations based on the ethical implications of AI in healthcare.",
+            "entities": [
+                "Ethics in AI: The study of moral implications and responsibilities in AI development, particularly relevant for policymakers to ensure that AI technologies in healthcare are developed and implemented ethically."
+            ],
+            "reference_count": 4,
+            "reference_coverage": 0.25,
+            "min_reference_similarity": 0.5242794420110385,
+            "max_reference_similarity": 0.7615028394265655,
+            "mean_reference_similarity": 0.6321404995740896,
+            "intra_inter_similarity_ratio": 1.4146801097687818
+        }
+    },
+    {
+        "id": "d6f881ec-65ae-4c0e-9b9a-061eb5bf78f8",
+        "text": "How can the principles of human-centered AI, as advocated by Fei-Fei Li, inform policy recommendations for ethical AI use in healthcare?",
+        "question_type": "activity_local",
+        "references": [
+            "Ethics in AI: (The study of moral implications and responsibilities in AI development, particularly relevant for policymakers to ensure that AI technologies in healthcare are developed and implemented ethically.)",
+            "Human-Centered AI: (This concept focuses on designing AI systems that prioritize human welfare and ethical considerations, which is essential for policy recommendations in healthcare applications of AI.)",
+            "Kevin Scott: (As a leader in AI technology, Kevin Scott discusses the potential of AI to enhance healthcare by making it more accessible and affordable, highlighting the ethical implications of AI deployment in this sector.)",
+            "Fei-Fei Li: (A prominent figure in AI research, Fei-Fei Li emphasizes the importance of human-centered AI, which is crucial for developing ethical AI applications in healthcare that prioritize human benefits and equitable access.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "Policy makers interested in the regulation of AI technologies.",
+            "task": "Identify policy recommendations based on the ethical implications of AI in healthcare.",
+            "entities": [
+                "Human-Centered AI: This concept focuses on designing AI systems that prioritize human welfare and ethical considerations, which is essential for policy recommendations in healthcare applications of AI.",
+                "Fei-Fei Li: A prominent figure in AI research, Fei-Fei Li emphasizes the importance of human-centered AI, which is crucial for developing ethical AI applications in healthcare that prioritize human benefits and equitable access."
+            ],
+            "reference_count": 4,
+            "reference_coverage": 0.5,
+            "min_reference_similarity": 0.5896327898005557,
+            "max_reference_similarity": 0.7639679988468007,
+            "mean_reference_similarity": 0.686844999271764,
+            "intra_inter_similarity_ratio": 1.5785005782481405
+        }
+    },
+    {
+        "id": "fd96208b-a474-49b0-8977-8fd1ccf4d7ca",
+        "text": "How does Reid Hoffman suggest that understanding business models can impact the economic success of AI-driven businesses?",
+        "question_type": "activity_local",
+        "references": [
+            "Reid Hoffman: (Reid Hoffman discusses the importance of business models in the context of technology and entrepreneurship, highlighting how understanding economic factors can influence the success of AI-driven businesses. This is crucial for policymakers analyzing the economic impact of AI technologies.)",
+            "LinkedIn: (LinkedIn is mentioned as a case study for scaling technology companies and understanding monetization strategies. Its growth and business model can provide insights into the economic implications of AI technologies in the job market and professional networking, which is relevant for policymakers.)",
+            "Kevin Scott: (As a key voice in AI development, Kevin Scott emphasizes the need for AI to provide equitable benefits, which directly relates to the economic implications of AI technologies in society. His insights are valuable for policymakers focused on equitable economic growth.)",
+            "David Kirtley: (David Kirtley talks about building on previous technologies and the economic implications of innovation. His insights can help policymakers understand how AI can drive economic growth by leveraging existing technologies, making it relevant for their analysis.)",
+            "AI in Healthcare: (The application of AI in healthcare aims to reduce costs and improve accessibility, highlighting the economic benefits and challenges associated with AI technologies in the healthcare sector. This is relevant for policymakers as it provides insights into how AI can influence economic factors in a critical industry.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "Policy makers interested in the regulation of AI technologies.",
+            "task": "Analyze the impact of AI on economic factors as discussed in the podcasts.",
+            "entities": [
+                "Reid Hoffman: Reid Hoffman discusses the importance of business models in the context of technology and entrepreneurship, highlighting how understanding economic factors can influence the success of AI-driven businesses."
+            ],
+            "reference_count": 5,
+            "reference_coverage": 0.2,
+            "min_reference_similarity": 0.4539158520514699,
+            "max_reference_similarity": 0.8494420374036621,
+            "mean_reference_similarity": 0.5641551557268635,
+            "intra_inter_similarity_ratio": 1.5042745236109094
+        }
+    },
+    {
+        "id": "58ed69d2-c627-4a6c-b1d9-0b9b54db83e8",
+        "text": "What economic benefits and challenges associated with AI technologies in healthcare are highlighted in the discussions?",
+        "question_type": "activity_local",
+        "references": [
+            "Reid Hoffman: (Reid Hoffman discusses the importance of business models in the context of technology and entrepreneurship, highlighting how understanding economic factors can influence the success of AI-driven businesses. This is crucial for policymakers analyzing the economic impact of AI technologies.)",
+            "LinkedIn: (LinkedIn is mentioned as a case study for scaling technology companies and understanding monetization strategies. Its growth and business model can provide insights into the economic implications of AI technologies in the job market and professional networking, which is relevant for policymakers.)",
+            "Kevin Scott: (As a key voice in AI development, Kevin Scott emphasizes the need for AI to provide equitable benefits, which directly relates to the economic implications of AI technologies in society. His insights are valuable for policymakers focused on equitable economic growth.)",
+            "David Kirtley: (David Kirtley talks about building on previous technologies and the economic implications of innovation. His insights can help policymakers understand how AI can drive economic growth by leveraging existing technologies, making it relevant for their analysis.)",
+            "AI in Healthcare: (The application of AI in healthcare aims to reduce costs and improve accessibility, highlighting the economic benefits and challenges associated with AI technologies in the healthcare sector. This is relevant for policymakers as it provides insights into how AI can influence economic factors in a critical industry.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "Policy makers interested in the regulation of AI technologies.",
+            "task": "Analyze the impact of AI on economic factors as discussed in the podcasts.",
+            "entities": [
+                "AI in Healthcare: The application of AI in healthcare aims to reduce costs and improve accessibility, highlighting the economic benefits and challenges associated with AI technologies in the healthcare sector."
+            ],
+            "reference_count": 5,
+            "reference_coverage": 0.2,
+            "min_reference_similarity": 0.4320850600835988,
+            "max_reference_similarity": 0.7541102826109132,
+            "mean_reference_similarity": 0.5410541192326164,
+            "intra_inter_similarity_ratio": 1.2037346803827362
+        }
+    }
+]

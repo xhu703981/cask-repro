@@ -1,0 +1,114 @@
+[
+  {
+    "id": "fd713782-8b64-4ec0-8c25-6ae8f513a386",
+    "text": "Across the dataset, how do personal experiences and perspectives collectively shape innovative practices in the technology industry?",
+    "question_type": "data_global",
+    "references": [
+      "How does Kevin Scott describe the impact of curiosity on the career trajectories of individuals working in the technology industry in 2023?",
+      "In what ways did Stevie Bathiche's diverse upbringing and experiences shape his multidisciplinary approach to work in the technology field in 2023?",
+      "What is Simone Giertz's perspective on the significance of mistakes in the creative process as she shares her experiences on her YouTube channel?"
+    ]
+  },
+  {
+    "id": "96689abf-139e-41e9-b027-2adabe394ca5",
+    "text": "Across the dataset, how do key figures in technology collectively envision the future trajectory of artificial intelligence development, and what common themes or divergent perspectives emerge from their discussions?",
+    "question_type": "data_global",
+    "references": [
+      "What is Sam Altman's perspective on the timeline for achieving artificial general intelligence (AGI) as discussed in his conversation with Kevin Scott in Silicon Valley during the 2020s?",
+      "How does Sam Altman characterize the relationship between advancements in artificial intelligence (AI) and the simultaneous growth of data availability and computing power during their conversation in Silicon Valley in the 2020s?"
+    ]
+  },
+  {
+    "id": "fe90879f-0444-41e6-825a-b1036065ccdb",
+    "text": "Across the dataset, how did collaboration with prominent figures in computer science influence the evolution of innovative technologies across multiple episodes?",
+    "question_type": "data_global",
+    "references": [
+      "What was the first programming language learned by the individual who wrote their first program to sort numbers on an Apple II computer in the late 1970s to early 1980s in the United States?",
+      "In what ways did access to the 1620 machine at a local university during high school enhance Bill Coughran's programming knowledge in the late 1970s to early 1980s in the United States?",
+      "What was the primary focus of Thinking Machines, the company founded by computer scientist Danny Hillis in the 1980s and 1990s in Cambridge, Massachusetts?",
+      "Which influential figures in computer science, including Marvin Minsky and Claude Shannon, did Danny Hillis collaborate with during his studies at MIT in the 1970s and 1980s?"
+    ]
+  },
+  {
+    "id": "5b3e3293-b4e0-457f-a905-d0a88a784572",
+    "text": "Across the dataset, how do advancements in technology shape the evolution of creative processes and narratives across different industries and disciplines?",
+    "question_type": "data_global",
+    "references": [
+      "How has the implementation of Kafka technology transformed the data management infrastructure at LinkedIn?",
+      "What misconceptions about the creative process does Kevin Scott highlight in his discussion with Simone Giertz in 2022?",
+      "What specific types of humorous and impractical robots has the Swedish inventor and YouTuber Simone Giertz created throughout her career?",
+      "In what ways has the increased computing power in 2023 influenced the research and development processes at the Institute for Protein Design led by David Baker?",
+      "What role does the concept of the singularity play in the themes and narratives of Charlie Stross's science fiction works?"
+    ]
+  },
+  {
+    "id": "a47017f9-e5ed-4131-9a98-1141622e06c3",
+    "text": "Across the dataset, how do emerging technologies influence innovation and design across different industries and regions?",
+    "question_type": "data_global",
+    "references": [
+      "How has the implementation of Kafka technology transformed the data management infrastructure at LinkedIn?",
+      "What misconceptions about the creative process does Kevin Scott highlight in his discussion with Simone Giertz in 2022?",
+      "What specific types of humorous and impractical robots has the Swedish inventor and YouTuber Simone Giertz created throughout her career?",
+      "In what ways has the increased computing power in 2023 influenced the research and development processes at the Institute for Protein Design led by David Baker?",
+      "What role does the concept of the singularity play in the themes and narratives of Charlie Stross's science fiction works?"
+    ]
+  },
+  {
+    "id": "1ca3e43a-aec5-4ab6-bb3e-9ce1b54bf933",
+    "text": "Across the dataset, how do access to technology and mentorship collectively influence engagement and diversity in computer science education across different episodes?",
+    "question_type": "data_global",
+    "references": [
+      "What was the first programming language learned by the individual who wrote their first program to sort numbers on an Apple II computer in the late 1970s to early 1980s in the United States?",
+      "In what ways did access to the 1620 machine at a local university during high school enhance Bill Coughran's programming knowledge in the late 1970s to early 1980s in the United States?",
+      "Which influential figures in computer science, including Marvin Minsky and Claude Shannon, did Danny Hillis collaborate with during his studies at MIT in the 1970s and 1980s?",
+      "What specific initiatives does Danielle Feinberg advocate for to enhance engagement and diversity in computer science education for young students in the United States?",
+      "What insights does Danielle Feinberg provide about her struggles with imposter syndrome while studying computer science at Harvard University?",
+      "What specific factors led David Baker to change his major from philosophy to biology during his academic career at the University of Washington in the 1990s?",
+      "What benefits could arise from enabling ordinary individuals to program using AI technology in 2023?",
+      "In what ways have video games historically acted as a gateway for individuals to engage with and explore various aspects of technology over the decades?",
+      "What is Neil deGrasse Tyson's perspective on the importance of public engagement in the scientific community in the United States?",
+      "How does Neil deGrasse Tyson recount his early experiences and challenges with learning calculus during his high school years in the United States?"
+    ]
+  },
+  {
+    "id": "d82767d6-8f9a-4a8f-b3dd-f61e56135e57",
+    "text": "Across the dataset, how have mentorship and access to resources shaped the trajectories and innovations of key figures in the global landscape of computer science?",
+    "question_type": "data_global",
+    "references": [
+      "In what ways did access to the 1620 machine at a local university during high school enhance Bill Coughran's programming knowledge in the late 1970s to early 1980s in the United States?",
+      "Which influential figures in computer science, including Marvin Minsky and Claude Shannon, did Danny Hillis collaborate with during his studies at MIT in the 1970s and 1980s?",
+      "What specific initiatives does Danielle Feinberg advocate for to enhance engagement and diversity in computer science education for young students in the United States?"
+    ]
+  },
+  {
+    "id": "0bd4ef4b-5d7b-48e3-aea5-6e45a67cc674",
+    "text": "Across the dataset, how do personal experiences and backgrounds collectively shape career trajectories and decision-making processes in the technology industry?",
+    "question_type": "data_global",
+    "references": [
+      "How does Kevin Scott describe the impact of curiosity on the career trajectories of individuals working in the technology industry in 2023?",
+      "In what ways did Stevie Bathiche's diverse upbringing and experiences shape his multidisciplinary approach to work in the technology field in 2023?",
+      "What specific factors led David Baker to change his major from philosophy to biology during his academic career at the University of Washington in the 1990s?",
+      "What factors influenced Kevin Scott's decision to transition from a technical engineering role to a management position while working at Google's New York engineering office in the early 2000s?"
+    ]
+  },
+  {
+    "id": "8373bf9d-e8d4-4b75-a4bd-974bd4ee566b",
+    "text": "Across the dataset, how have early programming experiences influenced the career trajectories and innovations of multiple influential computer scientists?",
+    "question_type": "data_global",
+    "references": [
+      "What was the first programming language learned by the individual who wrote their first program to sort numbers on an Apple II computer in the late 1970s to early 1980s in the United States?",
+      "In what ways did access to the 1620 machine at a local university during high school enhance Bill Coughran's programming knowledge in the late 1970s to early 1980s in the United States?",
+      "What was the primary focus of Thinking Machines, the company founded by computer scientist Danny Hillis in the 1980s and 1990s in Cambridge, Massachusetts?",
+      "Which influential figures in computer science, including Marvin Minsky and Claude Shannon, did Danny Hillis collaborate with during his studies at MIT in the 1970s and 1980s?"
+    ]
+  },
+  {
+    "id": "f4e395d5-52a8-44a9-a209-451f3b0c5f07",
+    "text": "Across the dataset, what are the common themes and insights regarding the critical factors that influence the success of technology companies in competitive global markets?",
+    "question_type": "data_global",
+    "references": [
+      "What role does speed to scale play in the success of technology companies in Silicon Valley, as explained by Reid Hoffman?",
+      "What key insights did Reid Hoffman gain regarding product development and market timing from his experience with SocialNet?"
+    ]
+  }
+]

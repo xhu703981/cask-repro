@@ -1,0 +1,46 @@
+encoding:
+  model_name: o200k_base
+  chunk_size: 600
+  chunk_overlap: 100
+sampling:
+  num_clusters: 20
+  num_samples_per_cluster: 10
+  random_seed: 42
+chat_model:
+  model: gpt-4o-mini
+  auth_type: api_key
+  api_key: ${OPENAI_API_KEY}
+  llm_provider: openai.chat
+  concurrent_requests: 4
+embedding_model:
+  model: text-embedding-3-small
+  auth_type: api_key
+  api_key: ${OPENAI_API_KEY}
+  llm_provider: openai.embedding
+data_local:
+  num_questions: 30
+  oversample_factor: 2.0
+data_global:
+  num_questions: 30
+  oversample_factor: 2.0
+activity_local:
+  num_questions: 30
+  oversample_factor: 2.0
+  num_personas: 3
+  num_tasks_per_persona: 3
+  num_entities_per_task: 5
+activity_global:
+  num_questions: 30
+  oversample_factor: 2.0
+  num_personas: 3
+  num_tasks_per_persona: 3
+  num_entities_per_task: 5
+concurrent_requests: 4
+input:
+  dataset_path: C:/Users/xhu70/Documents/adaptive-k/benchmarkqed/ect_qa/input/text_units.csv
+  input_type: csv
+  text_column: text
+  metadata_columns:
+  - document_id
+  - n_tokens
+  file_encoding: utf-8

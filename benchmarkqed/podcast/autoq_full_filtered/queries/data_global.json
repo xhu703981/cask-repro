@@ -1,0 +1,323 @@
+[
+  {
+    "id": "5c83648a-375c-4c27-a83a-e192b159c737",
+    "text": "Across the dataset, how do personal experiences and multidisciplinary approaches collectively shape the landscape of creativity and innovation in technology?",
+    "question_type": "data_global",
+    "references": [
+      "How is curiosity described as influencing the creative process in the conversations among Kevin Scott, Ashley Llorens, and Stevie Bathiche in their 2023 discussions?",
+      "What specific early experiences with music and technology did Ashley Llorens recount that illustrate his creative journey?",
+      "What significance does Kevin Scott attribute to a multidisciplinary approach in technology during the 2023 discussions?",
+      "What specific types of humorous and impractical robots does the Swedish inventor and YouTuber Simone Giertz create and share on her online platforms?",
+      "What was the main focus of Thinking Machines, the company founded by Danny Hillis, during its operation in the 1980s and 1990s?",
+      "What notable project did Danny Hillis create as a child in Kolkata, India, that demonstrated his early interest in technology in the early 1970s?",
+      "In what ways does Danielle Feinberg demonstrate her commitment to mentoring young computer scientists in the United States today?",
+      "What were the names of the two types of machines that NeXT Computers produced in the late 1980s?"
+    ]
+  },
+  {
+    "id": "002fa5fe-6b1c-4a01-82a4-e5357659e404",
+    "text": "Across the dataset, how did the interactions and collaborations with leading figures in computer science shape the development of innovative technologies as discussed across multiple episodes?",
+    "question_type": "data_global",
+    "references": [
+      "What was the first programming language learned by the individual who wrote their first program to sort numbers on an Apple II computer in the late 1970s to early 1980s in the United States?",
+      "In what ways did access to the 1620 machine at a local university during high school enhance Bill Coughran's programming knowledge in the late 1970s to early 1980s in the United States?",
+      "What was the primary focus of Thinking Machines, the company founded by computer scientist Danny Hillis in the 1980s and 1990s in Cambridge, Massachusetts?",
+      "Which influential figures in computer science, including Marvin Minsky and Claude Shannon, did Danny Hillis collaborate with during his studies at MIT in the 1970s and 1980s?"
+    ]
+  },
+  {
+    "id": "938b49de-e6cd-435f-873a-de9092adcbfc",
+    "text": "Across the dataset, how do personal experiences influence the strategies and initiatives of organizations dedicated to advancing technology inclusion for underrepresented groups?",
+    "question_type": "data_global",
+    "references": [
+      "What specific experiences and motivations led Kimberly Bryant to establish Black Girls Code in 2011 to support girls of color in technology?",
+      "How did Kai's interest in gaming and computer science influence Kimberly Bryant's vision and the founding of Black Girls Code in 2011?",
+      "What reasons does Kimberly Bryant provide for the importance of representation in technology fields for young women of color?"
+    ]
+  },
+  {
+    "id": "2c773512-e648-4753-8bc4-d0965421c23f",
+    "text": "Across the dataset, how do different authors synthesize their perspectives on the implications of artificial intelligence across various episodes?",
+    "question_type": "data_global",
+    "references": [
+      "What specific themes and trends related to artificial intelligence do contemporary science fiction writers, such as Adrian Tchaikovsky and Iain Banks, explore in their works?",
+      "What is Adrian Tchaikovsky's perspective on how generative AI technologies, like ChatGPT, may influence the themes and narratives of future science fiction novels?",
+      "What contrasting portrayals of artificial intelligence are highlighted by Kevin Scott and Adrian Tchaikovsky in their discussion of science fiction narratives?"
+    ]
+  },
+  {
+    "id": "24d49842-62f3-4abd-8940-bc31c6837a97",
+    "text": "Across the dataset, how do insights from various experts contribute to a comprehensive understanding of the global trends and challenges in the technology development process?",
+    "question_type": "data_global",
+    "references": [
+      "What significance does persistence hold in the process of developing new technology, according to insights shared by Kevin Scott?",
+      "What reasons does danah boyd provide for the importance of community engagement in the development of technology?"
+    ]
+  },
+  {
+    "id": "3209dc11-6947-4d48-ae6c-774ee435db5e",
+    "text": "Across the dataset, how do various leaders in the field of artificial intelligence articulate their visions for its future impact on computing and other interconnected domains?",
+    "question_type": "data_global",
+    "references": [
+      "What was the main focus of Thinking Machines, the company founded by Danny Hillis, during its operation in the 1980s and 1990s?",
+      "How is deep learning being integrated into the protein design processes at the Institute for Protein Design, and what advancements has it contributed in the last decade?",
+      "How does Lisa Su envision the integration of artificial intelligence capabilities into future computing products developed by AMD?"
+    ]
+  },
+  {
+    "id": "59c6e61f-a415-43eb-9c09-45525b4b5c4c",
+    "text": "Across the dataset, how do various guests articulate the relationship between advancements in technology and their potential impact on future innovations and applications?",
+    "question_type": "data_global",
+    "references": [
+      "What significant advancements in artificial intelligence were highlighted in the 2023 Year in Review episode of the podcast 'Behind the Tech' hosted by Kevin Scott and Christina Warren?",
+      "In what ways has the increase in computing power over the last 15 years improved the modeling and design of proteins in the field of biotechnology?"
+    ]
+  },
+  {
+    "id": "ea5fd1cf-6ad9-41dc-82f4-39142ba51c8f",
+    "text": "Across the dataset, how do humor and unconventional thinking influence the development and perception of technology across different episodes?",
+    "question_type": "data_global",
+    "references": [
+      "How is curiosity described as influencing the creative process in the conversations among Kevin Scott, Ashley Llorens, and Stevie Bathiche in their 2023 discussions?",
+      "What specific early experiences with music and technology did Ashley Llorens recount that illustrate his creative journey?",
+      "What significance does Kevin Scott attribute to a multidisciplinary approach in technology during the 2023 discussions?",
+      "What specific types of humorous and impractical robots does the Swedish inventor and YouTuber Simone Giertz create and share on her online platforms?",
+      "What was the main focus of Thinking Machines, the company founded by Danny Hillis, during its operation in the 1980s and 1990s?",
+      "What notable project did Danny Hillis create as a child in Kolkata, India, that demonstrated his early interest in technology in the early 1970s?",
+      "In what ways does Danielle Feinberg demonstrate her commitment to mentoring young computer scientists in the United States today?",
+      "What were the names of the two types of machines that NeXT Computers produced in the late 1980s?"
+    ]
+  },
+  {
+    "id": "e79ffe84-c05c-4ac2-ae99-b9868c789117",
+    "text": "Across the dataset, how do different authors synthesize their perspectives on the evolving relationship between technology and humanity across multiple episodes?",
+    "question_type": "data_global",
+    "references": [
+      "How did the availability of books in his parents' home library and the local library contribute to Eric Horvitz's childhood interest in science during the 1960s and 1970s in Long Island, New York?",
+      "What specific themes and trends related to artificial intelligence do contemporary science fiction writers, such as Adrian Tchaikovsky and Iain Banks, explore in their works?",
+      "What is Adrian Tchaikovsky's perspective on how generative AI technologies, like ChatGPT, may influence the themes and narratives of future science fiction novels?",
+      "What contrasting portrayals of artificial intelligence are highlighted by Kevin Scott and Adrian Tchaikovsky in their discussion of science fiction narratives?"
+    ]
+  },
+  {
+    "id": "e43d1905-4a66-4442-8081-26c4ad201c6e",
+    "text": "Across the dataset, how do advancements in technology influence the evolution of creative processes and narratives across various industries and disciplines?",
+    "question_type": "data_global",
+    "references": [
+      "How has the implementation of Kafka technology transformed the data management infrastructure at LinkedIn?",
+      "What misconceptions about the creative process does Kevin Scott highlight in his discussion with Simone Giertz in 2022?",
+      "What specific types of humorous and impractical robots has the Swedish inventor and YouTuber Simone Giertz created throughout her career?",
+      "In what ways has the increased computing power in 2023 influenced the research and development processes at the Institute for Protein Design led by David Baker?",
+      "What role does the concept of the singularity play in the themes and narratives of Charlie Stross's science fiction works?"
+    ]
+  },
+  {
+    "id": "d1cb4836-5aa1-4be1-97f0-551977cbc384",
+    "text": "Across the dataset, what common themes emerge regarding how industry leaders are influencing the future of technology through their insights and innovations?",
+    "question_type": "data_global",
+    "references": [
+      "What changes have been observed in the interest and awareness of coding among young women in the United States from 2011 to 2021?",
+      "Which technology did Neha Narkhede identify as a key influence in inspiring the next generation during her appearance on the 'Behind the Tech' podcast?",
+      "What insights does Lisa Su provide regarding the current trends and future outlook of the semiconductor industry as the CEO of AMD?",
+      "How does Lisa Su envision the integration of artificial intelligence capabilities into future computing products developed by AMD?"
+    ]
+  },
+  {
+    "id": "6018e7e0-6545-4254-b5dd-d10456173fb2",
+    "text": "Across the dataset, what common themes or divergent perspectives emerge regarding the future trajectory of artificial intelligence development as articulated by various key figures in technology?",
+    "question_type": "data_global",
+    "references": [
+      "What is Sam Altman's perspective on the timeline for achieving artificial general intelligence (AGI) as discussed in his conversation with Kevin Scott in Silicon Valley during the 2020s?",
+      "How does Sam Altman characterize the relationship between advancements in artificial intelligence (AI) and the simultaneous growth of data availability and computing power during their conversation in Silicon Valley in the 2020s?"
+    ]
+  },
+  {
+    "id": "a8e5937f-95d1-4e8d-9fce-d777fb06eba0",
+    "text": "Across the dataset, how do different technologies collectively enhance individual empowerment in both creative and technical domains?",
+    "question_type": "data_global",
+    "references": [
+      "In 2023, how are AI technologies being utilized in the United States to enable individuals without technical expertise to engage in programming tasks?",
+      "What are the beliefs of the Swedish inventor and YouTuber Simone Giertz regarding the agency of individuals in the creative process?"
+    ]
+  },
+  {
+    "id": "8b7c93c8-7d38-4d1a-8c78-d782635b1fdd",
+    "text": "Across the dataset, how do various guests articulate the interplay between technology effectiveness and political and social dynamics across different episodes?",
+    "question_type": "data_global",
+    "references": [
+      "According to danah boyd, what is the significance of political and social processes in determining the effectiveness of new technologies as of 2023?",
+      "According to technology scholar danah boyd, what is the significance of political and social processes in determining the effectiveness of technology in addressing societal issues?"
+    ]
+  },
+  {
+    "id": "d8f14dc6-d4b4-4493-a778-cf9156f2e47b",
+    "text": "Across the dataset, how do emerging technologies shape innovation and design practices across various industries and regions?",
+    "question_type": "data_global",
+    "references": [
+      "How has the implementation of Kafka technology transformed the data management infrastructure at LinkedIn?",
+      "What misconceptions about the creative process does Kevin Scott highlight in his discussion with Simone Giertz in 2022?",
+      "What specific types of humorous and impractical robots has the Swedish inventor and YouTuber Simone Giertz created throughout her career?",
+      "In what ways has the increased computing power in 2023 influenced the research and development processes at the Institute for Protein Design led by David Baker?",
+      "What role does the concept of the singularity play in the themes and narratives of Charlie Stross's science fiction works?"
+    ]
+  },
+  {
+    "id": "96134e60-89fe-4bbe-a44e-25abc57db565",
+    "text": "Across the dataset, how do persistence and community engagement collectively influence successful technology development across different episodes?",
+    "question_type": "data_global",
+    "references": [
+      "What significance does persistence hold in the process of developing new technology, according to insights shared by Kevin Scott?",
+      "What reasons does danah boyd provide for the importance of community engagement in the development of technology?"
+    ]
+  },
+  {
+    "id": "19dfee0b-4961-4aef-84a4-65e3f9917a57",
+    "text": "Across the dataset, how have influential figures contributed to the evolution of computer science education and industry practices over multiple episodes?",
+    "question_type": "data_global",
+    "references": [
+      "What career did Danny Hillis aspire to pursue before he became involved in computer science during his time at MIT in the late 1970s?",
+      "Which influential figures in computer science, including Marvin Minsky and Claude Shannon, did Danny Hillis collaborate with during his studies at MIT in the late 1970s?",
+      "What was the main focus of Thinking Machines, the company founded by Danny Hillis, during its operation in the 1980s and 1990s?",
+      "Which programming languages did William Adams learn while studying at the University of California, Berkeley in 1982?",
+      "What specific concerns does Kevin Scott raise regarding the impact of high abstraction levels in computer science education on students' understanding of low-level computing principles?"
+    ]
+  },
+  {
+    "id": "21f4fcf2-dbbe-4ce4-a79d-eb982e06ab90",
+    "text": "Across the dataset, what are the common themes and ethical considerations discussed by various guests regarding the development and deployment of artificial intelligence technologies?",
+    "question_type": "data_global",
+    "references": [
+      "What are the three founding principles of human-centered AI that Fei-Fei Li describes in her work at Stanford University in 2023?",
+      "In 2023, what does the term 'beneficial AI' refer to in the context of global efforts to address complex challenges facing humanity?",
+      "What specific concerns do Kevin Scott and Adrian Tchaikovsky raise regarding the future development and societal implications of artificial intelligence technologies?"
+    ]
+  },
+  {
+    "id": "08267499-c074-4aa5-8f15-cb3d74088f42",
+    "text": "Across the dataset, how do prestigious institutions influence the career trajectories of technology professionals, and what patterns emerge from multiple episodes regarding this impact?",
+    "question_type": "data_global",
+    "references": [
+      "What career did Danny Hillis aspire to pursue before he became involved in computer science during his time at MIT in the late 1970s?",
+      "What specific experiences during her education at the Massachusetts Institute of Technology influenced Lisa Su's decision to pursue a career in hardware engineering at AMD?"
+    ]
+  },
+  {
+    "id": "5177b1d3-1f88-4c65-a3ac-18bed7d28082",
+    "text": "Across the dataset, what themes emerge regarding the factors influencing interest in technology careers across various demographics?",
+    "question_type": "data_global",
+    "references": [
+      "What changes have been observed in the interest and awareness of coding among young women in the United States from 2011 to 2021?",
+      "Which technology did Neha Narkhede identify as a key influence in inspiring the next generation during her appearance on the 'Behind the Tech' podcast?",
+      "What insights does Lisa Su provide regarding the current trends and future outlook of the semiconductor industry as the CEO of AMD?",
+      "How does Lisa Su envision the integration of artificial intelligence capabilities into future computing products developed by AMD?"
+    ]
+  },
+  {
+    "id": "e0f35126-59d1-46d9-8f22-b6936d5590b9",
+    "text": "Across the dataset, what are the predominant themes regarding the relationship between humanity and artificial intelligence as discussed by multiple guests throughout the episodes?",
+    "question_type": "data_global",
+    "references": [
+      "What specific themes and trends related to artificial intelligence do contemporary science fiction writers, such as Adrian Tchaikovsky and Iain Banks, explore in their works?",
+      "What is Adrian Tchaikovsky's perspective on how generative AI technologies, like ChatGPT, may influence the themes and narratives of future science fiction novels?",
+      "What contrasting portrayals of artificial intelligence are highlighted by Kevin Scott and Adrian Tchaikovsky in their discussion of science fiction narratives?"
+    ]
+  },
+  {
+    "id": "b9660003-81aa-40f4-ba9f-ef30284cf170",
+    "text": "Across the dataset, what are the common strategies employed by science writers to effectively communicate complex scientific ideas to a global audience?",
+    "question_type": "data_global",
+    "references": [
+      "What specific biases in science writing does Randall Munroe highlight, particularly regarding gender perceptions of male and female science writers?",
+      "What are Randall Munroe's thoughts on the presumption of expertise he experiences as a male science writer compared to the experiences of female science writers?",
+      "What specific challenges does Randall Munroe identify in the process of simplifying complex scientific concepts for a general audience?",
+      "In what ways does Randall Munroe suggest that humor can enhance the effectiveness of science communication?"
+    ]
+  },
+  {
+    "id": "da767514-fdbe-457b-be73-a442323ea613",
+    "text": "Across the dataset, how do diverse personal experiences and perspectives collectively influence the evolution of innovative practices in the global technology industry?",
+    "question_type": "data_global",
+    "references": [
+      "How does Kevin Scott describe the impact of curiosity on the career trajectories of individuals working in the technology industry in 2023?",
+      "In what ways did Stevie Bathiche's diverse upbringing and experiences shape his multidisciplinary approach to work in the technology field in 2023?",
+      "What is Simone Giertz's perspective on the significance of mistakes in the creative process as she shares her experiences on her YouTube channel?"
+    ]
+  },
+  {
+    "id": "d3b6311b-ae25-4b29-a0ad-873705baed31",
+    "text": "Across the dataset, how do various episodes illustrate the relationship between contemporary science fiction narratives and global societal concerns regarding artificial intelligence?",
+    "question_type": "data_global",
+    "references": [
+      "What specific themes and trends related to artificial intelligence do contemporary science fiction writers, such as Adrian Tchaikovsky and Iain Banks, explore in their works?",
+      "What is Adrian Tchaikovsky's perspective on how generative AI technologies, like ChatGPT, may influence the themes and narratives of future science fiction novels?",
+      "What contrasting portrayals of artificial intelligence are highlighted by Kevin Scott and Adrian Tchaikovsky in their discussion of science fiction narratives?"
+    ]
+  },
+  {
+    "id": "693d40dc-8bcd-48f8-8587-050fff57c5be",
+    "text": "Across the dataset, how do access to technology and mentorship collectively shape engagement and diversity in computer science education as discussed in various episodes?",
+    "question_type": "data_global",
+    "references": [
+      "What was the first programming language learned by the individual who wrote their first program to sort numbers on an Apple II computer in the late 1970s to early 1980s in the United States?",
+      "In what ways did access to the 1620 machine at a local university during high school enhance Bill Coughran's programming knowledge in the late 1970s to early 1980s in the United States?",
+      "Which influential figures in computer science, including Marvin Minsky and Claude Shannon, did Danny Hillis collaborate with during his studies at MIT in the 1970s and 1980s?",
+      "What specific initiatives does Danielle Feinberg advocate for to enhance engagement and diversity in computer science education for young students in the United States?",
+      "What insights does Danielle Feinberg provide about her struggles with imposter syndrome while studying computer science at Harvard University?",
+      "What specific factors led David Baker to change his major from philosophy to biology during his academic career at the University of Washington in the 1990s?",
+      "What benefits could arise from enabling ordinary individuals to program using AI technology in 2023?",
+      "In what ways have video games historically acted as a gateway for individuals to engage with and explore various aspects of technology over the decades?",
+      "What is Neil deGrasse Tyson's perspective on the importance of public engagement in the scientific community in the United States?",
+      "How does Neil deGrasse Tyson recount his early experiences and challenges with learning calculus during his high school years in the United States?"
+    ]
+  },
+  {
+    "id": "65ebbe29-8581-4576-9449-589fecb16219",
+    "text": "Across the dataset, how do influential figures in computer science collectively shape the mentoring practices for emerging talent across different regions and cultures?",
+    "question_type": "data_global",
+    "references": [
+      "Which influential figures in computer science, including Marvin Minsky and Claude Shannon, did Danny Hillis collaborate with during his studies at MIT in the late 1970s?",
+      "In what ways does Danielle Feinberg demonstrate her commitment to mentoring young computer scientists in the United States today?"
+    ]
+  },
+  {
+    "id": "63c39213-6eaa-4d16-a1ec-327cde7a12fc",
+    "text": "Across the dataset, what are the recurring themes and insights regarding the advancements in artificial intelligence that have influenced its integration into various sectors and technologies?",
+    "question_type": "data_global",
+    "references": [
+      "What was the main focus of Thinking Machines, the company founded by Danny Hillis, during its operation in the 1980s and 1990s?",
+      "How is deep learning being integrated into the protein design processes at the Institute for Protein Design, and what advancements has it contributed in the last decade?",
+      "How does Lisa Su envision the integration of artificial intelligence capabilities into future computing products developed by AMD?"
+    ]
+  },
+  {
+    "id": "3f7491c8-5b6c-42bb-8c82-4c7765a69264",
+    "text": "Across the dataset, how have mentorship and access to resources influenced the development and innovations of prominent figures in the global computer science community?",
+    "question_type": "data_global",
+    "references": [
+      "In what ways did access to the 1620 machine at a local university during high school enhance Bill Coughran's programming knowledge in the late 1970s to early 1980s in the United States?",
+      "Which influential figures in computer science, including Marvin Minsky and Claude Shannon, did Danny Hillis collaborate with during his studies at MIT in the 1970s and 1980s?",
+      "What specific initiatives does Danielle Feinberg advocate for to enhance engagement and diversity in computer science education for young students in the United States?"
+    ]
+  },
+  {
+    "id": "95353358-a1a3-4da4-8150-88fc957622e1",
+    "text": "Across the dataset, how do personal experiences influence the development of interests and creativity in technology across different cultures and backgrounds?",
+    "question_type": "data_global",
+    "references": [
+      "How is curiosity described as influencing the creative process in the conversations among Kevin Scott, Ashley Llorens, and Stevie Bathiche in their 2023 discussions?",
+      "What insights do Kevin Scott and Ashley Llorens provide regarding the relationship between fearlessness and curiosity in their 2023 conversations?",
+      "How has the interest in making of the Swedish inventor and YouTuber Simone Giertz developed from her childhood to her current career?",
+      "What specific childhood experiences influenced Mae Jemison's early interest in science and technology during the 1960s and 1970s in the United States?"
+    ]
+  },
+  {
+    "id": "7b53b10a-edd9-47ff-ae36-7166860505b7",
+    "text": "Across the dataset, how have historical developments in artificial intelligence shaped the evolution and current applications across multiple industries?",
+    "question_type": "data_global",
+    "references": [
+      "What was the main focus of Thinking Machines, the company founded by Danny Hillis, during its operation in the 1980s and 1990s?",
+      "How is deep learning being integrated into the protein design processes at the Institute for Protein Design, and what advancements has it contributed in the last decade?",
+      "How does Lisa Su envision the integration of artificial intelligence capabilities into future computing products developed by AMD?"
+    ]
+  }
+]

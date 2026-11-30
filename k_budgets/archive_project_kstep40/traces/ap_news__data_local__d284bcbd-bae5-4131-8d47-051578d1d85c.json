@@ -1,0 +1,159 @@
+{
+  "final": {
+    "answer": "In 2024, Mississippi Governor Tate Reeves has consistently opposed Medicaid expansion, primarily articulating his stance through the following reasons:\n\n1.  **\"Welfare expansion to able-bodied adults\"**: Reeves characterizes Medicaid expansion as \"welfare expansion to those able-bodied adults that could work but choose not to.\" He has stated on social media that he will \"continue to do what I told the voters I would do — fight Obamacare Medicaid Expansion with every ounce of my being!\" This indicates his belief that the expansion would primarily benefit individuals who are capable of working but are not, and he views it as an extension of welfare programs rather than a necessary health care initiative.\n\n2.  **Government dependency**: Reeves and other opponents argue that the program would \"foster government dependency.\" This aligns with his characterization of Medicaid as \"welfare\" and suggests a philosophical opposition to increasing reliance on government assistance.\n\n3.  **Increased wait times and impact on private insurance**: Critics, including Reeves, also express concerns that Medicaid expansion would \"increase wait times for health services and push people off private insurance.\" This implies a fear of overburdening the existing healthcare system and potentially disrupting private insurance markets.\n\n4.  **Opposition to \"Obamacare\"**: Reeves explicitly links Medicaid expansion to the Affordable Care Act (ACA), often referring to it as \"Obamacare Medicaid Expansion.\" His strong opposition to the ACA, a federal health overhaul signed by then-President Barack Obama, is a foundational element of his resistance. He has also shared former President Donald Trump's \"disdain for Obamacare.\"\n\nIn summary, Governor Reeves' opposition is rooted in a conservative philosophy that views Medicaid expansion as an undesirable expansion of welfare, fostering government dependency, potentially harming existing healthcare services, and aligning with the federal Affordable Care Act, which he strongly opposes.",
+    "conf": 0.280563480372156,
+    "K": 300,
+    "iters": 9,
+    "c_tok": 0.3333333333333333,
+    "c_con": 0.6213655751559295,
+    "v_ret": 0.06464747312410497,
+    "signal1_kind": "self_consistency",
+    "prompt_tokens": 1966842,
+    "completion_tokens": 6918,
+    "total_tokens": 1973760,
+    "stop_reason": "budget_exhausted"
+  },
+  "trace": [
+    {
+      "t": 1,
+      "K": 10,
+      "answer": "In 2024, Mississippi Governor Tate Reeves has consistently voiced his opposition to Medicaid expansion, reiterating long-held criticisms. His primary reasons, as stated in the provided context, include:\n\n*   **Opposition to \"welfare expansion\" for able-bodied adults:** Reeves has publicly stated, \"It is welfare expansion to those able-bodied adults that could work but choose not to.\" He views Medicaid expansion as providing government assistance to individuals who are capable of working.\n*   **B",
+      "conf": 0.2911,
+      "c_tok": 0.3333,
+      "c_con": 0.6054,
+      "v_ret": 0.11,
+      "signal1_kind": "self_consistency",
+      "prompt_tokens": 15903,
+      "completion_tokens": 903,
+      "total_tokens": 16806
+    },
+    {
+      "t": 2,
+      "K": 50,
+      "answer": "In 2024, Mississippi Governor Tate Reeves has consistently voiced his opposition to Medicaid expansion, primarily characterizing it as \"welfare expansion\" and linking it to the Affordable Care Act (\"Obamacare\").\n\nHis key reasons and statements include:\n\n*   **\"Welfare expansion to those able-bodied adults that could work but choose not to.\"** This statement was made on social media on March 27, 2024, and reiterated in another social media post on March 2024, highlighting his belief that expansio",
+      "conf": 0.3032,
+      "c_tok": 0.3333,
+      "c_con": 0.6577,
+      "v_ret": 0.1481,
+      "signal1_kind": "self_consistency",
+      "prompt_tokens": 83643,
+      "completion_tokens": 1074,
+      "total_tokens": 84717
+    },
+    {
+      "t": 3,
+      "K": 90,
+      "answer": "In 2024, Mississippi Governor Tate Reeves has expressed his opposition to Medicaid expansion in the state, primarily on the grounds that he views it as \"welfare expansion\" and a program that would foster government dependency.\n\nSpecifically, his reasons include:\n\n*   **\"Welfare expansion to those able-bodied adults that could work but choose not to\"**: Reeves stated on social media that he believes Medicaid expansion would provide benefits to individuals who are capable of working but opt not to",
+      "conf": 0.3014,
+      "c_tok": 0.3333,
+      "c_con": 0.6492,
+      "v_ret": 0.1423,
+      "signal1_kind": "self_consistency",
+      "prompt_tokens": 151335,
+      "completion_tokens": 1323,
+      "total_tokens": 152658
+    },
+    {
+      "t": 4,
+      "K": 130,
+      "answer": "In 2024, Mississippi Governor Tate Reeves has consistently articulated his opposition to Medicaid expansion through several key arguments:\n\n1.  **\"Welfare expansion to those able-bodied adults that could work but choose not to.\"** This is a frequently stated reason, directly linking expansion to what he perceives as an increase in government dependency rather than a genuine need for healthcare for working individuals. He reiterated this stance on social media and in public statements, referring ",
+      "conf": 0.289,
+      "c_tok": 0.3333,
+      "c_con": 0.5149,
+      "v_ret": 0.1196,
+      "signal1_kind": "self_consistency",
+      "prompt_tokens": 72742,
+      "completion_tokens": 277,
+      "total_tokens": 73019
+    },
+    {
+      "t": 5,
+      "K": 170,
+      "answer": "In 2024, Mississippi Governor Tate Reeves has consistently articulated his opposition to Medicaid expansion, primarily characterizing it as \"welfare expansion\" and equating it with \"Obamacare Medicaid Expansion.\" His core arguments against the policy center on:\n\n1.  **Fostering Government Dependency:** Reeves believes that expanding Medicaid would encourage \"able-bodied adults that could work but choose not to\" to rely on government assistance rather than seeking employment. He explicitly stated",
+      "conf": 0.2913,
+      "c_tok": 0.3333,
+      "c_con": 0.6559,
+      "v_ret": 0.1007,
+      "signal1_kind": "self_consistency",
+      "prompt_tokens": 95856,
+      "completion_tokens": 340,
+      "total_tokens": 96196
+    },
+    {
+      "t": 6,
+      "K": 210,
+      "answer": "In 2024,",
+      "conf": 0.2645,
+      "c_tok": 0.3333,
+      "c_con": 0.1923,
+      "v_ret": 0.0862,
+      "signal1_kind": "self_consistency",
+      "prompt_tokens": 118865,
+      "completion_tokens": 338,
+      "total_tokens": 119203
+    },
+    {
+      "t": 7,
+      "K": 250,
+      "answer": "In 2024, Mississippi Governor Tate Reeves has consistently voiced his opposition to Medicaid expansion, primarily characterizing it as \"welfare expansion\" for \"able-bodied adults that could work but choose not to.\" He has also publicly stated his commitment to fighting \"Obamacare Medicaid Expansion with every ounce of my being,\" indicating a strong ideological opposition tied to the Affordable Care Act.\n\nMore specifically, his stated reasons include:\n*   **Fostering government dependency:** Reev",
+      "conf": 0.2805,
+      "c_tok": 0.3333,
+      "c_con": 0.5667,
+      "v_ret": 0.0752,
+      "signal1_kind": "self_consistency",
+      "prompt_tokens": 424956,
+      "completion_tokens": 1166,
+      "total_tokens": 426122
+    },
+    {
+      "t": 8,
+      "K": 290,
+      "answer": "In 2024, Mississippi Governor Tate Reeves has given several reasons for his opposition to Medicaid expansion in the state:\n\n*   **Fostering Government Dependency:** Reeves has stated that the program would \"foster government dependency\" and is \"welfare expansion to those able-bodied adults that could work but choose not to.\"\n*   **\"Welfare Expansion\":** He frequently refers to Medicaid expansion as \"welfare expansion\" or \"Obamacare Medicaid Expansion,\" indicating his belief that it is an undesir",
+      "conf": 0.2774,
+      "c_tok": 0.3333,
+      "c_con": 0.5493,
+      "v_ret": 0.0665,
+      "signal1_kind": "self_consistency",
+      "prompt_tokens": 493422,
+      "completion_tokens": 580,
+      "total_tokens": 494002
+    },
+    {
+      "t": 9,
+      "K": 300,
+      "answer": "In 2024, Mississippi Governor Tate Reeves has consistently opposed Medicaid expansion, primarily articulating his stance through the following reasons:\n\n1.  **\"Welfare expansion to able-bodied adults\"**: Reeves characterizes Medicaid expansion as \"welfare expansion to those able-bodied adults that could work but choose not to.\" He has stated on social media that he will \"continue to do what I told the voters I would do — fight Obamacare Medicaid Expansion with every ounce of my being!\" This indi",
+      "conf": 0.2806,
+      "c_tok": 0.3333,
+      "c_con": 0.6214,
+      "v_ret": 0.0646,
+      "signal1_kind": "self_consistency",
+      "prompt_tokens": 510120,
+      "completion_tokens": 917,
+      "total_tokens": 511037
+    }
+  ],
+  "usage_total": {
+    "prompt_tokens": 1966842,
+    "completion_tokens": 6918,
+    "total_tokens": 1973760
+  },
+  "wall_sec": 104.445,
+  "context_tokens": 161615,
+  "config": {
+    "K0": 10,
+    "k_step": 40,
+    "T_max": 9,
+    "tau": 0.6,
+    "schedule": [
+      10,
+      50,
+      90,
+      130,
+      170,
+      210,
+      250,
+      290,
+      300
+    ]
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "final": {
+    "answer": "Racial disparity in deaths following sedative injections during police restraint in the United States from 2004 to 2024 has been observed in several significant ways, particularly concerning Black individuals and the diagnosis of excited delirium:\n\n1.  **Disproportionate Impact on Black Individuals:**\n    *   The investigation found that about half of the 94 people who died after being given sedatives and restrained by police from 2012 through 2021 were Black. This is a significant overrepresentation given their proportion in the general population. Demetrio Jackson, a 43-year-old Black man in Wisconsin, is cited as an example, dying after being tased, pinned, and injected with ketamine by medics during a police encounter in 2021.\n    *   Elijah McClain, a Black man in Colorado, whose 2019 death after being forcibly restrained and injected with ketamine by paramedics, brought national attention to the practice. Two paramedics were convicted for giving him an overdose of ketamine.\n\n2.  **Role of \"Excited Delirium\":**\n    *   The disputed medical condition called \"excited delirium\" is identified as a key factor fueling the rise of sedation outside hospitals and contributing to racial disparities. This condition was promoted as a strategy to manage agitated individuals, including those experiencing psychotic episodes or high on drugs, as medical emergencies, often involving sedation and transport to hospitals.\n    *   Critics argue that the purported symptoms of excited delirium, such as \"superhuman strength\" and high pain tolerance, play into racist stereotypes about Black people. This can lead to biased decisions about who needs sedation, as paramedics are required to make rapid, subjective assessments of potential dangers.\n    *   The theory of excited delirium traces its roots to the 1980s, coined by Dr. Charles Wetli to explain deaths of violent cocaine users, many of whom were restrained by police. Over time, symptoms like \"superhuman strength\" and high pain tolerance became disproportionately assigned to Black people, spreading to police and EMS to describe agitated individuals and explain sudden deaths.\n    *   Law enforcement leaders in the 2000s, concerned by deaths after Taser shocks and restraints, promoted \"excited delirium\" as a medical emergency requiring \"aggressive chemical sedation.\" A 2009 paper by an American College of Emergency Physicians panel, chaired by Dr. Mark DeBard and including experts with ties to Taser's manufacturer, found excited delirium to be real and called for chemical sedation to treat its symptoms. This paper reinforced racial bias by formalizing \"loaded terms\" used to describe the condition.\n    *   Police officers sometimes suggested that paramedics should give shots to suspects they were detaining, often citing \"excited delirium,\" raising questions about whether medics were acting in the interest of law enforcement rather than the patient.\n    *   Prominent medical groups and experts, however, have pointed to the overuse of sedation during police encounters and its disproportionate impact on Black people. In 2023, the ER doctors group withdrew approval of the 2009 paper and stated that excited delirium should not be used in court testimony, and today, no major medical association legitimizes \"excited delirium.\" California even became the first state in 2023 to bar excited delirium as a valid medical diagnosis, including as a cause of death in autopsies.\n\n3.  **Sedation Administered After Other Forms of Restraint:**\n    *   Agitated individuals, often Black, were repeatedly found to be restrained facedown, handcuffed, and with officers pushing on their backs, leading to struggles to breathe. Paramedics, citing combativeness, administered sedatives, further slowing breathing. Cardiac and respiratory arrest often occurred within minutes.\n    *   This practice is particularly dangerous when combined with restraint tactics that restrict breathing, as sedatives slow the respiratory drive, increasing the risk of heart or breathing failure, especially in those already medically distressed or under the influence of other drugs/alcohol.\n\n4.  **Lack of Scrutiny and Investigation:**\n    *   The use of sedatives in these incidents has often gone unreported or uninvestigated, with scrutiny typically focusing on police actions rather than those of medics.\n    *   While sedatives were mentioned as a cause or contributing factor in a dozen official death rulings, authorities often did not investigate the appropriateness of injections. Medical officials traditionally viewed them as benign treatments, but some now acknowledge their potentially larger role and the need for more scrutiny.\n    *   In the case of Demetrio Jackson, police press releases omitted ketamine, and state police redacted its mention from investigation records. An autopsy attributed his death to complications from meth, despite conflicting reports on the ketamine dosage and expert opinions suggesting the sedative contributed to his death.\n\nIn summary, the racial disparity in deaths involving sedative injections during police encounters is deeply intertwined with the controversial diagnosis of \"excited delirium,\" which critics argue embodies racist stereotypes. This, coupled with the context of physical restraint and a historical lack of thorough investigation into sedative use, has led to a disproportionate number of Black individuals dying in these circumstances.",
+    "conf": 0.2806793828495129,
+    "K": 300,
+    "iters": 9,
+    "c_tok": 0.3333333333333333,
+    "c_con": 0.8065349500416555,
+    "v_ret": 0.02807720805638724,
+    "signal1_kind": "self_consistency",
+    "prompt_tokens": 2507498,
+    "completion_tokens": 26757,
+    "total_tokens": 2534255,
+    "stop_reason": "budget_exhausted"
+  },
+  "trace": [
+    {
+      "t": 1,
+      "K": 10,
+      "answer": "Racial disparity in deaths following sedative injections during police restraint in the United States from 2004 to 2024 has been significantly observed in several ways, particularly concerning Black individuals and the diagnosis of \"excited delirium.\"\n\nHere's a comprehensive and specific breakdown:\n\n**1. Disproportionate Deaths Among Black Individuals:**\n*   **High Percentage of Black Deaths:** The investigation found that approximately half of the 94 people who died after receiving sedative inj",
+      "conf": 0.3094,
+      "c_tok": 0.3333,
+      "c_con": 0.8496,
+      "v_ret": 0.1345,
+      "signal1_kind": "self_consistency",
+      "prompt_tokens": 18648,
+      "completion_tokens": 2826,
+      "total_tokens": 21474
+    },
+    {
+      "t": 2,
+      "K": 50,
+      "answer": "Racial disparity in deaths following sedative injections during police restraint in the United States from 2004 to 2024 has been observed in several significant ways, particularly concerning Black individuals and the diagnosis of \"excited delirium.\"\n\nHere's a comprehensive and specific breakdown:\n\n**1. Disproportionate Deaths Among Black Individuals:**\n*   **High Percentage of Black Fatalities:** The investigation found that approximately half of the 94 people who died after receiving sedative i",
+      "conf": 0.3026,
+      "c_tok": 0.3333,
+      "c_con": 0.853,
+      "v_ret": 0.1067,
+      "signal1_kind": "self_consistency",
+      "prompt_tokens": 28993,
+      "completion_tokens": 1162,
+      "total_tokens": 30155
+    },
+    {
+      "t": 3,
+      "K": 90,
+      "answer": "Racial disparity has been significantly observed in deaths following sedative injections during police restraint in the United States from 2004 to 2024, particularly concerning Black individuals and the diagnosis of excited delirium, as highlighted by multiple investigations and reports.\n\n**Disproportionate Impact on Black Individuals:**\n*   **High Fatality Rate for Black Individuals:** An investigation led by The Associated Press found that approximately half of the 94 people who died after rec",
+      "conf": 0.2927,
+      "c_tok": 0.3333,
+      "c_con": 0.8008,
+      "v_ret": 0.0775,
+      "signal1_kind": "self_consistency",
+      "prompt_tokens": 159471,
+      "completion_tokens": 3061,
+      "total_tokens": 162532
+    },
+    {
+      "t": 4,
+      "K": 130,
+      "answer": "The Associated Press (AP) investigation, conducted in collaboration with FRONTLINE (PBS) and the Howard Centers for Investigative Journalism, revealed significant racial disparities in deaths following sedative injections during police restraint in the United States between 2004 and 2024, particularly affecting Black individuals and linked to the diagnosis of \"excited delirium.\"\n\nHere's a comprehensive and specific breakdown of these observations:\n\n**1. Disproportionate Impact on Black Individua",
+      "conf": 0.2858,
+      "c_tok": 0.3333,
+      "c_con": 0.7558,
+      "v_ret": 0.0585,
+      "signal1_kind": "self_consistency",
+      "prompt_tokens": 154762,
+      "completion_tokens": 2126,
+      "total_tokens": 156888
+    },
+    {
+      "t": 5,
+      "K": 170,
+      "answer": "Based on the provided context, racial disparity has been observed in deaths following sedative injections during police restraint in the United States in several significant ways from 2004 to 2024, particularly concerning Black individuals and the diagnosis of \"excited delirium.\"\n\nHere's a comprehensive and specific breakdown:\n\n**1. Disproportionate Deaths Among Black Individuals:**\n*   **High Percentage of Black Deaths:** The investigation found that approximately half of the 94 people who died",
+      "conf": 0.286,
+      "c_tok": 0.3333,
+      "c_con": 0.8191,
+      "v_ret": 0.0467,
+      "signal1_kind": "self_consistency",
+      "prompt_tokens": 301449,
+      "completion_tokens": 4063,
+      "total_tokens": 305512
+    },
+    {
+      "t": 6,
+      "K": 210,
+      "answer": "The Associated Press's investigation into fatal police encounters involving sedative injections from 2004 to 2024 reveals significant racial disparities, particularly impacting Black individuals and intertwining with the controversial diagnosis of \"excited delirium.\"\n\nHere's a comprehensive and specific breakdown of these observations:\n\n**1. Disproportionate Impact on Black Individuals:**\n*   **High Percentage of Black Deaths:** The investigation found that approximately half of the 94 people wh",
+      "conf": 0.2834,
+      "c_tok": 0.3333,
+      "c_con": 0.8065,
+      "v_ret": 0.0388,
+      "signal1_kind": "self_consistency",
+      "prompt_tokens": 372843,
+      "completion_tokens": 3876,
+      "total_tokens": 376719
+    },
+    {
+      "t": 7,
+      "K": 250,
+      "answer": "Racial disparity has been significantly observed in deaths following sedative injections during police restraint in the United States from 2004 to 2024, particularly concerning Black individuals and the diagnosis of \"excited delirium.\" Here's a comprehensive breakdown of these observations:\n\n**1. Disproportionate Deaths of Black Individuals:**\n*   An investigation by The Associated Press, in collaboration with FRONTLINE (PBS) and the Howard Centers for Investigative Journalism, found that at lea",
+      "conf": 0.2816,
+      "c_tok": 0.3333,
+      "c_con": 0.8003,
+      "v_ret": 0.0332,
+      "signal1_kind": "self_consistency",
+      "prompt_tokens": 439041,
+      "completion_tokens": 3622,
+      "total_tokens": 442663
+    },
+    {
+      "t": 8,
+      "K": 290,
+      "answer": "The Associated Press's investigation, conducted in collaboration with FRONTLINE (PBS) and the Howard Centers for Investigative Journalism, revealed significant racial disparities in deaths following sedative injections during police restraint in the United States from 2004 to 2024, particularly concerning Black individuals and the diagnosis of \"excited delirium.\"\n\n**Racial Disparity in Deaths:**\n*   **Disproportionate Impact on Black Individuals:** Approximately half of the 94 individuals who di",
+      "conf": 0.2798,
+      "c_tok": 0.3333,
+      "c_con": 0.785,
+      "v_ret": 0.029,
+      "signal1_kind": "self_consistency",
+      "prompt_tokens": 509622,
+      "completion_tokens": 2910,
+      "total_tokens": 512532
+    },
+    {
+      "t": 9,
+      "K": 300,
+      "answer": "Racial disparity in deaths following sedative injections during police restraint in the United States from 2004 to 2024 has been observed in several significant ways, particularly concerning Black individuals and the diagnosis of excited delirium:\n\n1.  **Disproportionate Impact on Black Individuals:**\n    *   The investigation found that about half of the 94 people who died after being given sedatives and restrained by police from 2012 through 2021 were Black. This is a significant overrepresent",
+      "conf": 0.2807,
+      "c_tok": 0.3333,
+      "c_con": 0.8065,
+      "v_ret": 0.0281,
+      "signal1_kind": "self_consistency",
+      "prompt_tokens": 522669,
+      "completion_tokens": 3111,
+      "total_tokens": 525780
+    }
+  ],
+  "usage_total": {
+    "prompt_tokens": 2507498,
+    "completion_tokens": 26757,
+    "total_tokens": 2534255
+  },
+  "wall_sec": 160.877,
+  "context_tokens": 166349,
+  "config": {
+    "K0": 10,
+    "k_step": 40,
+    "T_max": 9,
+    "tau": 0.6,
+    "schedule": [
+      10,
+      50,
+      90,
+      130,
+      170,
+      210,
+      250,
+      290,
+      300
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "n_chunks": 3010,
+  "n_articles": 609,
+  "n_queries": 2255,
+  "unmatched_evidence": 0,
+  "b": 0.3864945283621944,
+  "T": 0.7937111015484748,
+  "T2": 0.6299773127212932,
+  "mean_relevant_chunks": 3.117516629711752,
+  "mean_oracle_K": 11.496230598669623,
+  "median_oracle_K": 4.0
+}

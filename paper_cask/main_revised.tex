@@ -1,0 +1,590 @@
+% CASK -- ARR October 2026 submission draft.
+
+\documentclass[11pt]{article}
+\usepackage[review]{acl}
+\usepackage{times}
+\usepackage{latexsym}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype}
+\usepackage{inconsolata}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath,amssymb}
+\usepackage{xcolor}
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+\usepackage{adjustbox}
+\usepackage{placeins}% [FIX] provides \FloatBarrier
+
+\newcommand{\cask}{\textsc{Cask}}
+
+% [FIX] tighter float / caption / display spacing (does not change fonts or margins)
+\setlength{\textfloatsep}{8pt plus 2pt minus 2pt}
+\setlength{\floatsep}{6pt plus 2pt minus 2pt}
+\setlength{\intextsep}{6pt plus 2pt minus 2pt}
+\setlength{\abovecaptionskip}{4pt}
+\setlength{\belowcaptionskip}{0pt}
+\setlength{\abovedisplayskip}{4pt plus 2pt minus 2pt}
+\setlength{\belowdisplayskip}{4pt plus 2pt minus 2pt}
+
+\title{\cask{}: Estimating Per-Query Retrieval Depth from\\Common-Component-Adjusted Similarity Support}
+
+\author{Anonymous ARR submission}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Retrieval-augmented generation systems usually give every query the same number of passages, although a narrow lookup question and a corpus-wide synthesis question need very different amounts of evidence. We introduce \cask{}, which predicts the retrieval depth $K$ for each query from one pass of dense similarity scores, with no labels, training or extra LLM calls; any retriever or reranker then fills that budget. It counts the passages that are nearly as similar to the query as the best match, and calibrates this count with a single corpus statistic: the mean pairwise cosine similarity of the corpus's passages, which measures how much of the embedding space is shared background. On 360 questions over news, podcast and earnings-call corpora, \cask{} gives global questions about twice the context of local ones and lands near the best fixed budget of each corpus, although that budget varies sixfold across corpora and shifts with the query mix. It thereby avoids both failure modes of a fixed $K$: against budgets that are too small, it produces better answers by properly allocating more context, and against budgets that are too large, it uses 30--60\% fewer context tokens with no detected loss in judged quality.
+\end{abstract}
+
+%=====================================================================
+\section{Introduction}
+%=====================================================================
+A retrieval-augmented generation (RAG) system has to decide how much to retrieve as well as what to retrieve. The two questions below come from the same news corpus:
+\begin{itemize}\setlength\itemsep{0pt}
+\item \emph{What reasons has Mississippi Governor Tate Reeves given in 2024 for his opposition to Medicaid expansion?}
+\item \emph{Across the dataset, how do legal and regulatory developments influence access to transgender healthcare services?}
+\end{itemize}
+The first can be answered from a handful of passages. The second asks for a synthesis over many articles, the kind of global sensemaking question that motivated GraphRAG \citep{edge2024graphrag}. A single fixed top-$K$ forces a poor trade-off between the two: a small $K$ truncates the evidence for global questions, and a large $K$ spends tokens on redundant or distracting context for local ones \citep{liu2024lost}.
+
+Existing ways to adapt $K$ have clear costs. Score-shape heuristics cut the ranked list at the largest similarity gap \citep{taguchi2025adaptivek}, at a knee validated by extreme-value statistics \citep{song2026taak}, or where scores stop being surprising under a fitted tail model \citep{bahri2023surprise}. They inspect only the local shape of the ranked list and do not account for differences between corpora. LLM routers such as Self-Route \citep{li2024selfroute} spend an extra LLM call per query and choose among a few coarse options. Learned approaches \citep{jeong2024adaptiverag,sun2025dynamicrag} need training data and model updates.
+
+We ask whether the full query--corpus similarity distribution already reveals how much evidence a query needs. A direct count of near-top passages is not comparable across corpora, because embedding spaces are anisotropic \citep{ethayarajh2019contextual,mu2018allbutthetop}: every passage shares a common direction with the rest of its corpus, and the strength of this shared background differs by corpus. In our podcast corpus, the mean pairwise cosine similarity of passages is 0.623, compared with 0.486 in our news corpus.
+
+\cask{} (\textbf{C}ommon-component \textbf{A}djusted \textbf{S}upport for $\boldsymbol{K}$) measures this background once per corpus, as the mean pairwise cosine $b$, and uses it twice: it sets the temperature of the soft support count to $\sqrt{b/(1-b)}$, the ratio of common to specific amplitude, and scales the count by $b/(1-b)$, the ratio of common to specific energy. Both corrections are heuristics motivated by a stylized common-component model rather than derived from it, and they introduce no tuned parameters; we test the resulting form empirically. \cask{} decides only how much context a query receives, not which passages: its goal is to give each query enough context without spending tokens it does not need.
+
+Our contributions are:
+\begin{enumerate}\setlength\itemsep{0pt}
+\item \cask{}, a training-free, single-pass estimator of per-query retrieval depth with a parameter-free corpus calibration (\S\ref{sec:method}).
+\item Evidence on 360 questions over three corpora, against seven depth-selection baselines, that \cask{} lands near the best fixed budget without tuning and saves tokens over large budgets without a detected quality loss (\S\ref{sec:results}).
+\item Robustness checks across four encoders, a hybrid retriever, three judges, two annotators, traffic mixtures, 21 sub-corpora and three external corpora, including where \cask{} does not help (\S\ref{sec:results}--\ref{sec:robust}).
+\end{enumerate}
+
+%=====================================================================
+\section{Related Work}
+%=====================================================================
+\paragraph{Ranked-list truncation and depth selection.}
+Learned ranked-list truncation models make the decision with recurrent \citep{lien2019bicut} or attention-based \citep{bahri2020choppy,wu2021attncut} architectures trained to optimize a list metric, and recent work revisits truncation to save cost in LLM re-ranking \citep{meng2024rlt} and shows that the best re-ranking depth varies widely between queries \citep{huo2026rerankdepth}. Training-free alternatives analyze the score curve: Surprise fits a generalized Pareto tail and keeps scores that are statistically surprising \citep{bahri2023surprise}, Adaptive-$k$ cuts at the largest gap in the sorted similarities \citep{taguchi2025adaptivek}, and TAA-$k$ combines knee detection \citep{satopaa2011kneedle} with an extreme-value goodness-of-fit test \citep{song2026taak}. \cask{} is also training-free, but it uses the entire similarity distribution rather than the local shape of the head of the list, and it calibrates the estimate with a corpus-level statistic.
+
+\paragraph{Adaptive retrieval for RAG.}
+Other methods decide whether, when or how often to retrieve. Self-RAG trains a model to emit reflection tokens \citep{asai2024selfrag}, Adaptive-RAG routes queries through a trained complexity classifier \citep{jeong2024adaptiverag}, DRAGIN triggers retrieval from token-level uncertainty during generation \citep{su2024dragin}, and Self-Route asks the LLM whether retrieved passages suffice before escalating to long context \citep{li2024selfroute}. DynamicRAG \citep{sun2025dynamicrag} and DPS \citep{meng2025dps} train rerankers that also choose how many passages to keep, and AutoSearch \citep{sun2026autosearch} uses reinforcement learning to stop an agent's multi-step search at a sufficient depth. RetrievalQA \citep{zhang2024retrievalqa} evaluates such retrieve-or-not policies on short-form QA. These methods require training, model access or extra generation calls. \cask{} targets the setting in which none of these is available and adds only a single matrix--vector product.
+
+\paragraph{Score distributions as query-level signals.}
+Query performance prediction estimates retrieval quality from score distributions without relevance judgments, for example by comparing the top of the list with the corpus \citep{cronen2002clarity,zhou2007wig} or by normalizing score dispersion by a corpus-level score \citep{shtok2012nqc}. \cask{} applies the same principle to a different target: it predicts how much evidence a query needs, not how well retrieval will perform.
+
+
+%=====================================================================
+\section{Method}\label{sec:method}
+%=====================================================================
+\subsection{Problem setting}
+A corpus $\mathcal{C}$ contains $N$ passages with unit-norm embeddings $\mathbf{d}_1,\dots,\mathbf{d}_N$. Given a query with unit-norm embedding $\mathbf{q}$, we want to predict its retrieval budget $K(q)$: how many passages the generator should receive. The prediction uses only the query and passage embeddings. Any retrieval pipeline, whether dense retrieval, a cross-encoder or a hybrid, can then pass its own top $K(q)$ passages to the generator.
+
+\subsection{Step 1: soft support}
+Let $s_i=\mathbf{q}^\top\mathbf{d}_i$ be the cosine similarity with passage $i$, and standardize each passage's distance from the best match:
+\begin{equation}
+z_i=\frac{\max_j s_j-s_i}{\sigma(s)},
+\end{equation}
+where $\sigma(s)$ is the standard deviation of $\{s_i\}$ over the corpus. The soft support at temperature $T$ is
+\begin{equation}
+S_T(q)=\sum_{i=1}^{N}\exp(-z_i/T).
+\end{equation}
+The top passage contributes 1, and every other passage contributes according to how many standard deviations it lies below the top, so $S_T$ is a smooth count of passages that are about as relevant as the best match. A query whose similarity mass is concentrated on a few passages receives a small count, and a query that is moderately similar to many passages receives a large one. Unlike gap- or knee-based cutoffs, $S_T$ uses the whole distribution, so no single unusual gap dominates it.
+
+With $T=1$, this count already orders questions by scope within a corpus (AUC 0.815; \S\ref{sec:ablation}), but its absolute scale is inconsistent across corpora whose passages resemble one another to different degrees: on Podcast it is about $4.5\times$ smaller than the oracle depth, but about right on AP News.
+
+\subsection{Step 2: measuring the corpus background}
+Why does the same count work on one corpus and not on another? Embedding spaces are anisotropic \citep{ethayarajh2019contextual}: passages of a corpus share a common direction. Following the common-component view of embeddings \citep{arora2017sif,mu2018allbutthetop}, we idealize each passage embedding as
+\begin{equation}
+\mathbf{d}_i=\sqrt{b}\,\mathbf{u}+\sqrt{1-b}\,\mathbf{v}_i,
+\label{eq:model}
+\end{equation}
+where $\mathbf{u}$ is a unit vector shared by the whole corpus (house style, recurring topics, speaker voice) and $\mathbf{v}_i$ is a unit passage-specific component. A query's similarities then decompose as
+\begin{equation}
+s_i=\underbrace{\sqrt{b}\,\mathbf{q}^\top\mathbf{u}}_{\text{same for all }i}+\sqrt{1-b}\;\mathbf{q}^\top\mathbf{v}_i .
+\end{equation}
+The first term measures how much the query resembles the corpus as a whole. It raises every passage's score by the same amount and therefore says nothing about which passage is relevant. Only the second term separates passages, and its weight $\sqrt{1-b}$ shrinks as the background grows.
+
+Standardization removes both traces of $b$: subtracting the maximum cancels the shared term, and dividing by $\sigma(s)$ cancels the factor $\sqrt{1-b}$. The count from Step 1 therefore cannot tell a corpus with a strong shared background from one without, and $b$ has to be measured separately. Under the model, the expected cosine between unrelated passages is $b$, and almost all pairs in a corpus are unrelated, so we estimate
+\begin{equation}
+\hat b=\frac{1}{N(N-1)}\sum_{i\neq j}\mathbf{d}_i^\top\mathbf{d}_j=\frac{\lVert\sum_i\mathbf{d}_i\rVert^2-N}{N(N-1)} .
+\end{equation}
+That is, $b$ is the average similarity of two random passages.\footnote{Excluding pairs from the same source document changes $\hat b$ by at most 0.002 on every corpus we study.} It is 0.49 for AP News, whose articles cover many unrelated stories, and 0.62 for Podcast, whose episodes share a host, a format and recurring themes on AI and technology. It is computed once per corpus in $O(Nd)$ and needs no labels or metadata. Encoder anisotropy, topical homogeneity and recurring formats all raise $\hat b$; \cask{} needs only their combined effect, so $b$ is a property of a corpus under a given encoder, not of either alone.
+
+\subsection{Step 3: calibrating the count with $b$}
+Figure~\ref{fig:intuition} shows what goes wrong without calibration. It uses the relevance labels of \S\ref{sec:setup} for diagnosis only; \cask{} itself never sees them. In panel (a), the stronger the shared background, the further below the best match the relevant passages lie: their median gap is 1.6 standard deviations on AP News ($b=0.49$), 2.2 on earnings calls ($b=0.51$) and 2.7 on Podcast ($b=0.62$). When every passage resembles every other, the passages that matter stand out less from the crowd, and a count that admits only passages close to the top misses them. In panel (b), the uncalibrated count $S_1$ finds about as many passages as are relevant on AP News, but only about a third of them on Podcast. $b$ enters \cask{} in two places to correct this, both through the ratio $b/(1-b)$ of shared to distinguishing energy.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/intuition.pdf}
+\caption{Why the count needs the corpus background (diagnosis with the relevance labels; \cask{} does not use them). (a) Distance of relevant passages below the best match of their question. Raw gaps grow with $b$; measured in units of background noise ($z/T$), Podcast lines up with earnings calls. (b) Number of relevant passages divided by each count, median over questions; 1 means the count is right. Only the fully calibrated count is close to 1 in every corpus.}
+\label{fig:intuition}
+\end{figure*}
+
+\emph{Temperature: measure gaps in units of background noise.} Equation~\eqref{eq:model} makes the shared term exactly constant, so it cannot explain panel (a). In a real corpus, passages carry the background to slightly different degrees. Relaxing Eq.~\eqref{eq:model} to $\mathbf{d}_i\propto\sqrt{b}\,(1+\epsilon_i)\,\mathbf{u}+\sqrt{1-b}\,\mathbf{v}_i$ with small zero-mean $\epsilon_i$ adds to each score a term $\sqrt{b}\,\epsilon_i\,\mathbf{q}^\top\mathbf{u}$ that varies across passages. Neither subtracting the maximum nor dividing by $\sigma(s)$ removes it: it is a jitter of amplitude proportional to $\sqrt{b}$, whereas genuine differences in content have amplitude proportional to $\sqrt{1-b}$. A gap of two standard deviations is therefore decisive in a corpus with little background and unremarkable in one with much. We measure gaps in units of this jitter by using
+\begin{equation}
+T_{\mathcal{C}}=\sqrt{\frac{b}{1-b}}
+\end{equation}
+as the temperature in Step 1, so that a passage counts fully when it cannot be reliably ranked below the best match. A passage two standard deviations below the top then receives weight 0.13 on AP News ($T=0.97$) and 0.21 on Podcast ($T=1.29$). In Figure~\ref{fig:intuition}a (filled boxes), this rescaling brings Podcast's relevant passages in line with those of earnings calls.
+
+\emph{Multiplier: turn the count into a reading depth.} Even with the wider band, the count still misses relevant passages where the background is strong (Figure~\ref{fig:intuition}b, middle bars). Reading depth behaves like a sample size. Treat each passage as one noisy observation of the evidence a question needs: its content signal has amplitude proportional to $\sqrt{1-b}$, and its background jitter, which we assume to be roughly independent across passages (independent $\epsilon_i$), has amplitude proportional to $\sqrt{b}$. Averaging $n$ independent observations reduces the noise only as $1/\sqrt{n}$, so reaching a fixed precision requires
+\begin{equation}
+n\;\propto\;\Bigl(\frac{\text{noise amplitude}}{\text{signal amplitude}}\Bigr)^{2}=\frac{b}{1-b}=T_{\mathcal{C}}^{2}.
+\end{equation}
+The ratio thus enters as an amplitude when deciding whether one passage counts, and squared when deciding how many to read:
+\begin{equation}
+\hat K(q)=\max\!\bigl(1,\ \bigl\lceil T_{\mathcal{C}}^{2}\,S_{T_{\mathcal{C}}}(q)\bigr\rceil\bigr).
+\label{eq:khat}
+\end{equation}
+This is a heuristic, not a derivation: the model specifies neither how relevance enters the scores nor the scale of $\epsilon_i$, so it motivates the ratio $b/(1-b)$ and its two exponents but does not prove them. We therefore treat Eq.~\eqref{eq:khat} as a functional form to be tested, and do so across 21 sub-corpora and a grid of alternative exponents (\S\ref{sec:robust}, Appendix~\ref{app:extra}). Because the wider band already admits some of the missing passages, the two corrections may partly overlap, which agrees with the slight over-correction we observe (\S\ref{sec:robust}).
+
+After both corrections, the count is within about a third of the number of relevant passages in every corpus (ratios 1.05--1.34; Figure~\ref{fig:intuition}b, right bars). $\hat K$ can thus be read as an estimate of how many relevant passages a question has, on a scale that is comparable across corpora.
+
+\paragraph{Cost.}
+$S_T$ requires one matrix--vector product over the corpus, which is the same $O(Nd)$ operation as exhaustive dense retrieval and can reuse its scores.
+
+\begin{algorithm}[t]
+\small% [FIX] slightly smaller algorithm box
+\caption{\cask{}}\label{alg:cask}
+\begin{algorithmic}[1]
+\Require passage embeddings $D\in\mathbb{R}^{N\times d}$, query $\mathbf{q}$
+\State \textbf{once per corpus:} $b\gets(\lVert\sum_i\mathbf{d}_i\rVert^2-N)/(N(N-1))$; $T\gets\sqrt{b/(1-b)}$
+\State $\mathbf{s}\gets D\mathbf{q}$;\quad $\mathbf{z}\gets(\max\mathbf{s}-\mathbf{s})/\sigma(\mathbf{s})$
+\State $S\gets\sum_i\exp(-z_i/T)$
+\State \Return $\max(1,\lceil T^2 S\rceil)$
+\end{algorithmic}
+\end{algorithm}
+
+%=====================================================================
+\section{Experimental Setup}\label{sec:setup}
+%=====================================================================
+\paragraph{Corpora.}
+We use three corpora (Table~\ref{tab:corpora}). \emph{AP News} (1,397 health-related Associated Press articles) and \emph{Podcast} (transcripts of the \emph{Behind the Tech} podcast; our copy contains 60 episodes) are distributed with GraphRAG and BenchmarkQED \citep{edge2024graphrag,edge2025benchmarkqed} and are split into 600-token chunks with 100-token overlap. \emph{Earnings calls} are the 480 transcripts of 24 public companies (2020--2024) released with ECT-QA \citep{han2025tgrag}. We split them into non-overlapping 600-token chunks and merge tails shorter than 100 tokens into the preceding chunk.
+
+\begin{table}[t]
+\centering\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrrr}
+\toprule
+Corpus & Chunks & Docs & $b$ & $T$ & $T^2$\\
+\midrule
+AP News & 3,037 & 1,397 & 0.486 & 0.972 & 0.945\\
+Podcast & 1,829 & 60 & 0.623 & 1.286 & 1.654\\
+Earnings calls & 3,148 & 480 & 0.512 & 1.023 & 1.047\\
+\bottomrule
+\end{tabular}
+\caption{Corpora and their common-component calibration under GTE-large-en-v1.5. $b$: mean pairwise cosine between chunks.}
+\label{tab:corpora}
+\end{table}
+
+\paragraph{Questions.}
+Questions come from AutoQ \citep{edge2025benchmarkqed}, which generates four classes along a local-to-global spectrum. \emph{Data-local} and \emph{activity-local} questions target specific regions of the corpus. \emph{Data-global} and \emph{activity-global} questions require reasoning across much of it. Data questions are derived from corpus summaries, and activity questions from personas and tasks. For AP News and Podcast we sample 30 questions per class from existing AutoQ sets. For earnings calls we generate new AutoQ sets with gpt-4o-mini using the default AutoQ configuration. The total is 360 questions: 3 corpora $\times$ 4 classes $\times$ 30, half local and half global. The scope labels are used only for evaluation.
+
+\paragraph{Pipeline.}
+The primary pipeline is dense retrieval of the top 350 chunks from the full corpus with gte-large-en-v1.5 \citep{zhang2024mgte}, reranking with BAAI's bge-reranker-v2-m3, built on BGE-M3 \citep{chen2024m3}, and generation from the top-$K$ reranked chunks with gemini-2.5-flash \citep{comanici2025gemini25} at temperature 0. The prompt is identical for all methods (Appendix~\ref{app:prompts}).
+
+\paragraph{Baselines.}
+We compare against seven depth-selection rules, using their published defaults (details in Appendix~\ref{app:baselines}):
+\textbf{Adaptive-$k$} \citep{taguchi2025adaptivek}: largest gap within the top 90\% of full-corpus similarities, plus a buffer of 5.
+\textbf{TAA-$k$} \citep{song2026taak}: knee detection followed by a windowed GPD/Cramér--von Mises search, using the authors' code.
+\textbf{Surprise} \citep{bahri2023surprise}: GPD tail truncation at $p=0.1$.
+On full-corpus scores, TAA-$k$ and Surprise keep on average 94\% and 68\% of the corpus for every question (2,509 and 1,817 passages, about 1.5M and 1.1M tokens) and do not separate local from global questions (Appendix~\ref{app:baselines}). We therefore apply them to the 350-candidate pool, which in effect gives them a budget ceiling they cannot find themselves. Every method cuts the same reranked 350-candidate list.
+\textbf{Self-Route} \citep{li2024selfroute}: the LLM first answers from the top 10 reranked chunks and escalates to 300 if it replies ``unanswerable''. Reading a full 1--1.8M-token corpus is infeasible, so the long-context tier becomes $K=300$, and routing tokens are added to its cost.
+\textbf{Fixed-10/100/300}: constant budgets.
+
+\paragraph{Evaluation.}
+\emph{Answer quality.} Each \cask{} answer is compared with each baseline answer by an LLM judge (gemini-2.5-flash) on the four AutoE criteria: comprehensiveness, diversity, empowerment and relevance \citep{edge2024graphrag,edge2025benchmarkqed}. Each pair is judged in both orders to control position bias \citep{zheng2023judge}. A criterion is won only when both orders agree, and the overall winner must win at least two criteria and more than the opponent; otherwise the pair is a tie. The win rate counts ties as 0.5.
+\emph{Cost.} Cost is the number of context tokens passed to the generator, plus routing tokens for Self-Route.
+\emph{Retrieval quality.} gemini-2.5-flash labels the complete GTE top-500 of every question on a 0--3 relevance scale (Appendix~\ref{app:prompts}), and a label of at least 2 counts as relevant. We report F1 at the executed cutoff, with recall relative to the relevant passages in the pool \citep{thomas2024llmrel,upadhyay2024umbrela}. A question's \emph{oracle depth} is the cutoff of its ranked list that maximizes this F1. It is a reference point defined by these labels, pool and ranking, not a ground-truth amount of evidence the question requires.
+\emph{Statistics.} We report 95\% bootstrap confidence intervals over questions \citep{efron1979bootstrap} and test win rates against 0.5 with a bootstrap test, token differences with paired Wilcoxon tests, and F1 differences with paired permutation tests. $p$-values are Holm-adjusted \citep{holm1979} across the seven baselines. Resampling within corpus $\times$ question-type strata leaves all intervals essentially unchanged. A non-significant result means that no difference was detected; we did not run equivalence tests.
+
+%=====================================================================
+\section{Results}\label{sec:results}
+%=====================================================================
+\subsection{Does \cask{} separate local from global questions?}
+With \cask{}, global questions receive about twice the budget of local ones (155.9 vs.\ 76.0 passages on average; Figure~\ref{fig:scope}). The macro AUC for telling global from local questions is 0.817, and the separation is significant in every corpus: AUC 0.824 on AP News, 0.935 on earnings calls and 0.692 on Podcast (Holm-adjusted $p\le 3\times10^{-4}$). Against the oracle depth, \cask{}'s budgets correlate at Spearman $\rho=0.70$ (0.68 within corpora, compared with at most 0.29 for the adaptive baselines). Its absolute scale is approximate (mean absolute error 73 passages).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/k_by_scope.pdf}
+\caption{\cask{} budgets for local and global questions (GTE; whiskers at 1.5 IQR).}
+\label{fig:scope}
+\end{figure}
+
+\subsection{Answer quality and cost}
+Table~\ref{tab:main} and Figure~\ref{fig:qc} report the main comparison.
+
+Low-budget rules are too conservative for this workload. Adaptive-$k$, TAA-$k$ and Fixed-10 select 10--31 passages on average, and \cask{} beats them with win rates of 0.665--0.819.
+
+Against Self-Route, \cask{} is both better and cheaper, with a win rate of 0.610 [0.576, 0.643] and 43.4\% fewer tokens.
+
+Against the expensive rules, no quality difference was detected, and \cask{} is cheaper. It uses 30.2\% fewer tokens than Surprise (win rate 0.485) and 60.2\% fewer than Fixed-300 (0.526). Fixed-100 also ties in quality (0.533) and uses 16.1\% fewer tokens than \cask{}. Split by scope, \cask{} ties Fixed-100 on local questions with 23\% fewer tokens and spends the difference on global questions.
+
+Per criterion (Appendix~\ref{app:criteria}), the gains over the low-budget rules come mostly from comprehensiveness, diversity and empowerment (0.64--0.82), and much less from relevance (0.55--0.64). Against Surprise, Fixed-100 and Fixed-300, all four criteria lie between 0.48 and 0.54.
+
+\begin{table*}[t]
+\centering\footnotesize
+\begin{tabular}{lrrcrrrc}
+\toprule
+& \multicolumn{2}{c}{Baseline cost} & \multicolumn{2}{c}{Answer quality} & \multicolumn{2}{c}{\cask{} tokens} & Retrieval\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-8}
+Baseline & Mean $K$ & Tokens & \cask{} win rate [95\% CI] & Holm $p$ & / baseline & Holm $p$ & $\Delta$F1 [95\% CI]\\
+\midrule
+Adaptive-$k$ & 13.0 & 7,472 & 0.819 [0.792, 0.847] & $<$.001 & 9.11$\times$ & $<$.001 & +.284 [+.259, +.308]\\
+TAA-$k$ & 31.5 & 18,368 & 0.665 [0.632, 0.697] & $<$.001 & 3.70$\times$ & $<$.001 & +.194 [+.171, +.216]\\
+Fixed-10 & 10.0 & 5,899 & 0.808 [0.778, 0.836] & $<$.001 & 11.54$\times$ & $<$.001 & +.276 [+.252, +.300]\\
+Self-Route & 198.5 & 120,269 & 0.610 [0.576, 0.643] & $<$.001 & 0.57$\times$ & $<$.001 & +.064 [+.039, +.089]\\
+Surprise & 167.2 & 97,513 & 0.485 [0.453, 0.517] & .348 & 0.70$\times$ & $<$.001 & +.044 [+.025, +.063]\\
+Fixed-100 & 100.0 & 58,589 & 0.533 [0.500, 0.565] & .155 & 1.16$\times$ & .066 & +.066 [+.050, +.083]\\
+Fixed-300 & 300.0 & 171,069 & 0.526 [0.494, 0.560] & .267 & 0.40$\times$ & $<$.001 & +.051 [+.028, +.074]\\
+\bottomrule
+\end{tabular}
+\caption{Main results (GTE $\rightarrow$ BGE reranker, 360 questions). \cask{} uses 116.0 passages and 68,045 context tokens per question on average. Win rate: ties count 0.5; $>$0.5 favors \cask{}. \cask{} tokens / baseline: ratio of mean context tokens; below 1 means \cask{} is cheaper. Self-Route tokens include routing calls. $\Delta$F1: \cask{} minus baseline on the reranked list, with LLM relevance labels.}
+\label{tab:main}
+\end{table*}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/quality_cost.pdf}
+\caption{Quality against cost. Each point is a baseline; the $y$-axis is \cask{}'s win rate against it (95\% CI). Filled markers are significant after Holm correction. Points above 0.5 and to the right of the dotted line are baselines that \cask{} beats while using fewer tokens.}
+\label{fig:qc}
+\end{figure}
+
+\subsection{No single fixed budget fits}\label{sec:mix}
+Tying a well-chosen fixed budget is the expected outcome: \cask{} is not meant to beat the best fixed $K$ for a known corpus and query mix, but to reach a comparable budget without tuning. The best fixed budget is, however, a moving target. Retrieval F1 peaks at $K=50$ on AP News, 200 on earnings calls and 300 on Podcast (Table~\ref{tab:sweep}). A single $K$ tuned on all three corpora loses 0.15 F1 on AP News, whereas untuned \cask{} exceeds the post-hoc best fixed budget there (0.507 vs.\ 0.397), matches it on Podcast and comes within 0.02 on earnings calls. The best budget also moves with the query mix. Reweighting AP News to 20\% or 80\% local questions moves its best fixed $K$ from 200 to 30 (Table~\ref{tab:mixk}), and \cask{} goes from 39\% more expensive than Fixed-100 to 7\% cheaper, while its win rates barely change (Table~\ref{tab:mix}).
+
+\begin{table}[t]
+\centering\footnotesize
+\setlength{\tabcolsep}{2.4pt}
+\adjustbox{max width=\columnwidth}{%
+\begin{tabular}{lccccccc}
+\toprule
+Fixed $K$: & 10 & 50 & 100 & 200 & 300 & best & \cask{}\\
+\midrule
+AP News & .284 & \textbf{.397} & .390 & .358 & .336 & 50 & .507\\
+Earnings & .142 & .301 & .381 & \textbf{.428} & .424 & 200 & .409\\
+Podcast & .130 & .334 & .416 & .467 & \textbf{.473} & 300 & .474\\
+MultiHop & .221 & .096 & .057 & .030 & .020 & 5 & .188\\
+GRB-Novel & .158 & .048 & .026 & .014 & .009 & 5 & .060\\
+GRB-Med. & .168 & .053 & .029 & .016 & .011 & 5 & .118\\
+\bottomrule
+\end{tabular}}
+\caption{Retrieval F1 of fixed budgets and of untuned \cask{}. ``best'' is the F1-optimal fixed $K$ over $\{5,10,20,30,50,75,100,150,200,300\}$; for the external corpora it is $K=5$ (F1 .250, .227, .243). Main corpora use reranked lists; external corpora use dense order.}
+\label{tab:sweep}
+\end{table}
+
+\begin{table}[t]
+\centering\footnotesize
+\adjustbox{max width=\columnwidth}{%
+\begin{tabular}{llcccc}
+\toprule
+Corpus & Local & Best fixed $K$ & F1 & $K$ tuned at 50\% & \cask{}\\
+\midrule
+AP News & 20\% & 200 & .442 & .371 & .496\\
+ & 50\% & 50 & .397 & .397 & .507\\
+ & 80\% & 30 & .439 & .423 & .517\\
+Earnings & 20\% & 300 & .538 & .512 & .451\\
+ & 50\% & 200 & .428 & .428 & .409\\
+ & 80\% & 100 & .362 & .344 & .366\\
+Podcast & 20\% & 300 & .528 & .528 & .495\\
+ & 50\% & 300 & .473 & .473 & .474\\
+ & 80\% & 200 & .426 & .418 & .454\\
+\bottomrule
+\end{tabular}}
+\caption{Retrieval F1 under reweighted traffic (reranked lists). ``Best fixed $K$'' is chosen post hoc for each corpus and mix from $\{5,\dots,300\}$; ``$K$ tuned at 50\%'' keeps the best balanced-traffic budget.}
+\label{tab:mixk}
+\end{table}
+
+\begin{table}[t]
+\centering\footnotesize
+\setlength{\tabcolsep}{3pt}
+\adjustbox{max width=\columnwidth}{%
+\begin{tabular}{llcc}
+\toprule
+Baseline & Local & Win rate [95\% CI] & Savings [95\% CI]\\
+\midrule
+Surprise & 20\% & 0.501 [0.468, 0.533] & +16.7\% [10.9, 22.3]\\
+ & 80\% & 0.469 [0.439, 0.500] & +43.9\% [39.2, 48.4]\\
+Self-Route & 20\% & 0.612 [0.579, 0.646] & +35.9\% [31.3, 40.3]\\
+ & 80\% & 0.607 [0.574, 0.640] & +51.8\% [47.4, 56.0]\\
+Fixed-100 & 20\% & 0.540 [0.507, 0.572] & $-$39.2\% [$-$47.0, $-$31.5]\\
+ & 80\% & 0.527 [0.494, 0.558] & +7.1\% [0.3, 13.7]\\
+Fixed-300 & 20\% & 0.519 [0.486, 0.551] & +52.2\% [49.5, 54.8]\\
+ & 80\% & 0.534 [0.500, 0.568] & +68.3\% [65.9, 70.5]\\
+\bottomrule
+\end{tabular}}
+\caption{Stratified resampling to different local-question shares. The 50\% rows equal Table~\ref{tab:main}.}
+\label{tab:mix}
+\end{table}
+
+
+\subsection{Ablation and other encoders}\label{sec:ablation}
+Each calibration step contributes (Table~\ref{tab:ablation}). The full method reduces the spread of scale bias across corpora from 2.23 to 0.46 $\log_2$ units and improves F1 significantly over every partial variant. Recomputing $b$, $T$ and $\hat K$ with three other encoders, without tuning (Table~\ref{tab:emb}), BGE-M3 \citep{chen2024m3} and gte-multilingual-base \citep{zhang2024mgte} reproduce the separation in every corpus (macro AUC 0.873 and 0.839) and rank questions much as GTE does ($\rho=0.72$ and 0.80). Qwen3-Embedding-0.6B \citep{zhang2025qwen3emb} still separates the scopes (AUC 0.782) but gives budgets about five times smaller. It adds an instruction to queries but not to passages, whereas \cask{} assumes that both are encoded the same way.
+
+\begin{table}[t]
+\centering\footnotesize
+\setlength{\tabcolsep}{2.6pt}
+\begin{tabular}{lccccc}
+\toprule
+Variant & AUC & Spread & $\rho_{\text{orc}}$ & MAE & F1\\
+\midrule
+$\lceil S_1\rceil$ & 0.815 & 2.23 & 0.543 & 96.8 & 0.407\\
+$\lceil S_{T}\rceil$ & 0.817 & 0.98 & 0.662 & 83.5 & 0.443\\
+$\lceil T^2 S_1\rceil$ & 0.816 & 1.41 & 0.631 & 86.6 & 0.433\\
+\cask{} $\lceil T^2 S_T\rceil$ & 0.817 & 0.46 & 0.701 & 73.4 & 0.463\\
+\bottomrule
+\end{tabular}
+\caption{Step-by-step ablation (GTE, 360 questions, reranked order). AUC: macro within-corpus, global vs.\ local. Spread: range across corpora of the median $\log_2(K/K_{\text{oracle}})$, where 0 means equally calibrated corpora. $\rho_{\text{orc}}$ and MAE: pooled Spearman correlation and mean absolute error against the F1-optimal depth.}
+\label{tab:ablation}
+\end{table}
+
+\begin{table}[t]
+\centering\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{lrrrrr}
+\toprule
+Encoder & $\bar K$ & local & global & AUC & $\rho_{\text{GTE}}$\\
+\midrule
+GTE-large-en-v1.5 & 116.0 & 76.0 & 155.9 & 0.817 & --\\
+BGE-M3 & 141.6 & 85.9 & 197.4 & 0.873 & 0.72\\
+GTE-multilingual & 176.5 & 123.2 & 229.8 & 0.839 & 0.80\\
+Qwen3-Emb-0.6B & 23.5 & 14.5 & 32.5 & 0.782 & 0.71\\
+\bottomrule
+\end{tabular}
+\caption{\cask{} across encoders. AUC: macro over corpora, global vs.\ local. $\rho_{\text{GTE}}$: pooled Spearman correlation of per-question $K$ with GTE.}
+\label{tab:emb}
+\end{table}
+
+\subsection{When \cask{} does not help}\label{sec:nohelp}
+To find \cask{}'s limits, we also run it on two public benchmarks with gold evidence where almost every question needs only a few passages: MultiHop-RAG \citep{tang2024multihoprag} and the novel and medical corpora of GraphRAG-Bench \citep{xiang2026graphragbench} (Table~\ref{tab:external}). There the oracle depth is 3--4 chunks, and \cask{} over-provisions by a factor of 4--14. It is outperformed by Adaptive-$k$ and Fixed-10, which suit this setting better. The calibration still points in the right direction: MultiHop-RAG has a weak background ($b=0.39$), and calibration shrinks its budgets from a median of 57 to 19 passages. When evidence needs are uniformly small, however, a small fixed budget is the better choice.
+
+\begin{table}[t]
+\centering\footnotesize
+\setlength{\tabcolsep}{3pt}
+\adjustbox{max width=\columnwidth}{%
+\begin{tabular}{lccc}
+\toprule
+ & MultiHop & GRB-Novel & GRB-Medical\\
+\midrule
+Chunks / questions & 3,010 / 2,255 & 2,270 / 2,010 & 443 / 2,062\\
+$b$ & 0.39 & 0.54 & 0.56\\
+Median oracle $K$ & 4 & 3 & 3\\
+\cask{} median $K$ & 19 & 61 & 26\\
+\cask{} $K$ / oracle (median) & 3.7 & 14.3 & 6.0\\
+F1: \cask{} & 0.188 & 0.061 & 0.117\\
+F1: Adaptive-$k$ & 0.218 & 0.188 & 0.194\\
+F1: Fixed-10 & 0.221 & 0.159 & 0.165\\
+F1: Surprise & 0.044 & 0.020 & 0.021\\
+\bottomrule
+\end{tabular}}
+\caption{Local-evidence benchmarks (MultiHop-RAG; GraphRAG-Bench Novel and Medical). F1 on the full-corpus dense order against gold (MultiHop) or mapped (GRB) evidence.}
+\label{tab:external}
+\end{table}
+
+%=====================================================================
+\section{Robustness}\label{sec:robust}
+%=====================================================================
+\paragraph{Hybrid retrieval without a reranker.}
+We rerun the full comparison with the reranker replaced by a weighted reciprocal-rank fusion \citep{cormack2009rrf} of GTE and BM25 \citep{robertson2009bm25} (Table~\ref{tab:hybrid}). \cask{} still beats the low-budget rules and Self-Route (win rate 0.569, 43.0\% fewer tokens), and it ties Fixed-100 and, after correction, Surprise. Fixed-300 becomes significantly better (0.444) but uses $2.55\times$ the context: with a noisier ranking, reading much deeper recovers evidence that a moderate budget misses.
+
+\begin{table}[t]
+\centering\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lccr}
+\toprule
+Baseline & Win rate [95\% CI] & Holm $p$ & Token ratio\\
+\midrule
+Adaptive-$k$ & 0.779 [0.747, 0.811] & $<$.001 & 9.08$\times$\\
+TAA-$k$ & 0.668 [0.632, 0.703] & $<$.001 & 3.73$\times$\\
+Fixed-10 & 0.764 [0.732, 0.796] & $<$.001 & 11.66$\times$\\
+Self-Route & 0.569 [0.533, 0.606] & .002 & 0.57$\times$\\
+Surprise & 0.464 [0.431, 0.497] & .078 & 0.70$\times$\\
+Fixed-100 & 0.501 [0.469, 0.533] & .932 & 1.18$\times$\\
+Fixed-300 & 0.444 [0.411, 0.478] & .005 & 0.39$\times$\\
+\bottomrule
+\end{tabular}
+\caption{Hybrid retrieval (0.8 GTE / 0.2 BM25 RRF, no reranker). Token ratio: \cask{}'s mean context tokens divided by the baseline's. All token differences are significant (Holm $p<0.001$).}
+\label{tab:hybrid}
+\end{table}
+
+\paragraph{Other judges and annotators.}
+Two further judges, gpt-4o and gpt-4.1, re-judged 210 stratified pairs. Agreement is only fair to moderate ($\kappa=0.30$ and 0.57), mostly because gpt-4o calls 180 of 210 pairs ties. When two judges both pick a winner they almost never disagree (gpt-4.1 agrees with the primary judge on 96 of 98 such pairs), and the primary judge's win rate for \cask{} lies between those of the two alternatives (Table~\ref{tab:judge}). A second annotator (gpt-4.1) re-labeled 18,000 chunks with substantial agreement (weighted $\kappa=0.77$), and all paired F1 differences keep their sign (Appendix~\ref{app:agree}).
+
+\begin{table}[t]
+\centering\footnotesize
+\setlength{\tabcolsep}{3pt}
+\adjustbox{max width=\columnwidth}{%
+\begin{tabular}{lcc}
+\toprule
+vs.\ gemini-2.5-flash & gpt-4o & gpt-4.1\\
+\midrule
+Cohen's $\kappa$ & 0.298 [0.220, 0.375] & 0.567 [0.485, 0.648]\\
+Same winner (both decisive) & 29/29 & 96/98\\
+Opposite winners & 0 & 2\\
+Ties (alt.\ judge) & 180/210 & 74/210\\
+\cask{} win rate (primary 0.624) & 0.543 & 0.683\\
+\bottomrule
+\end{tabular}}
+\caption{Answer-judge agreement on 210 stratified pairs (Cohen's $\kappa$ \citep{cohen1960kappa}). Fleiss' $\kappa$ \citep{fleiss1971kappa} over the three judges is 0.299; pairwise, gpt-4o vs.\ gpt-4.1 has $\kappa=0.182$.}
+\label{tab:judge}
+\end{table}
+
+% [FIX] Figure 4 moved here (before the paragraph that cites it) and given a permissive
+% placement specifier, so it is placed on page 7--8 instead of being pushed past the page limit.
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=0.85\columnwidth]{figures/b_calibration.pdf}
+\caption{Scale bias against $b$ on 21 topic sub-corpora. Without calibration ($S_1$), bias falls as $b$ rises. \cask{} removes most of this dependence and slightly over-corrects. Gray lines connect the same sub-corpus.}
+\label{fig:bcal}
+\end{figure}
+
+\paragraph{Does the calibration hold across a range of $b$?}
+To vary $b$ beyond three corpora, we split each corpus with $k$-means ($k\in\{2,3,4\}$) into 21 distinct sub-corpora (8 from AP News, 7 from Podcast, 6 from earnings calls; 25--92 questions each) with $b$ between 0.47 and 0.65, which keep their parents' relevance labels (Figure~\ref{fig:bcal}). Clusters from different $k$ overlap, so they are not independent corpora, and we use them only to test whether scale bias depends on $b$. Before calibration, the soft support under-budgets more as $b$ grows ($\rho=-0.61$ between $b$ and the median $\log_2(K/K_{\text{oracle}})$). The trend is negative inside every parent corpus, so it is not just a difference between parents, and it survives resampling within parents and controlling for sub-corpus size (Appendix~\ref{app:extra}). Calibration removes most of this dependence, with a slight over-correction: the spread of bias falls by 36\% and F1 rises from 0.38 to 0.47.
+
+\paragraph{Query-only estimates.}
+Can the budget be read from the question alone? An LLM asked for the number of passages, given the question and a one-line corpus description, separates local from global questions (AUC 0.90). It does so largely because every AutoQ global question begins with ``Across the dataset'': without that phrase its AUC drops to 0.76, while \cask{}'s barely moves (0.817 to 0.798). The LLM also under-budgets about $7\times$ (F1 0.271 vs.\ 0.463) and still trails after its budgets are rescaled to \cask{}'s mean. The needed context depends on how a query relates to the corpus, which its wording alone does not reveal.
+
+% [FIX] force every pending float to be output before the Conclusion
+%=====================================================================
+\section{Conclusion}
+%=====================================================================
+\cask{} predicts how much context each query should receive from the geometry that dense retrieval already computes, so that broad questions get more passages and narrow ones do not spend tokens they do not need. Its budgets track query scope and land near the best fixed budget of each corpus without tuning, although that budget differs sixfold across our corpora, saving 30--60\% of context tokens over Surprise and Fixed-300 with no detected loss in judged quality. \cask{} suits workloads whose evidence needs vary widely and where training data, model access or extra LLM calls are unavailable; when every question needs only a few passages, a small fixed budget is better.
+
+%=====================================================================
+\section*{Limitations}
+%=====================================================================
+\textbf{LLM-based evaluation.} Answer quality and relevance labels come from LLMs rather than human assessors. We measured agreement with second and third models (\S\ref{sec:robust}), but LLM judgments may share biases with one another \citep{clarke2024llmrelcant}, and the judge sees only the answers, not the sources, so it cannot verify factual correctness. Because the same generator produces both answers in every pair, a judge's preference for its own model family cannot favor either method, and the independent gpt-4.1 judge gives \cask{} a higher win rate than the primary judge.
+\textbf{No equivalence claims.} ``No detected difference'' is not equivalence; we did not run equivalence or non-inferiority tests.
+\textbf{Absolute scale.} \cask{} ranks questions by need better than it predicts absolute depth (mean absolute error 73 passages against oracle depth, with uniform underestimation that is largest on earnings calls; \S\ref{sec:ablation}). Podcast, whose 60 documents average 30 chunks each, shows the weakest local/global separation; evidence spread across long documents is not captured by a passage-level count.
+\textbf{Encoder assumptions.} Calibration assumes that queries and passages are encoded symmetrically. Qwen3's query-only instruction breaks this assumption and shrinks budgets about fivefold.
+\textbf{Local-evidence workloads.} \cask{} is designed for workloads in which evidence volume varies widely. On benchmarks where almost every question needs 3--4 chunks, it over-provisions and is outperformed by small fixed budgets (\S\ref{sec:nohelp}). When a corpus is merged with an unrelated one, budgets for local questions stay roughly stable, but some global budgets grow by up to $1.8\times$. $b$ measures background shared across the whole collection. For collections made of a few very long documents, it also absorbs within-document topical similarity, although on GraphRAG-Bench's single-document medical corpus it stays within the range of our other corpora (0.56).
+\textbf{What $b$ measures.} The calibration rests on a stylized model, and $\hat b$ mixes encoder anisotropy with topical homogeneity and recurring formats. We vary $b$ only through topic sub-corpora of three parents. We did not separate these sources with whitening or synthetic corpora, and we cannot say which of them the calibration responds to.
+\textbf{Deployment.} \cask{} gives broad questions more context. Duplicated or one-sided material raises $b$ and the support count alike, so a corpus dominated by one viewpoint could receive larger budgets that mostly repeat it, and larger contexts can also bring in conflicting or sensitive passages that a narrower retrieval would leave out.
+\textbf{Scope.} We study three English corpora of 1--1.8M tokens (0.4--3K passages; we have no evidence for corpora of $10^5$ passages or more), one generator, and AutoQ questions. For TAA-$k$ and Surprise we used the 350-candidate pool because they saturate on the full corpus, while \cask{} uses full-corpus similarities, and Self-Route's long-context tier is approximated by $K=300$.
+
+\bibliography{references}
+
+\appendix
+%=====================================================================
+\section{Baseline Implementation Details}\label{app:baselines}
+%=====================================================================
+All baselines use hyperparameters from the original papers or code, without tuning. Every method shares the retrieval, reranking, generation prompt, generator and judge; only $K$ differs.
+\textbf{Adaptive-$k$}: full-corpus GTE similarities sorted in descending order; the largest first difference is searched within the top 90\%, and $K$ is the gap index plus a buffer of 5 (mean $K=13.0$).
+\textbf{TAA-$k$}: the authors' \texttt{\_knee\_detection} and \texttt{evtCvmWindowTruncation} functions with default parameters. On the full corpus its uncapped cutoff keeps 86--100\% of the corpus for every question (mean 2,509 passages), and its budgets are, if anything, larger for local questions (global-vs-local AUC 0.23--0.43 per corpus). We therefore apply it to the dense top-350 (mean $K=31.5$).
+\textbf{Surprise}: \texttt{TrueSurpriseTruncation} from the TAA-$k$ repository with $p=0.1$, trim ratios 0.05/0.05, a minimum noise ratio of 0.30 and at least 5 exceedances. On the full corpus it keeps 52--71\% of the corpus (mean 1,817 passages) with no scope separation (AUC 0.51--0.53). On the dense top-350 (mean $K=167.2$) it still keeps about half of the pool, so its budget follows the size of the pool it is given more than the question.
+\textbf{Self-Route}: the seed context is the top 10 reranked chunks, and the router is gemini-2.5-flash at temperature 0 with the prompt in Appendix~\ref{app:prompts}. An answer containing ``unanswerable'' escalates to $K=300$ (mean $K=198.5$; mean routing cost 6,379 tokens).
+
+%=====================================================================
+\section{Relevance-Label Agreement}\label{app:agree}
+%=====================================================================
+For relevance labels, the $4\times4$ confusion matrix concentrates on the diagonal and the adjacent cells (97.5\% within one grade). gpt-4.1 is somewhat more lenient: 32.9\% of chunks relevant, compared with 26.6\% for the primary annotator, whose prompt instructs it to choose the lower grade when uncertain. The per-question numbers of relevant passages correlate at Spearman 0.965. Paired F1 differences (\cask{} minus baseline) on the 36 re-labeled questions change by at most 0.025 between label sets, and none changes sign.
+
+%=====================================================================
+\section{Per-Criterion Answer Quality}\label{app:criteria}
+%=====================================================================
+Table~\ref{tab:criteria} splits the primary comparison by AutoE criterion. A criterion counts as won only when both presentation orders agree, and ties count 0.5, so each column is a win rate on its own. The overall column reproduces Table~\ref{tab:main}.
+
+\begin{table}[h]
+\centering\small
+\setlength{\tabcolsep}{3pt}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lccccc}
+\toprule
+Baseline & Overall & Compr. & Divers. & Empow. & Relev.\\
+\midrule
+Adaptive-$k$ & 0.819 & 0.778 & 0.819 & 0.821 & 0.639\\
+TAA-$k$ & 0.665 & 0.636 & 0.664 & 0.678 & 0.551\\
+Fixed-10 & 0.808 & 0.786 & 0.810 & 0.808 & 0.622\\
+Self-Route & 0.610 & 0.596 & 0.610 & 0.608 & 0.515\\
+Surprise & 0.485 & 0.481 & 0.486 & 0.492 & 0.490\\
+Fixed-100 & 0.533 & 0.543 & 0.532 & 0.535 & 0.503\\
+Fixed-300 & 0.526 & 0.529 & 0.521 & 0.529 & 0.499\\
+\bottomrule
+\end{tabular}}
+\caption{\cask{} win rate per criterion (primary judge, 360 questions).}
+\label{tab:criteria}
+\end{table}
+
+%=====================================================================
+\section{Evaluation-Pool Correction}\label{app:cap}
+%=====================================================================
+An earlier version of the pipeline capped $\hat K$ at 300. We separated the estimator (uncapped) from the execution limit (the 350-candidate pool) and regenerated and re-judged all affected answers. Eighteen questions were affected, and their mean executed $K$ rose from 300 to 338.2. Across all 360 questions, the mean executed $K$ changed from 114.1 to 116.0.
+
+%=====================================================================
+\section{Additional Analyses}\label{app:extra}
+%=====================================================================
+Unless noted, the analyses below use full-corpus GTE dense order, make no LLM calls, and are computed with the final estimator.
+
+\paragraph{Hybrid weight.} The fusion score is $0.8/(60+r_{\text{dense}})+0.2/(60+r_{\text{BM25}})$. The weight was chosen on a 60-question development split and confirmed on the remaining 300 questions (held-out nDCG@$K$ +0.0125 over dense retrieval alone, 95\% CI [+0.0095, +0.0156]). Against Surprise, the hybrid run shows a small raw disadvantage (0.464, raw $p=0.039$) that is not significant after Holm correction ($p=0.078$).
+
+\paragraph{Sub-corpus controls.} The correlation between $b$ and the uncalibrated bias has a 95\% CI of $[-0.88,-0.16]$ when sub-corpora are resampled within their parent corpus. It is negative inside each parent corpus and remains $-0.46$ after controlling for sub-corpus size, so $b$ is not a proxy for $N$. After calibration the correlation is $+0.37$, a slight over-correction. On MultiHop-RAG \citep{tang2024multihoprag}, a corpus not used in designing \cask{}, $b$ is low (0.39), and the calibration moves budgets in the right direction (median $K$ from 57 to 19; F1 from 0.105 to 0.188), although \cask{} still over-provisions there.
+
+\paragraph{Query-only details.} Within a scope, where the wording cannot help, \cask{} tracks the oracle depth better than the LLM (mean within-cell $\rho$ 0.43 vs.\ 0.33; question length 0.00). On the de-artifacted questions, the LLM rescaled to \cask{}'s mean budget trails by 0.031 F1 [0.014, 0.049], and it matches \cask{} only when given \cask{}'s own budget distribution (difference $-0.004$, n.s.).
+
+\paragraph{Functional form.} Replacing the exponents in $T=g^{\alpha_T}$ and the multiplier $g^{\alpha_M}$ ($g=b/(1-b)$) by a grid in $[0,1]\times[0,2]$ shows a diagonal ridge of similarly calibrated settings rather than a sharp optimum (Figure~\ref{fig:alpha}). The motivated setting $(0.5,1)$ lies on this ridge, within 0.04 of the smallest spread of sub-corpus bias. Cells also report retrieval F1. The data support calibrating with $g$ but do not identify a unique form, and we do not tune the exponents.
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=\columnwidth]{figures/alpha_heatmap.pdf}
+\caption{Spread (SD) of scale bias across the 21 topic sub-corpora for exponent settings $(\alpha_T,\alpha_M)$; lower is better. $(0,0)$ is the uncalibrated count, and the box marks \cask{}. Each cell shows the spread (top) and mean retrieval F1 (bottom).}
+\label{fig:alpha}
+\end{figure}
+
+\paragraph{Corpus size.} Randomly keeping 25--75\% of documents shrinks budgets together with the remaining evidence (Spearman 0.55 between the per-question changes in $K$ and in evidence), and \cask{}'s F1 stays within 0.07 of its full-corpus value in every corpus.
+
+\paragraph{External corpora.} Table~\ref{tab:external} summarizes the two local-evidence benchmarks. MultiHop-RAG provides verbatim evidence sentences, which map to chunks exactly. GraphRAG-Bench provides paraphrased evidence statements. We map each statement to the chunk with the highest content-word coverage and keep the mapping when coverage is at least 0.8 (53--56\% of statements), so its F1 values are approximate.
+
+%=====================================================================
+\section{Prompts}\label{app:prompts}
+%=====================================================================
+\paragraph{Generation.}
+\texttt{\small Based on the following context, answer the question. Be comprehensive and specific.\ Context: \{context\} Question: \{question\} Answer:}
+
+\paragraph{Self-Route router.}
+\texttt{\small Answer the question based on the given passages. Only give me the answer and do not output any other words. If the question cannot be answered based on the information in the article, write "unanswerable". The following are given passages. Text: \{context\} [instruction repeated] Question: \{question\} Answer:}
+
+\paragraph{Pairwise judge (JUDGE\_PROMPT v2).}
+{\small\ttfamily You are an expert evaluator comparing two answers (A and B) to the same question about a document corpus. You do NOT have the source documents, so judge what can be judged from the question and the two answers themselves.}
+
+{\small\ttfamily Evaluate each criterion independently:\\
+- comprehensiveness: How fully does the answer cover what the question actually asks (all requested entities, periods, metrics, aspects)?\\
+- diversity: How many distinct, relevant perspectives, factors, or pieces of evidence does it bring (not repetition or rephrasing)?\\
+- empowerment: How well does it help a reader understand the topic and make informed judgments (clear, specific, well-supported, actionable)?\\
+- relevance: How precisely does it address THIS question (the right entities, period, and metrics) without drifting?}
+
+{\small\ttfamily Rules:\\
+1. Specific, on-topic facts beat vague generalities. Extra length only counts if it adds relevant, specific substance; padding, repetition, or off-topic material is neutral or negative.\\
+2. An answer that addresses a different entity or time period than asked, or says the information is unavailable and then substitutes other data as if it answered, is clearly worse on relevance and comprehensiveness than an answer that directly answers the asked entity/period.\\
+3. Non-answers, heavy hedging, internal contradictions, or claims that do not match the question's scope count against an answer.\\
+4. If both answers give a direct answer but state different values for the same fact and nothing in the answers lets you tell which is right, do not reward either for that fact; decide on the remaining content.\\
+5. Choose TIE for a criterion only when the answers are genuinely equivalent on it. Do not default to TIE when one answer is noticeably better; a moderate but real difference should be decided.\\
+6. Ignore answer order and style.}
+
+{\small\ttfamily Question: \{question\}}
+
+{\small\ttfamily Answer A:\\
+\{answer\_a\}}
+
+{\small\ttfamily Answer B:\\
+\{answer\_b\}}
+
+{\small\ttfamily Return ONLY a JSON object, no markdown, in exactly this form (reason $\le$ 25 words each):\\
+\{"comprehensiveness":\{"reason":"...",\allowbreak"winner":"A$|$B$|$TIE"\},\allowbreak"diversity":\{"reason":"...",\allowbreak"winner":"A$|$B$|$TIE"\},\allowbreak"empowerment":\{"reason":"...",\allowbreak"winner":"A$|$B$|$TIE"\},\allowbreak"relevance":\{"reason":"...",\allowbreak"winner":"A$|$B$|$TIE"\}\}}
+
+\paragraph{Relevance annotation (system prompt).} The user message contains the query and 25 shuffled chunks, each introduced as \texttt{--- Chunk <id> ---}.
+
+{\small\ttfamily You are a relevance assessor for an information retrieval system. Judge whether each text chunk is relevant to the query.}
+
+{\small\ttfamily Use this four-level scale:\\
+3 = Essential: directly answers a core aspect; a strong answer would be incomplete without it.\\
+2 = Supporting: useful background or supplementary evidence that improves a comprehensive answer.\\
+1 = Topical but not useful: related subject matter, but it would not help answer this query.\\
+0 = Irrelevant: no meaningful connection to the query.}
+
+{\small\ttfamily Apply this decision process: identify the query intent; identify what information the chunk contributes; decide whether a good answer would actually use it; then assign the label. For broad queries, multiple chunks may be useful. For narrow queries, require specific evidence. Do not equate keyword overlap with relevance. When uncertain between adjacent labels, choose the lower label.}
+
+{\small\ttfamily Return only a JSON array with one object per supplied chunk:\\
+[\{"chunk\_id": 123, "label": 0, "reason": "One concise sentence."\}]}
+
+\end{document}

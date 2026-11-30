@@ -1,0 +1,142 @@
+[
+    {
+        "id": "c12d59b0-d7bb-4593-92e8-2fb5612a7f77",
+        "text": "Across the dataset, what are the key societal implications of advancements in AI technology?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from diverse sources, including discussions with tech leaders, educators, and industry professionals, as well as insights from historical advancements in computing. Its prominent focus is on the interdisciplinary nature of AI development, emphasizing the integration of fields such as philosophy, ethics, and economics to ensure human-centered benefits. Related subtopics include the role of AI in healthcare, advancements in AI technology, and the significance of data and computational power. Other interconnected areas include the importance of curiosity and creativity in technology and entrepreneurship, mentorship in STEM fields, and the challenges of scaling technology companies. Additionally, the dataset explores the potential of innovative solutions in drug development, the integration of AI in programming, and the emotional aspects of creative endeavors, such as music and performance, while also addressing the societal implications of technological evolution."
+        ],
+        "attributes": {
+            "persona": "Creative Artist exploring the intersection of AI and art.",
+            "task": "Collaborate with technologists to create art that reflects the dataset's themes.",
+            "reasoning": "Understanding the societal implications of technological advancements is essential for a creative artist to create meaningful art that resonates with contemporary issues.",
+            "is_representative": true
+        }
+    },
+    {
+        "id": "8d65e882-70f1-4e63-b8d1-f460ec2464e5",
+        "text": "Across the dataset, how do interdisciplinary insights from philosophy, ethics, and economics inform the ethical considerations in AI development?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from diverse sources, including discussions with tech leaders, educators, and industry professionals, as well as insights from historical advancements in computing. Its prominent focus is on the interdisciplinary nature of AI development, emphasizing the integration of fields such as philosophy, ethics, and economics to ensure human-centered benefits. Related subtopics include the role of AI in healthcare, advancements in AI technology, and the significance of data and computational power. Other interconnected areas include the importance of curiosity and creativity in technology and entrepreneurship, mentorship in STEM fields, and the challenges of scaling technology companies. Additionally, the dataset explores the potential of innovative solutions in drug development, the integration of AI in programming, and the emotional aspects of creative endeavors, such as music and performance, while also addressing the societal implications of technological evolution."
+        ],
+        "attributes": {
+            "persona": "AI Ethics Researcher focused on the moral implications of artificial intelligence.",
+            "task": "Analyze the dataset for ethical considerations in AI development.",
+            "reasoning": "This question addresses the ethical implications of AI development by exploring how interdisciplinary approaches can shape moral considerations, which is crucial for an AI ethics researcher.",
+            "is_representative": true
+        }
+    },
+    {
+        "id": "51cdc0ff-9ef7-4296-afc0-5acf6cfabc66",
+        "text": "Across the dataset, what are the societal implications of integrating AI in various sectors, particularly in healthcare and technology?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from diverse sources, including discussions with tech leaders, educators, and industry professionals, as well as insights from historical advancements in computing. Its prominent focus is on the interdisciplinary nature of AI development, emphasizing the integration of fields such as philosophy, ethics, and economics to ensure human-centered benefits. Related subtopics include the role of AI in healthcare, advancements in AI technology, and the significance of data and computational power. Other interconnected areas include the importance of curiosity and creativity in technology and entrepreneurship, mentorship in STEM fields, and the challenges of scaling technology companies. Additionally, the dataset explores the potential of innovative solutions in drug development, the integration of AI in programming, and the emotional aspects of creative endeavors, such as music and performance, while also addressing the societal implications of technological evolution."
+        ],
+        "attributes": {
+            "persona": "AI Ethics Researcher focused on the moral implications of artificial intelligence.",
+            "task": "Analyze the dataset for ethical considerations in AI development.",
+            "reasoning": "This question focuses on the societal implications of AI technology, which is essential for understanding the broader ethical landscape that an AI ethics researcher must navigate.",
+            "is_representative": true
+        }
+    },
+    {
+        "id": "71194c1a-a9c3-46b4-a295-4ab18e927c36",
+        "text": "Across the dataset, how do different fields such as philosophy, ethics, and economics influence the development of AI technologies?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from diverse sources, including discussions with tech leaders, educators, and industry professionals, as well as insights from historical advancements in computing. Its prominent focus is on the interdisciplinary nature of AI development, emphasizing the integration of fields such as philosophy, ethics, and economics to ensure human-centered benefits. Related subtopics include the role of AI in healthcare, advancements in AI technology, and the significance of data and computational power. Other interconnected areas include the importance of curiosity and creativity in technology and entrepreneurship, mentorship in STEM fields, and the challenges of scaling technology companies. Additionally, the dataset explores the potential of innovative solutions in drug development, the integration of AI in programming, and the emotional aspects of creative endeavors, such as music and performance, while also addressing the societal implications of technological evolution."
+        ],
+        "attributes": {
+            "persona": "Creative Artist exploring the intersection of AI and art.",
+            "task": "Collaborate with technologists to create art that reflects the dataset's themes.",
+            "reasoning": "This question encourages exploration of how various disciplines contribute to the development of AI, which is crucial for a creative artist looking to collaborate with technologists.",
+            "is_representative": true
+        }
+    },
+    {
+        "id": "51ae6f87-95ec-435d-9fba-e210df808ec6",
+        "text": "Across the dataset, what are the societal implications of integrating AI into creative practices such as music and performance?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from diverse sources, including discussions with tech leaders, educators, and industry professionals, as well as insights from historical advancements in computing. Its prominent focus is on the interdisciplinary nature of AI development, emphasizing the integration of fields such as philosophy, ethics, and economics to ensure human-centered benefits. Related subtopics include the role of AI in healthcare, advancements in AI technology, and the significance of data and computational power. Other interconnected areas include the importance of curiosity and creativity in technology and entrepreneurship, mentorship in STEM fields, and the challenges of scaling technology companies. Additionally, the dataset explores the potential of innovative solutions in drug development, the integration of AI in programming, and the emotional aspects of creative endeavors, such as music and performance, while also addressing the societal implications of technological evolution."
+        ],
+        "attributes": {
+            "persona": "Creative Artist exploring the intersection of AI and art.",
+            "task": "Experiment with AI tools for music and performance based on dataset insights.",
+            "reasoning": "This question focuses on the societal implications of technological evolution, which is relevant for a creative artist interested in the impact of AI on their field and the broader cultural context.",
+            "is_representative": true
+        }
+    },
+    {
+        "id": "d734b265-2191-4854-ac36-96f4e23e37a4",
+        "text": "Across the dataset, what connections are made between curiosity and the integration of various disciplines in advancing technology?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from diverse sources, including discussions with tech leaders, educators, and industry professionals, as well as insights from historical advancements in computing. Its prominent focus is on the interdisciplinary nature of AI development, emphasizing the integration of fields such as philosophy, ethics, and economics to ensure human-centered benefits. Related subtopics include the role of AI in healthcare, advancements in AI technology, and the significance of data and computational power. Other interconnected areas include the importance of curiosity and creativity in technology and entrepreneurship, mentorship in STEM fields, and the challenges of scaling technology companies. Additionally, the dataset explores the potential of innovative solutions in drug development, the integration of AI in programming, and the emotional aspects of creative endeavors, such as music and performance, while also addressing the societal implications of technological evolution."
+        ],
+        "attributes": {
+            "persona": "Educator in STEM fields aiming to inspire students.",
+            "task": "Assess the importance of curiosity in technology as discussed in the dataset.",
+            "reasoning": "This question connects the interdisciplinary nature of AI development with the importance of curiosity, providing insights that an educator can use to inspire students in STEM fields.",
+            "is_representative": true
+        }
+    },
+    {
+        "id": "886408a5-a954-4c16-b3ca-cd5b39dc9911",
+        "text": "Across the dataset, what historical advancements in AI have significantly influenced healthcare outcomes?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from diverse sources, including discussions with tech leaders, educators, and industry professionals, as well as insights from historical advancements in computing. Its prominent focus is on the interdisciplinary nature of AI development, emphasizing the integration of fields such as philosophy, ethics, and economics to ensure human-centered benefits. Related subtopics include the role of AI in healthcare, advancements in AI technology, and the significance of data and computational power. Other interconnected areas include the importance of curiosity and creativity in technology and entrepreneurship, mentorship in STEM fields, and the challenges of scaling technology companies. Additionally, the dataset explores the potential of innovative solutions in drug development, the integration of AI in programming, and the emotional aspects of creative endeavors, such as music and performance, while also addressing the societal implications of technological evolution."
+        ],
+        "attributes": {
+            "persona": "Healthcare Professional interested in the integration of AI in medical practices.",
+            "task": "Research historical advancements in AI that have influenced healthcare outcomes.",
+            "reasoning": "This question addresses the historical context of AI advancements specifically in healthcare, which is crucial for understanding their impact on medical practices.",
+            "is_representative": true
+        }
+    },
+    {
+        "id": "a93a0d08-3bf5-4a7b-8ab3-2af7886cd6d9",
+        "text": "Across the dataset, how do interdisciplinary approaches in AI development influence its effectiveness in patient care?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from diverse sources, including discussions with tech leaders, educators, and industry professionals, as well as insights from historical advancements in computing. Its prominent focus is on the interdisciplinary nature of AI development, emphasizing the integration of fields such as philosophy, ethics, and economics to ensure human-centered benefits. Related subtopics include the role of AI in healthcare, advancements in AI technology, and the significance of data and computational power. Other interconnected areas include the importance of curiosity and creativity in technology and entrepreneurship, mentorship in STEM fields, and the challenges of scaling technology companies. Additionally, the dataset explores the potential of innovative solutions in drug development, the integration of AI in programming, and the emotional aspects of creative endeavors, such as music and performance, while also addressing the societal implications of technological evolution."
+        ],
+        "attributes": {
+            "persona": "Healthcare Professional interested in the integration of AI in medical practices.",
+            "task": "Evaluate the effectiveness of AI tools in patient care.",
+            "reasoning": "This question addresses the interdisciplinary nature of AI development and its implications for healthcare, which is relevant for a healthcare professional evaluating AI tools.",
+            "is_representative": true
+        }
+    },
+    {
+        "id": "e8e693ff-972d-4ef7-9504-f0ac5820f6e5",
+        "text": "Across the dataset, what are the key societal implications of technological evolution that tech entrepreneurs should consider when scaling their companies?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from diverse sources, including discussions with tech leaders, educators, and industry professionals, as well as insights from historical advancements in computing. Its prominent focus is on the interdisciplinary nature of AI development, emphasizing the integration of fields such as philosophy, ethics, and economics to ensure human-centered benefits. Related subtopics include the role of AI in healthcare, advancements in AI technology, and the significance of data and computational power. Other interconnected areas include the importance of curiosity and creativity in technology and entrepreneurship, mentorship in STEM fields, and the challenges of scaling technology companies. Additionally, the dataset explores the potential of innovative solutions in drug development, the integration of AI in programming, and the emotional aspects of creative endeavors, such as music and performance, while also addressing the societal implications of technological evolution."
+        ],
+        "attributes": {
+            "persona": "Tech Entrepreneur looking to scale a technology startup.",
+            "task": "Identify successful strategies from the dataset for scaling tech companies.",
+            "reasoning": "Understanding the societal implications of technological evolution can provide valuable insights for entrepreneurs on how to align their scaling strategies with broader societal needs and ethical considerations.",
+            "is_representative": true
+        }
+    },
+    {
+        "id": "cb79d7dd-0e80-4e25-8da2-280548ee5539",
+        "text": "Across the dataset, how does mentorship influence the interdisciplinary collaboration necessary for the growth of tech startups?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from diverse sources, including discussions with tech leaders, educators, and industry professionals, as well as insights from historical advancements in computing. Its prominent focus is on the interdisciplinary nature of AI development, emphasizing the integration of fields such as philosophy, ethics, and economics to ensure human-centered benefits. Related subtopics include the role of AI in healthcare, advancements in AI technology, and the significance of data and computational power. Other interconnected areas include the importance of curiosity and creativity in technology and entrepreneurship, mentorship in STEM fields, and the challenges of scaling technology companies. Additionally, the dataset explores the potential of innovative solutions in drug development, the integration of AI in programming, and the emotional aspects of creative endeavors, such as music and performance, while also addressing the societal implications of technological evolution."
+        ],
+        "attributes": {
+            "persona": "Tech Entrepreneur looking to scale a technology startup.",
+            "task": "Analyze the role of mentorship in the growth of tech startups.",
+            "reasoning": "This question addresses the importance of mentorship in the context of tech startups, which is a key area of interest for the persona. It also connects to the dataset's focus on interdisciplinary approaches and the societal implications of technology.",
+            "is_representative": true
+        }
+    }
+]

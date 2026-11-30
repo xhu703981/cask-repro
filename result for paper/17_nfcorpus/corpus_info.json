@@ -1,0 +1,25 @@
+{
+  "n_docs": 3633,
+  "n_queries": 323,
+  "b": 0.4839801151454676,
+  "T": 0.9684574413908454,
+  "T2": 0.9379098157853029,
+  "all_relevant_n_queries": 323,
+  "all_relevant_n_rel_quantiles_0_25_50_75_100": [
+    1.0,
+    5.0,
+    16.0,
+    39.5,
+    475.0
+  ],
+  "all_relevant_oracle_K_median": 16.0,
+  "directly_cited_n_queries": 119,
+  "directly_cited_n_rel_quantiles_0_25_50_75_100": [
+    1.0,
+    2.0,
+    3.0,
+    7.0,
+    21.0
+  ],
+  "directly_cited_oracle_K_median": 5.0
+}

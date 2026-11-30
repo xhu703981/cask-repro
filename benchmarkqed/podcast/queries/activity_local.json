@@ -1,0 +1,182 @@
+[
+  {
+    "id": "b900f758-c78a-4de6-92b6-7b621d5cd35f",
+    "text": "What are the emerging methods proposed to visualize and understand bias in AI systems?",
+    "question_type": "activity_local",
+    "references": null
+  },
+  {
+    "id": "6a949f1f-05d2-4b51-a167-446311ed065b",
+    "text": "How do Kimberly Bryant and Kevin Scott describe the impact of mentorship and community support on fostering motivation and diversity in technology education?",
+    "question_type": "activity_local",
+    "references": null
+  },
+  {
+    "id": "db70f4c8-d34c-4dc6-a9c9-1f2d35f1c40c",
+    "text": "How do Kimberly Bryant's program and the Growth Mindset Work by the Stanford Professor each contribute to promoting inclusion in technology education?",
+    "question_type": "activity_local",
+    "references": null
+  },
+  {
+    "id": "c86ebc02-7640-47bb-acbe-849f62e990dd",
+    "text": "How do diverse datasets contribute to reducing bias in AI systems?",
+    "question_type": "activity_local",
+    "references": null
+  },
+  {
+    "id": "fbc8574c-7eb8-4f6e-8b22-633925165a98",
+    "text": "How can the principle of Growth Mindset be integrated into Human-AI Collaboration Design to enhance AI systems that augment human expertise?",
+    "question_type": "activity_local",
+    "references": null
+  },
+  {
+    "id": "7f7356d9-d458-4ae3-a9c0-a4c06ebd5a0d",
+    "text": "How does the integration of digital biology enhance the ability of synthetic biology to address customer needs in healthcare and agriculture?",
+    "question_type": "activity_local",
+    "references": null
+  },
+  {
+    "id": "b68debdc-fb07-4abc-9289-1d777854d80c",
+    "text": "How do Kimberly Bryant's advocacy, bias in AI systems, the growth mindset concept, and Jaron Lanier's views collectively explain barriers to participation in STEM fields for underrepresented groups?",
+    "question_type": "activity_local",
+    "references": null
+  },
+  {
+    "id": "b3e56b6c-06ad-4e6e-bbf3-3d0b069b5e41",
+    "text": "How do Kevin Scott and Dr. David Baker describe effective collaboration strategies between biologists and computer scientists in the context of synthetic biology and high-performance computing?",
+    "question_type": "activity_local",
+    "references": null
+  },
+  {
+    "id": "1320b043-d30a-4259-92c9-d8e8c47784a8",
+    "text": "What ethical concerns are raised by the presence of bias in AI systems trained on culturally and societally influenced data?",
+    "question_type": "activity_local",
+    "references": null
+  },
+  {
+    "id": "98c35d7b-b4ae-4f2a-8535-434bbc83c4da",
+    "text": "How does Kevin Eric Horvitz suggest addressing bias in AI systems to improve AI governance and accountability frameworks?",
+    "question_type": "activity_local",
+    "references": null
+  },
+  {
+    "id": "b3ef973a-e834-4157-8b40-427824d4784a",
+    "text": "How does the application of AI in biology combined with high-performance computing enhance expert decision-making in solving complex biological problems?",
+    "question_type": "activity_local",
+    "references": null
+  },
+  {
+    "id": "289aadda-159b-4016-8247-92dbe8e38c3c",
+    "text": "What computational methods involving machine learning and high-performance computing are used in synthetic biology to solve complex biological problems?",
+    "question_type": "activity_local",
+    "references": null
+  },
+  {
+    "id": "dd2c27f3-05b2-4544-88de-2264e3a4d8ab",
+    "text": "How do personal projects and early exposure to technology, as advocated by Kevin Scott and Kimberly Bryant, serve as best practices for motivating students in technology education?",
+    "question_type": "activity_local",
+    "references": null
+  },
+  {
+    "id": "bd368502-f398-4e3c-8b67-2301ee53ec55",
+    "text": "How do the Early Computer Science Conference Proceedings from the 1950s and Jaron Lanier's description of early computer science culture as an 'open wilderness' illustrate the cultural environment and creative freedom in early computer science communities?",
+    "question_type": "activity_local",
+    "references": null
+  },
+  {
+    "id": "8b3a6dcf-70cf-49f3-97ac-0dbd908e3aba",
+    "text": "How do the cultural factors of allowing daring ideas to be expressed and fostering a growth mindset contribute to idea generation in technology teams?",
+    "question_type": "activity_local",
+    "references": null
+  },
+  {
+    "id": "6d3a31b0-b831-4b25-bc53-770b2346c3ba",
+    "text": "How do the perspectives of Kimberly Bryant and Kevin Scott, combined with concepts like Growth Mindset and concerns about Bias in AI Systems, influence current trends in integrating emerging fields such as Digital Biology into technology education curricula?",
+    "question_type": "activity_local",
+    "references": null
+  },
+  {
+    "id": "8ae7636a-6bc0-43b8-b179-d097fa3f5254",
+    "text": "How do ethical and legal considerations address the challenges posed by bias in AI systems?",
+    "question_type": "activity_local",
+    "references": null
+  },
+  {
+    "id": "253d1827-2516-400f-97c5-17eabb8a412b",
+    "text": "How do Dijkstra's algorithm and the ideas presented in the Early Computer Science Conference Proceedings of the 1950s reflect the foundational programming practices and technological trends of early computer science?",
+    "question_type": "activity_local",
+    "references": null
+  },
+  {
+    "id": "9ac16f13-f084-451d-89cf-b25276c50a66",
+    "text": "How do the perspectives of the Stanford professor on growth mindset, Kevin Scott's views on fostering creativity and a 'learn-it-all' culture, and Kimberly Bryant's emphasis on early passion and opportunities collectively inform strategies to motivate sustained interest in technology among underrepresented groups?",
+    "question_type": "activity_local",
+    "references": null
+  },
+  {
+    "id": "a18fe71a-a1cf-4504-9015-b4050a780576",
+    "text": "What legal challenges arise from bias in AI systems due to data representation and sampling issues in AI training datasets?",
+    "question_type": "activity_local",
+    "references": null
+  },
+  {
+    "id": "983b5883-3e26-4f87-a630-4f1e8edf80d4",
+    "text": "How might bias in AI systems impact the societal risks associated with advancements in synthetic biology that utilize artificial intelligence?",
+    "question_type": "activity_local",
+    "references": null
+  },
+  {
+    "id": "95c72fbe-2848-4114-9813-586bf824c516",
+    "text": "How does Kimberly Bryant's emphasis on early exposure to technology help foster passion for technology among diverse groups?",
+    "question_type": "activity_local",
+    "references": null
+  },
+  {
+    "id": "96c4b3aa-ad3e-4d72-8faa-d56847373273",
+    "text": "How does Kevin Scott describe the role of artificial intelligence and high-performance computing in advancing synthetic biology technologies?",
+    "question_type": "activity_local",
+    "references": null
+  },
+  {
+    "id": "e0006570-44b2-4a82-9948-fef563970aa0",
+    "text": "What are some examples of how high-performance computing is applied to synthetic biology for advanced analysis and engineering of biological systems?",
+    "question_type": "activity_local",
+    "references": null
+  },
+  {
+    "id": "36089743-60d1-4779-9e86-592ffd3a344d",
+    "text": "How does Kevin Eric Horvitz describe the impact of AI on the evolution of job roles and workforce tasks across different professions?",
+    "question_type": "activity_local",
+    "references": null
+  },
+  {
+    "id": "c9f45610-cca0-4e27-bdd1-e6b2b237eafc",
+    "text": "What are the latest advancements in bias correction techniques within the interdisciplinary field studying bias in AI systems?",
+    "question_type": "activity_local",
+    "references": null
+  },
+  {
+    "id": "0bbdb9ad-ff7b-4181-b65b-e81e3d59dceb",
+    "text": "How do advancements in artificial intelligence and high-performance computing, as discussed by Kevin Scott and Dr. David Baker, influence market trends and investment opportunities in digital and synthetic biology?",
+    "question_type": "activity_local",
+    "references": null
+  },
+  {
+    "id": "c7716725-b616-46a4-a0d3-aa11f8020936",
+    "text": "How do data sampling issues contribute to bias in AI systems and affect AI model performance?",
+    "question_type": "activity_local",
+    "references": null
+  },
+  {
+    "id": "6b9793f1-d61c-4284-90ac-4bf26018e7fd",
+    "text": "How does Dr. David Baker's approach to engineering biological systems integrate artificial intelligence and high-performance computing to enhance problem-solving strategies in computational biology?",
+    "question_type": "activity_local",
+    "references": null
+  },
+  {
+    "id": "07f37545-ea48-4bb4-929b-70dc31d32833",
+    "text": "What are the main challenges in scaling synthetic biology solutions that arise from integrating digital biology with machine learning and high-performance computing?",
+    "question_type": "activity_local",
+    "references": null
+  }
+]

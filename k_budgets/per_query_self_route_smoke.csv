@@ -1,0 +1,7 @@
+corpus,qtype,question_id,scope,effective_K,escalated,route_decision,seed_k,full_k,prompt_tokens,completion_tokens,total_tokens,draft_preview,rerank_source,model,error
+podcast,data_local,0e53353c-1231-47f9-909d-0c34b99e809b,local,300,1,NEED_MORE,10,300,6537,3,6540,unanswerable,bge_m3_cache,google/gemini-2.5-flash,
+ap_news,data_local,fbfde739-1902-4b2d-bc37-1057036779f1,local,300,1,NEED_MORE,10,300,6307,3,6310,unanswerable,bge_m3_cache,google/gemini-2.5-flash,
+ap_news,data_local,d284bcbd-bae5-4131-8d47-051578d1d85c,local,10,0,ANSWERABLE,10,300,5392,30,5422,"""It is welfare expansion to those able-bodied adults that could work but choose not to,"" and that the government ""should not run health care.""",bge_m3_cache,google/gemini-2.5-flash,
+podcast,data_local,44334e1f-0170-4af3-80fb-16f194d80bfe,local,10,0,ANSWERABLE,10,300,6608,45,6653,They are able to disrespect the abstraction boundaries and punch through to lower and lower layers to understand what is going on and wring extraordinary performance out of things. They are willing to go very deep into the technology and by,bge_m3_cache,google/gemini-2.5-flash,
+ect_qa,data_local,ccf79d67-8653-4f57-9c47-1850e674eb56,local,10,0,ANSWERABLE,10,300,6457,3,6460,50%,bge_m3_cache,google/gemini-2.5-flash,
+ect_qa,data_local,5d0f9247-eb8f-49d3-bebc-e94501706638,local,10,0,ANSWERABLE,10,300,6491,29,6520,"The Americas wholesale business decreased 19%, primarily due to the previously noted domestic challenges, but grew 10%, excluding the United States.",bge_m3_cache,google/gemini-2.5-flash,

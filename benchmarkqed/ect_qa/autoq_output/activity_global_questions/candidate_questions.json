@@ -1,0 +1,968 @@
+[
+    {
+        "id": "31836c4b-2f2b-46d7-9760-7728ab668866",
+        "text": "Across the dataset, how do revenue growth trends vary among different sectors?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Financial Analyst working in investment firms, interested in evaluating corporate financial health and growth potential.",
+            "task": "Analyze revenue growth trends across different sectors to identify investment opportunities.",
+            "reasoning": "This question addresses the overall trends in revenue growth across sectors, which is crucial for the financial analyst to identify potential investment opportunities.",
+            "is_representative": true
+        }
+    },
+    {
+        "id": "812bc173-29e2-4b4e-8af3-0a1748dd87d4",
+        "text": "Across the dataset, what external factors have significantly influenced revenue growth trends in various sectors?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Financial Analyst working in investment firms, interested in evaluating corporate financial health and growth potential.",
+            "task": "Analyze revenue growth trends across different sectors to identify investment opportunities.",
+            "reasoning": "Understanding the impact of external factors on revenue growth is essential for evaluating corporate financial health, especially in the context of recent global events like COVID-19.",
+            "is_representative": true
+        }
+    },
+    {
+        "id": "f72cbac2-bd15-4f4e-a15d-d4335ab875aa",
+        "text": "Across the dataset, how does operational efficiency correlate with revenue growth across different sectors?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Financial Analyst working in investment firms, interested in evaluating corporate financial health and growth potential.",
+            "task": "Analyze revenue growth trends across different sectors to identify investment opportunities.",
+            "reasoning": "This question focuses on operational efficiency, which is a key component of corporate financial health and can indicate potential for growth and investment."
+        }
+    },
+    {
+        "id": "f892e596-8679-4270-bd86-9c6d2c0e1ca6",
+        "text": "Across the dataset, what strategic initiatives have been most effective in driving revenue growth in various sectors?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Financial Analyst working in investment firms, interested in evaluating corporate financial health and growth potential.",
+            "task": "Analyze revenue growth trends across different sectors to identify investment opportunities.",
+            "reasoning": "Identifying strategic initiatives that drive revenue growth can help the analyst pinpoint companies with strong growth potential, making this question relevant for investment analysis."
+        }
+    },
+    {
+        "id": "99fd7994-4e97-475b-a9fd-44746f171280",
+        "text": "Across the dataset, how does operational efficiency correlate with shareholder returns across different sectors?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Financial Analyst working in investment firms, interested in evaluating corporate financial health and growth potential.",
+            "task": "Evaluate the impact of operational efficiency on shareholder returns for various companies.",
+            "reasoning": "This question addresses the relationship between operational efficiency and its influence on shareholder returns, which is central to the persona's task of evaluating corporate financial health.",
+            "is_representative": true
+        }
+    },
+    {
+        "id": "4a8841e9-62a4-40e2-b0b9-8033d7f7a87a",
+        "text": "Across the dataset, what strategic initiatives are commonly linked to improvements in operational efficiency and their effects on shareholder returns?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Financial Analyst working in investment firms, interested in evaluating corporate financial health and growth potential.",
+            "task": "Evaluate the impact of operational efficiency on shareholder returns for various companies.",
+            "reasoning": "Understanding the strategic initiatives that companies undertake can provide insights into how these initiatives affect operational efficiency and, subsequently, shareholder returns.",
+            "is_representative": true
+        }
+    },
+    {
+        "id": "7a75c7e2-b4a8-4547-82af-7eacbf6c0b53",
+        "text": "Across the dataset, what external factors are identified as influencing operational efficiency and shareholder returns in various companies?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Financial Analyst working in investment firms, interested in evaluating corporate financial health and growth potential.",
+            "task": "Evaluate the impact of operational efficiency on shareholder returns for various companies.",
+            "reasoning": "This question focuses on the external factors that may impact both operational efficiency and shareholder returns, which is crucial for a comprehensive evaluation."
+        }
+    },
+    {
+        "id": "7db4ffa2-f79d-470d-b2ec-5f88797cac76",
+        "text": "Across the dataset, how does revenue growth relate to operational efficiency and its subsequent impact on shareholder returns?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Financial Analyst working in investment firms, interested in evaluating corporate financial health and growth potential.",
+            "task": "Evaluate the impact of operational efficiency on shareholder returns for various companies.",
+            "reasoning": "Exploring the relationship between revenue growth and operational efficiency can reveal insights into how these elements interact to affect shareholder returns."
+        }
+    },
+    {
+        "id": "4f1acf49-5137-45a3-b7ed-6b769ca02e00",
+        "text": "Across the dataset, how do recent mergers and acquisitions influence corporate revenue growth and operational efficiency?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Financial Analyst working in investment firms, interested in evaluating corporate financial health and growth potential.",
+            "task": "Assess the financial implications of recent mergers and acquisitions in the market.",
+            "reasoning": "This question addresses the impact of mergers and acquisitions on corporate financial health, which is crucial for a financial analyst assessing growth potential.",
+            "is_representative": true
+        }
+    },
+    {
+        "id": "0ce8bd93-504f-4ccc-9122-a23a562c5cd5",
+        "text": "Across the dataset, what strategic initiatives are commonly associated with recent mergers and acquisitions, and how do they affect financial performance?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Financial Analyst working in investment firms, interested in evaluating corporate financial health and growth potential.",
+            "task": "Assess the financial implications of recent mergers and acquisitions in the market.",
+            "reasoning": "Understanding the strategic initiatives related to mergers and acquisitions can provide insights into their financial implications, which is relevant for evaluating corporate health.",
+            "is_representative": true
+        }
+    },
+    {
+        "id": "bfeb6d33-5d98-4baf-81bb-2dbd158b2492",
+        "text": "Across the dataset, what external factors, such as market challenges or economic conditions, are identified as influencing the outcomes of recent mergers and acquisitions?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Financial Analyst working in investment firms, interested in evaluating corporate financial health and growth potential.",
+            "task": "Assess the financial implications of recent mergers and acquisitions in the market.",
+            "reasoning": "This question focuses on the external factors that may impact the success of mergers and acquisitions, which is important for a financial analyst to consider.",
+            "is_representative": true
+        }
+    },
+    {
+        "id": "74d6b312-5790-42e3-b517-310415c73865",
+        "text": "Across the dataset, how do ESG commitments relate to the financial outcomes of recent mergers and acquisitions?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Financial Analyst working in investment firms, interested in evaluating corporate financial health and growth potential.",
+            "task": "Assess the financial implications of recent mergers and acquisitions in the market.",
+            "reasoning": "Analyzing the relationship between ESG commitments and mergers and acquisitions can reveal important trends in corporate strategy and financial health."
+        }
+    },
+    {
+        "id": "6df3170e-0e5f-4749-bd7b-6f1d0273695d",
+        "text": "Across the dataset, what strategic initiatives have been linked to successful market expansion in various sectors?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Corporate Strategist focused on developing long-term strategies for business growth and market expansion.",
+            "task": "Identify strategic initiatives that have led to successful market expansion in similar industries.",
+            "reasoning": "This question helps the corporate strategist understand the types of strategic initiatives that have been effective in driving market expansion, which is crucial for developing long-term strategies."
+        }
+    },
+    {
+        "id": "f3026c88-977d-4427-9adb-7ee9bd482dee",
+        "text": "Across the dataset, how does operational efficiency correlate with successful market expansion initiatives?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Corporate Strategist focused on developing long-term strategies for business growth and market expansion.",
+            "task": "Identify strategic initiatives that have led to successful market expansion in similar industries.",
+            "reasoning": "Understanding the relationship between operational efficiency and market expansion can provide insights into how companies can optimize their operations to support growth strategies.",
+            "is_representative": true
+        }
+    },
+    {
+        "id": "254b27b8-7f02-4d05-adbe-ccb976b27197",
+        "text": "Across the dataset, what external factors have influenced the effectiveness of strategic initiatives for market expansion?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Corporate Strategist focused on developing long-term strategies for business growth and market expansion.",
+            "task": "Identify strategic initiatives that have led to successful market expansion in similar industries.",
+            "reasoning": "This question addresses the impact of external factors on strategic initiatives, which is important for a corporate strategist to consider when planning for future market conditions.",
+            "is_representative": true
+        }
+    },
+    {
+        "id": "fc9b5bc7-834b-4541-8913-6f36e67eaf3b",
+        "text": "Across the dataset, what common themes emerge from strategic initiatives that have successfully led to market expansion?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Corporate Strategist focused on developing long-term strategies for business growth and market expansion.",
+            "task": "Identify strategic initiatives that have led to successful market expansion in similar industries.",
+            "reasoning": "Identifying common themes in successful strategic initiatives can help the corporate strategist to benchmark and formulate their own strategies based on proven approaches.",
+            "is_representative": true
+        }
+    },
+    {
+        "id": "8e000dc2-1c87-43f4-bce4-c7101e4e1002",
+        "text": "Across the dataset, how do digital offerings correlate with sales growth across various customer segments?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Corporate Strategist focused on developing long-term strategies for business growth and market expansion.",
+            "task": "Evaluate the effectiveness of digital offerings in driving sales growth across customer segments.",
+            "reasoning": "This question addresses the relationship between digital offerings and sales growth, which is crucial for the persona's task of evaluating effectiveness in driving sales across different customer segments.",
+            "is_representative": true
+        }
+    },
+    {
+        "id": "9141106b-dcbb-4568-910d-0f3898dee68c",
+        "text": "Across the dataset, what external factors have influenced the effectiveness of digital offerings in driving sales growth?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Corporate Strategist focused on developing long-term strategies for business growth and market expansion.",
+            "task": "Evaluate the effectiveness of digital offerings in driving sales growth across customer segments.",
+            "reasoning": "Understanding the impact of external factors like COVID-19 on digital offerings can provide insights into their effectiveness and adaptability, which is relevant for long-term strategy development."
+        }
+    },
+    {
+        "id": "5f474d1b-14f0-41ab-9283-36e1f0f93d31",
+        "text": "Across the dataset, how does operational efficiency relate to the effectiveness of digital offerings in driving sales growth?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Corporate Strategist focused on developing long-term strategies for business growth and market expansion.",
+            "task": "Evaluate the effectiveness of digital offerings in driving sales growth across customer segments.",
+            "reasoning": "This question focuses on operational efficiency, which is a key aspect of corporate strategy and can affect the success of digital initiatives in enhancing sales."
+        }
+    },
+    {
+        "id": "6796e268-e029-48f3-886a-9b28bfb9dda2",
+        "text": "Across the dataset, what strategic initiatives are associated with the implementation of digital offerings aimed at increasing sales growth?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Corporate Strategist focused on developing long-term strategies for business growth and market expansion.",
+            "task": "Evaluate the effectiveness of digital offerings in driving sales growth across customer segments.",
+            "reasoning": "Exploring the strategic initiatives linked to digital offerings can help the persona understand how these initiatives are aligned with overall corporate growth strategies."
+        }
+    },
+    {
+        "id": "fcc33ae3-c86b-47d5-b580-e4561d71bb33",
+        "text": "Across the dataset, how have external factors like COVID-19 influenced corporate strategies in various sectors?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Corporate Strategist focused on developing long-term strategies for business growth and market expansion.",
+            "task": "Analyze the impact of external factors like COVID-19 on corporate strategies and operational performance.",
+            "reasoning": "This question addresses the influence of external factors, specifically COVID-19, on corporate strategies, which is crucial for a corporate strategist focused on long-term growth.",
+            "is_representative": true
+        }
+    },
+    {
+        "id": "7d130440-2059-432c-be8c-aa0c013f4391",
+        "text": "Across the dataset, what are the observed impacts of external factors on operational performance across different industries?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Corporate Strategist focused on developing long-term strategies for business growth and market expansion.",
+            "task": "Analyze the impact of external factors like COVID-19 on corporate strategies and operational performance.",
+            "reasoning": "Understanding the relationship between operational performance and external challenges is vital for developing effective strategies, making this question relevant for the persona's task.",
+            "is_representative": true
+        }
+    },
+    {
+        "id": "dc0d3f4b-7d1e-48af-b2aa-0807bcb3eb41",
+        "text": "Across the dataset, what strategic initiatives have companies implemented in response to challenges posed by external factors like COVID-19?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Corporate Strategist focused on developing long-term strategies for business growth and market expansion.",
+            "task": "Analyze the impact of external factors like COVID-19 on corporate strategies and operational performance.",
+            "reasoning": "This question focuses on the strategic initiatives taken by companies in response to external pressures, which is essential for a corporate strategist analyzing market expansion."
+        }
+    },
+    {
+        "id": "c9f6183d-f74d-4823-b82a-7fd6c6571f7f",
+        "text": "Across the dataset, how have market dynamics influenced corporate strategies and operational decisions during external crises?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Corporate Strategist focused on developing long-term strategies for business growth and market expansion.",
+            "task": "Analyze the impact of external factors like COVID-19 on corporate strategies and operational performance.",
+            "reasoning": "Exploring the connection between market dynamics and corporate strategies can provide insights into effective long-term planning, aligning with the persona's focus."
+        }
+    },
+    {
+        "id": "c3f5d526-660a-4ecc-98aa-0fd53828b99c",
+        "text": "Across the dataset, how do external factors like COVID-19 influence revenue growth across different sectors?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Market Researcher interested in understanding market dynamics and challenges faced by different sectors.",
+            "task": "Conduct a market analysis to identify challenges affecting revenue growth in specific sectors.",
+            "reasoning": "Understanding the impact of external factors on corporate financial health is crucial for identifying challenges in revenue growth."
+        }
+    },
+    {
+        "id": "0d0d2323-8eec-4183-a2e6-b146a4564053",
+        "text": "Across the dataset, what role does operational efficiency play in driving revenue growth in various sectors?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Market Researcher interested in understanding market dynamics and challenges faced by different sectors.",
+            "task": "Conduct a market analysis to identify challenges affecting revenue growth in specific sectors.",
+            "reasoning": "Exploring the relationship between operational efficiency and revenue growth can reveal key challenges faced by sectors.",
+            "is_representative": true
+        }
+    },
+    {
+        "id": "ee2b96b5-56ad-4f22-a833-84fd413336c4",
+        "text": "Across the dataset, how do strategic mergers and acquisitions impact revenue growth challenges in different sectors?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Market Researcher interested in understanding market dynamics and challenges faced by different sectors.",
+            "task": "Conduct a market analysis to identify challenges affecting revenue growth in specific sectors.",
+            "reasoning": "Mergers and acquisitions can significantly affect market dynamics and revenue growth, making it important to analyze their impact."
+        }
+    },
+    {
+        "id": "d007689c-41fc-4f95-9c5a-d21c9f181b2b",
+        "text": "Across the dataset, what are the key market dynamics that influence revenue growth challenges in various sectors?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Market Researcher interested in understanding market dynamics and challenges faced by different sectors.",
+            "task": "Conduct a market analysis to identify challenges affecting revenue growth in specific sectors.",
+            "reasoning": "Identifying the effects of market dynamics on financial results can help pinpoint specific challenges affecting revenue growth."
+        }
+    },
+    {
+        "id": "2c2f3dbd-8102-45fb-8329-24e40602c7dd",
+        "text": "Across the dataset, how does the demand for IT services correlate with overall corporate financial performance?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Market Researcher interested in understanding market dynamics and challenges faced by different sectors.",
+            "task": "Research the demand for IT services and its correlation with corporate financial performance.",
+            "reasoning": "This question addresses the relationship between IT service demand and corporate financial health, which is crucial for the market researcher to understand market dynamics.",
+            "is_representative": true
+        }
+    },
+    {
+        "id": "3aab52ff-6cc2-453f-87ce-57fa73f8ae30",
+        "text": "Across the dataset, what external factors have influenced the demand for IT services and corporate financial outcomes?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Market Researcher interested in understanding market dynamics and challenges faced by different sectors.",
+            "task": "Research the demand for IT services and its correlation with corporate financial performance.",
+            "reasoning": "Understanding the impact of external factors like COVID-19 on IT service demand and corporate performance is essential for analyzing market challenges."
+        }
+    },
+    {
+        "id": "65619a3e-75f2-4568-8e14-0a6621393692",
+        "text": "Across the dataset, what role does operational efficiency play in the demand for IT services and its impact on corporate financial health?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Market Researcher interested in understanding market dynamics and challenges faced by different sectors.",
+            "task": "Research the demand for IT services and its correlation with corporate financial performance.",
+            "reasoning": "This question focuses on operational efficiency and its connection to IT services, which is relevant for assessing how these elements affect financial performance."
+        }
+    },
+    {
+        "id": "e86a9c5f-b4dd-45c7-adb9-acc8d17f7299",
+        "text": "Across the dataset, how do strategic initiatives related to IT services affect corporate financial performance across different sectors?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Market Researcher interested in understanding market dynamics and challenges faced by different sectors.",
+            "task": "Research the demand for IT services and its correlation with corporate financial performance.",
+            "reasoning": "Exploring the relationship between strategic initiatives and IT service demand can provide insights into how companies adapt to market dynamics."
+        }
+    },
+    {
+        "id": "5b940336-1c4b-48ca-9c98-86ffc1ad36a0",
+        "text": "Across the dataset, how do ESG commitments correlate with revenue growth across different sectors?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Market Researcher interested in understanding market dynamics and challenges faced by different sectors.",
+            "task": "Examine the effects of ESG commitments on company performance and market perception.",
+            "reasoning": "This question addresses the relationship between ESG commitments and financial performance, which is crucial for understanding how these initiatives impact corporate health."
+        }
+    },
+    {
+        "id": "c23b70db-76ee-4caf-b0f0-0776fe9f59bc",
+        "text": "Across the dataset, what trends in operational efficiency are observed in companies with strong ESG commitments?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Market Researcher interested in understanding market dynamics and challenges faced by different sectors.",
+            "task": "Examine the effects of ESG commitments on company performance and market perception.",
+            "reasoning": "Understanding the operational efficiency in relation to ESG commitments can provide insights into how companies balance sustainability with performance.",
+            "is_representative": true
+        }
+    },
+    {
+        "id": "450ad765-95bf-489c-90cd-7e71b3a1b886",
+        "text": "Across the dataset, how do ESG commitments influence market perception and shareholder returns in various sectors?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Market Researcher interested in understanding market dynamics and challenges faced by different sectors.",
+            "task": "Examine the effects of ESG commitments on company performance and market perception.",
+            "reasoning": "Market perception is influenced by various factors, including ESG initiatives, making it important to explore how these commitments affect stakeholder views.",
+            "is_representative": true
+        }
+    },
+    {
+        "id": "923b2c8f-f7eb-4146-a53a-1f62baa61903",
+        "text": "Across the dataset, what strategic initiatives are commonly associated with companies that prioritize ESG commitments?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Market Researcher interested in understanding market dynamics and challenges faced by different sectors.",
+            "task": "Examine the effects of ESG commitments on company performance and market perception.",
+            "reasoning": "This question focuses on the strategic initiatives companies undertake in relation to their ESG commitments, which can reveal how these factors shape corporate strategies."
+        }
+    },
+    {
+        "id": "fc546054-8be1-43db-b2f6-ed48bf19334d",
+        "text": "Across the dataset, what are the key trends in refinancing performance metrics within the real estate sector?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Real Estate Analyst focused on assessing financial performance in the real estate sector.",
+            "task": "Analyze refinancing and leasing performance metrics to evaluate investment viability in real estate.",
+            "reasoning": "This question addresses the overall trends in refinancing within the real estate sector, which is crucial for the analyst's evaluation of investment viability."
+        }
+    },
+    {
+        "id": "cec4372d-f198-4a8e-9026-fa2c735038fb",
+        "text": "Across the dataset, how does leasing performance correlate with overall financial health in the real estate sector?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Real Estate Analyst focused on assessing financial performance in the real estate sector.",
+            "task": "Analyze refinancing and leasing performance metrics to evaluate investment viability in real estate.",
+            "reasoning": "Understanding the relationship between leasing performance and financial health is essential for assessing investment opportunities in real estate.",
+            "is_representative": true
+        }
+    },
+    {
+        "id": "ceac7b92-8f7b-43cd-96bb-9ea90d0717d9",
+        "text": "Across the dataset, what external factors have significantly influenced refinancing and leasing performance in the real estate sector?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Real Estate Analyst focused on assessing financial performance in the real estate sector.",
+            "task": "Analyze refinancing and leasing performance metrics to evaluate investment viability in real estate.",
+            "reasoning": "This question focuses on the impact of external factors on refinancing and leasing, which is important for a comprehensive analysis of investment risks.",
+            "is_representative": true
+        }
+    },
+    {
+        "id": "65420969-2303-4348-9783-f483e0eb7a0e",
+        "text": "Across the dataset, what strategic initiatives have been implemented to enhance refinancing and leasing performance in the real estate sector?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Real Estate Analyst focused on assessing financial performance in the real estate sector.",
+            "task": "Analyze refinancing and leasing performance metrics to evaluate investment viability in real estate.",
+            "reasoning": "Identifying strategic initiatives related to refinancing and leasing can provide insights into future investment opportunities and risks."
+        }
+    },
+    {
+        "id": "bcf922b2-a3d3-4f5e-9f82-d1525c798218",
+        "text": "Across the dataset, how do market dynamics influence financial performance in the real estate sector?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Real Estate Analyst focused on assessing financial performance in the real estate sector.",
+            "task": "Investigate the impact of market dynamics on property values and rental income.",
+            "reasoning": "This question addresses the relationship between market dynamics and financial outcomes, which is crucial for understanding property values and rental income in the real estate sector."
+        }
+    },
+    {
+        "id": "5f373384-c714-4feb-8d89-4d800b93db64",
+        "text": "Across the dataset, what role does operational efficiency play in determining property values in the real estate market?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Real Estate Analyst focused on assessing financial performance in the real estate sector.",
+            "task": "Investigate the impact of market dynamics on property values and rental income.",
+            "reasoning": "Understanding the connection between operational efficiency and property values can provide insights into how real estate firms can enhance their financial health.",
+            "is_representative": true
+        }
+    },
+    {
+        "id": "ae87e3e4-7422-466d-bd95-6c62a2cf15bc",
+        "text": "Across the dataset, what external factors are identified as influencing rental income in the real estate sector?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Real Estate Analyst focused on assessing financial performance in the real estate sector.",
+            "task": "Investigate the impact of market dynamics on property values and rental income.",
+            "reasoning": "This question focuses on the impact of external factors, such as economic conditions, which can significantly affect rental income and property valuations."
+        }
+    },
+    {
+        "id": "36b9023e-abf7-46cb-b1a2-0792482374a5",
+        "text": "Across the dataset, how do strategic initiatives correlate with changes in property values within the real estate market?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Real Estate Analyst focused on assessing financial performance in the real estate sector.",
+            "task": "Investigate the impact of market dynamics on property values and rental income.",
+            "reasoning": "Exploring the relationship between strategic initiatives and market performance can help assess how real estate companies adapt to changing market conditions.",
+            "is_representative": true
+        }
+    },
+    {
+        "id": "5917adde-a36b-404f-8ce4-7b520ebd7573",
+        "text": "Across the dataset, how do operational efficiency metrics correlate with financial performance in the real estate sector?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Real Estate Analyst focused on assessing financial performance in the real estate sector.",
+            "task": "Evaluate the financial health of real estate companies based on their operational efficiency and premium growth.",
+            "reasoning": "This question addresses the operational efficiency of real estate companies, which is crucial for assessing their financial health."
+        }
+    },
+    {
+        "id": "2682f048-67e6-45d5-9bd9-5fd9a8b82c2f",
+        "text": "Across the dataset, what trends in premium growth are observed among real estate companies and how do they relate to overall financial health?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Real Estate Analyst focused on assessing financial performance in the real estate sector.",
+            "task": "Evaluate the financial health of real estate companies based on their operational efficiency and premium growth.",
+            "reasoning": "Understanding premium growth is essential for evaluating the financial health of real estate companies, especially in relation to market dynamics.",
+            "is_representative": true
+        }
+    },
+    {
+        "id": "81c641b1-e971-41de-b049-06b1f17abd80",
+        "text": "Across the dataset, what external factors have influenced the financial health of real estate companies, particularly in terms of operational efficiency and premium growth?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Real Estate Analyst focused on assessing financial performance in the real estate sector.",
+            "task": "Evaluate the financial health of real estate companies based on their operational efficiency and premium growth.",
+            "reasoning": "This question focuses on the impact of external factors, such as COVID-19, which can significantly affect the financial performance of real estate companies."
+        }
+    },
+    {
+        "id": "e15dc15d-54c5-4c63-bf41-01f06efe1261",
+        "text": "Across the dataset, how do strategic initiatives in the real estate sector impact operational efficiency and premium growth?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Real Estate Analyst focused on assessing financial performance in the real estate sector.",
+            "task": "Evaluate the financial health of real estate companies based on their operational efficiency and premium growth.",
+            "reasoning": "Exploring the relationship between strategic initiatives and financial outcomes can provide insights into how real estate companies are navigating market challenges."
+        }
+    },
+    {
+        "id": "fffcd954-c4cb-4de3-bbc6-f4c378ab53f7",
+        "text": "Across the dataset, how does organic revenue growth vary among different sectors?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Business Development Manager looking to identify growth opportunities through acquisitions and partnerships.",
+            "task": "Identify potential acquisition targets based on organic revenue growth and market position.",
+            "reasoning": "This question helps the Business Development Manager understand the overall trends in organic revenue growth across different sectors, which is crucial for identifying potential acquisition targets."
+        }
+    },
+    {
+        "id": "cea3b396-c718-4f12-b4ce-bc5e1a1a50e8",
+        "text": "Across the dataset, what are the key indicators of market position that correlate with financial health?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Business Development Manager looking to identify growth opportunities through acquisitions and partnerships.",
+            "task": "Identify potential acquisition targets based on organic revenue growth and market position.",
+            "reasoning": "Understanding the relationship between market position and financial health is essential for the persona to evaluate potential acquisition targets effectively.",
+            "is_representative": true
+        }
+    },
+    {
+        "id": "6655250b-2359-4128-9706-74b12d256926",
+        "text": "Across the dataset, what strategic initiatives have been most effective in driving revenue growth?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Business Development Manager looking to identify growth opportunities through acquisitions and partnerships.",
+            "task": "Identify potential acquisition targets based on organic revenue growth and market position.",
+            "reasoning": "This question addresses the impact of strategic initiatives on growth, which can inform the Business Development Manager about successful strategies that could be replicated through acquisitions.",
+            "is_representative": true
+        }
+    },
+    {
+        "id": "74efaf2c-50a0-48bf-9092-6c10a87c5116",
+        "text": "Across the dataset, how have external factors like COVID-19 influenced the financial performance of companies in different sectors?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Business Development Manager looking to identify growth opportunities through acquisitions and partnerships.",
+            "task": "Identify potential acquisition targets based on organic revenue growth and market position.",
+            "reasoning": "Identifying the effects of external factors on financial performance can help the persona assess the stability and potential of acquisition targets in varying market conditions."
+        }
+    },
+    {
+        "id": "835261a3-17e1-472a-8122-ecb0ad2c28e5",
+        "text": "Across the dataset, how do strategic mergers correlate with improvements in revenue growth for companies?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Business Development Manager looking to identify growth opportunities through acquisitions and partnerships.",
+            "task": "Analyze the financial performance of companies that have successfully expanded through strategic mergers.",
+            "reasoning": "This question focuses on understanding the relationship between strategic mergers and financial performance, which is crucial for identifying growth opportunities."
+        }
+    },
+    {
+        "id": "b1912e0f-c031-452a-8acc-18dfde0739fb",
+        "text": "Across the dataset, what operational efficiencies are commonly reported by companies that have successfully merged?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Business Development Manager looking to identify growth opportunities through acquisitions and partnerships.",
+            "task": "Analyze the financial performance of companies that have successfully expanded through strategic mergers.",
+            "reasoning": "This question aims to explore the operational efficiencies gained through mergers, which can inform potential partnership strategies.",
+            "is_representative": true
+        }
+    },
+    {
+        "id": "3433f242-95a2-44d3-a177-f1b852720490",
+        "text": "Across the dataset, what external factors have significantly influenced the financial outcomes of companies after strategic mergers?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Business Development Manager looking to identify growth opportunities through acquisitions and partnerships.",
+            "task": "Analyze the financial performance of companies that have successfully expanded through strategic mergers.",
+            "reasoning": "Understanding the impact of external factors on financial performance post-merger is essential for assessing risks and opportunities in future acquisitions."
+        }
+    },
+    {
+        "id": "87ca086d-9df9-4b33-a543-84f3f48a3404",
+        "text": "Across the dataset, what strategic initiatives are frequently associated with successful market expansion following mergers?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Business Development Manager looking to identify growth opportunities through acquisitions and partnerships.",
+            "task": "Analyze the financial performance of companies that have successfully expanded through strategic mergers.",
+            "reasoning": "This question seeks to identify common strategic initiatives that lead to successful market expansion through mergers, which is relevant for the persona's task."
+        }
+    },
+    {
+        "id": "2ebfd9f4-8509-45d8-8202-3d30e0d80713",
+        "text": "Across the dataset, how do market challenges influence corporate strategies related to partnerships and collaborations?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Business Development Manager looking to identify growth opportunities through acquisitions and partnerships.",
+            "task": "Evaluate the impact of market challenges on potential business partnerships and collaborations.",
+            "reasoning": "Understanding how market challenges affect corporate strategies can help identify potential risks and opportunities in partnerships.",
+            "is_representative": true
+        }
+    },
+    {
+        "id": "c2f5c81f-2316-4a70-8bf4-2140bc05a744",
+        "text": "Across the dataset, what are the observed impacts of market dynamics on financial performance in relation to partnerships?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Business Development Manager looking to identify growth opportunities through acquisitions and partnerships.",
+            "task": "Evaluate the impact of market challenges on potential business partnerships and collaborations.",
+            "reasoning": "Evaluating the relationship between market dynamics and financial performance can provide insights into the viability of potential partnerships.",
+            "is_representative": true
+        }
+    },
+    {
+        "id": "64b41c78-36c6-4be0-bf0c-bcdd359148e5",
+        "text": "Across the dataset, what are the implications of external factors, such as COVID-19, on the formation of business partnerships?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Business Development Manager looking to identify growth opportunities through acquisitions and partnerships.",
+            "task": "Evaluate the impact of market challenges on potential business partnerships and collaborations.",
+            "reasoning": "Identifying the effects of external factors like COVID-19 on business operations can inform strategic decisions regarding collaborations."
+        }
+    },
+    {
+        "id": "f1e49202-addd-4225-a9ad-934552690a17",
+        "text": "Across the dataset, how do strategic initiatives address market challenges and create opportunities for partnerships?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Business Development Manager looking to identify growth opportunities through acquisitions and partnerships.",
+            "task": "Evaluate the impact of market challenges on potential business partnerships and collaborations.",
+            "reasoning": "Understanding the role of strategic initiatives in navigating market challenges can highlight opportunities for collaboration."
+        }
+    },
+    {
+        "id": "69e39e8d-c79b-45dd-bda7-146b398dc805",
+        "text": "Across the dataset, what are the key indicators of corporate financial health that can inform strategic decision-making?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Chief Financial Officer (CFO) responsible for overseeing financial strategy and performance within a corporation.",
+            "task": "Review financial performance reports to assess overall corporate health and identify areas for improvement.",
+            "reasoning": "This question addresses the overall financial health of corporations as indicated in the dataset, which is crucial for a CFO's assessment."
+        }
+    },
+    {
+        "id": "2aae56c9-b370-4b14-ad2e-b895123b0f6d",
+        "text": "Across the dataset, how have external factors, such as market dynamics and COVID-19, influenced corporate financial performance?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Chief Financial Officer (CFO) responsible for overseeing financial strategy and performance within a corporation.",
+            "task": "Review financial performance reports to assess overall corporate health and identify areas for improvement.",
+            "reasoning": "Understanding the impact of external factors is essential for a CFO to navigate challenges and opportunities in financial strategy.",
+            "is_representative": true
+        }
+    },
+    {
+        "id": "9ef64d59-46f4-4bbe-8ef0-e70e82e1d8b4",
+        "text": "Across the dataset, what operational efficiency trends are evident that could highlight potential areas for improvement in corporate strategy?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Chief Financial Officer (CFO) responsible for overseeing financial strategy and performance within a corporation.",
+            "task": "Review financial performance reports to assess overall corporate health and identify areas for improvement.",
+            "reasoning": "Identifying areas for improvement is a critical task for a CFO, and this question focuses on operational efficiency, a key aspect of financial performance.",
+            "is_representative": true
+        }
+    },
+    {
+        "id": "99693d21-3850-4128-849a-eb29485d26b7",
+        "text": "Across the dataset, what strategic mergers and acquisitions have been most impactful on corporate growth and financial results?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Chief Financial Officer (CFO) responsible for overseeing financial strategy and performance within a corporation.",
+            "task": "Review financial performance reports to assess overall corporate health and identify areas for improvement.",
+            "reasoning": "Mergers and acquisitions are significant strategic initiatives that can affect financial performance, making this question relevant for a CFO's review."
+        }
+    },
+    {
+        "id": "e8c81d79-7696-4a2f-a540-ef20319fd816",
+        "text": "Across the dataset, how do operational efficiency initiatives correlate with improvements in corporate financial health?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Chief Financial Officer (CFO) responsible for overseeing financial strategy and performance within a corporation.",
+            "task": "Develop strategies to enhance operational efficiency and increase shareholder returns.",
+            "reasoning": "Understanding the relationship between operational efficiency and financial health is crucial for a CFO aiming to enhance performance."
+        }
+    },
+    {
+        "id": "8bb8454b-9c51-4174-8e74-74398c0269d0",
+        "text": "Across the dataset, what strategic initiatives have been most effective in driving shareholder returns?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Chief Financial Officer (CFO) responsible for overseeing financial strategy and performance within a corporation.",
+            "task": "Develop strategies to enhance operational efficiency and increase shareholder returns.",
+            "reasoning": "Identifying the impact of strategic initiatives on shareholder returns can guide the CFO in decision-making."
+        }
+    },
+    {
+        "id": "b0813b09-96f3-4c05-b694-c591c38dd2ee",
+        "text": "Across the dataset, what external factors have significantly impacted corporate financial performance during recent market challenges?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Chief Financial Officer (CFO) responsible for overseeing financial strategy and performance within a corporation.",
+            "task": "Develop strategies to enhance operational efficiency and increase shareholder returns.",
+            "reasoning": "Recognizing the influence of external factors on financial performance is essential for developing robust strategies."
+        }
+    },
+    {
+        "id": "85a8f63b-d64d-4ddd-9dec-f9983acd1b51",
+        "text": "Across the dataset, how does revenue growth relate to operational improvements across different sectors?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Chief Financial Officer (CFO) responsible for overseeing financial strategy and performance within a corporation.",
+            "task": "Develop strategies to enhance operational efficiency and increase shareholder returns.",
+            "reasoning": "Exploring the connection between revenue growth and operational improvements can provide insights for enhancing efficiency."
+        }
+    },
+    {
+        "id": "060d1c43-e598-45c4-9162-3c396d0f3d1e",
+        "text": "Across the dataset, how does equity issuance correlate with revenue growth in various sectors?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Chief Financial Officer (CFO) responsible for overseeing financial strategy and performance within a corporation.",
+            "task": "Analyze the financial implications of equity issuance and its impact on corporate growth.",
+            "reasoning": "This question addresses the relationship between equity issuance and corporate growth, which is crucial for a CFO analyzing financial strategies."
+        }
+    },
+    {
+        "id": "049c2eaa-76f7-4942-93eb-5368d7a2d1e2",
+        "text": "Across the dataset, what operational efficiencies are commonly observed following equity issuance in corporations?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Chief Financial Officer (CFO) responsible for overseeing financial strategy and performance within a corporation.",
+            "task": "Analyze the financial implications of equity issuance and its impact on corporate growth.",
+            "reasoning": "Understanding the operational efficiency related to equity issuance can provide insights into its financial implications, which is relevant for a CFO's analysis."
+        }
+    },
+    {
+        "id": "47839f0a-9004-4a39-a4a5-ce1f8459a410",
+        "text": "Across the dataset, what strategic initiatives are typically associated with equity issuance and how do they influence corporate growth?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Chief Financial Officer (CFO) responsible for overseeing financial strategy and performance within a corporation.",
+            "task": "Analyze the financial implications of equity issuance and its impact on corporate growth.",
+            "reasoning": "This question focuses on the strategic initiatives that may accompany equity issuance, which is important for a CFO to consider in financial planning.",
+            "is_representative": true
+        }
+    },
+    {
+        "id": "1fa4d490-95f8-450a-97e0-a9620f538512",
+        "text": "Across the dataset, how do external factors, such as market challenges and economic conditions, affect the outcomes of equity issuance?",
+        "question_type": "activity_global",
+        "references": [
+            "Dataset description: The dataset primarily draws from financial performance reports, corporate strategy documents, and market analysis across various sectors. The prominent focus is on corporate financial health and growth, with subtopics including revenue growth, operational efficiency, and strategic initiatives. This central theme is linked to other areas such as mergers and acquisitions, market challenges, and the impact of external factors like COVID-19 on business operations. Main topics covered include revenue growth and demand for IT services, shareholder returns and operational improvements, underwriting operations and premium growth, digital offerings and asset management, refinancing and leasing performance in real estate, strategic mergers and equity issuance, market expansion through acquisitions, organic revenue growth across sectors, ESG commitments, sales growth driven by customer segments, and the effects of market dynamics on financial results."
+        ],
+        "attributes": {
+            "persona": "Chief Financial Officer (CFO) responsible for overseeing financial strategy and performance within a corporation.",
+            "task": "Analyze the financial implications of equity issuance and its impact on corporate growth.",
+            "reasoning": "The impact of external factors on equity issuance is vital for understanding its financial implications, especially in the context of market dynamics."
+        }
+    }
+]

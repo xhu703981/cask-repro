@@ -1,0 +1,51 @@
+process priority set to BelowNormal
+============================================================
+Self-Route K-only start smoke=True out=C:\Users\xhu70\Documents\adaptive-k\residual_k3_workspace\k_budgets\per_query_self_route_smoke.csv
+built jobs=6 smoke=True per_corpus={'ap_news': 2, 'podcast': 2, 'ect_qa': 2} K_seed=10 K_full=300
+resume: done=0 pending=6 workers=4
+progress 6/6 last=ect_qa/data_local/5d0f9247-eb8f-49d3-bebc-e94501706638 K=10 esc=0 err=
+wrote summary C:\Users\xhu70\Documents\adaptive-k\residual_k3_workspace\k_budgets\SUMMARY_self_route_smoke.md
+done in 4.6s rows=6 ok=6 path=C:\Users\xhu70\Documents\adaptive-k\residual_k3_workspace\k_budgets\per_query_self_route_smoke.csv
+process priority set to BelowNormal
+============================================================
+Self-Route K-only start smoke=False out=C:\Users\xhu70\Documents\adaptive-k\residual_k3_workspace\k_budgets\per_query_self_route.csv
+built jobs=360 smoke=False per_corpus={'ap_news': 120, 'podcast': 120, 'ect_qa': 120} K_seed=10 K_full=300
+resume: done=0 pending=360 workers=4
+progress 10/360 last=ap_news/data_local/631d0c7a-09b7-48e8-b505-7bd18baef12c K=10 esc=0 err=
+progress 20/360 last=ap_news/data_local/0a2677ca-0063-4550-af14-74430e7d3729 K=10 esc=0 err=
+progress 30/360 last=ap_news/activity_local/c6758cb0-3e30-49e9-8481-f70a4d90a086 K=300 esc=1 err=
+progress 40/360 last=ap_news/activity_local/cb93a02c-8619-49d7-ad8c-ebe5ec698933 K=300 esc=1 err=
+progress 50/360 last=ap_news/activity_local/e32c2946-5c49-4494-9056-d4bcc981106b K=300 esc=1 err=
+progress 60/360 last=ap_news/activity_local/b28745bc-c8c3-4023-ab74-85e2160a1af8 K=10 esc=0 err=
+progress 70/360 last=ap_news/data_global/0100a1ec-1653-4e10-9668-13a534dcfac2 K=300 esc=1 err=
+progress 80/360 last=ap_news/data_global/bc3b3ff2-0d25-40aa-9aa0-a50525819fa2 K=300 esc=1 err=
+progress 90/360 last=ap_news/activity_global/c02ad54d-b683-4584-bca8-f007a5bf96f6 K=300 esc=1 err=
+progress 100/360 last=ap_news/activity_global/47c16ee8-2565-429a-9121-66441611f7f4 K=300 esc=1 err=
+progress 110/360 last=ap_news/activity_global/61cb6445-1c61-47c8-a2cd-12429e85385c K=300 esc=1 err=
+progress 120/360 last=podcast/data_local/44334e1f-0170-4af3-80fb-16f194d80bfe K=10 esc=0 err=
+progress 130/360 last=podcast/data_local/b36f75f1-88a5-42b3-b0ea-95e4c3f9c440 K=300 esc=1 err=
+progress 140/360 last=podcast/data_local/e31f4ec5-37f8-4866-99f8-81d8c76f7c0a K=300 esc=1 err=
+progress 150/360 last=podcast/activity_local/6a949f1f-05d2-4b51-a167-446311ed065b K=300 esc=1 err=
+progress 160/360 last=podcast/activity_local/b3ef973a-e834-4157-8b40-427824d4784a K=300 esc=1 err=
+progress 170/360 last=podcast/activity_local/983b5883-3e26-4f87-a630-4f1e8edf80d4 K=300 esc=1 err=
+progress 180/360 last=podcast/activity_local/07f37545-ea48-4bb4-929b-70dc31d32833 K=300 esc=1 err=
+progress 190/360 last=podcast/data_global/806a1f48-0989-4dd4-85e5-b7fd4f91c576 K=10 esc=0 err=
+progress 200/360 last=podcast/data_global/310ce439-2e22-48e0-a252-23ef23df0a48 K=300 esc=1 err=
+progress 210/360 last=podcast/activity_global/d57ac7b7-c8cd-45ea-b469-76c6bb82ef8d K=300 esc=1 err=
+progress 220/360 last=podcast/activity_global/3d4894a4-7453-461e-9b0f-1ef707e5fd8e K=10 esc=0 err=
+progress 230/360 last=podcast/activity_global/5fca96f1-bd3b-47c0-b412-d65be9562af6 K=300 esc=1 err=
+progress 240/360 last=ect_qa/data_local/5d0f9247-eb8f-49d3-bebc-e94501706638 K=10 esc=0 err=
+progress 250/360 last=ect_qa/data_local/7c22cf89-f87d-444b-8e78-fd415dacc3bd K=10 esc=0 err=
+progress 260/360 last=ect_qa/data_local/c234ddaf-ecf0-49a5-ad28-fd46ce1c5da0 K=10 esc=0 err=
+progress 270/360 last=ect_qa/activity_local/8227af97-88a0-4678-ae61-c2dc20fbd521 K=300 esc=1 err=
+progress 280/360 last=ect_qa/activity_local/875b709e-ce97-4b7a-bf84-2b7bcb6323c5 K=300 esc=1 err=
+progress 290/360 last=ect_qa/activity_local/8843a7f4-e44e-490f-952e-e10e52ea2fd9 K=300 esc=1 err=
+progress 300/360 last=ect_qa/activity_local/3940db3e-b093-4852-9d5f-07fd27e37ead K=10 esc=0 err=
+progress 310/360 last=ect_qa/data_global/56017621-34fc-4547-9415-40955669b652 K=10 esc=0 err=
+progress 320/360 last=ect_qa/data_global/ce5834c7-a948-4c31-97ac-197f1e68e106 K=300 esc=1 err=
+progress 330/360 last=ect_qa/data_global/c9484f03-bdc0-4822-81ae-7db3051fefb3 K=300 esc=1 err=
+progress 340/360 last=ect_qa/activity_global/450ad765-95bf-489c-90cd-7e71b3a1b886 K=300 esc=1 err=
+progress 350/360 last=ect_qa/activity_global/5f373384-c714-4feb-8d89-4d800b93db64 K=300 esc=1 err=
+progress 360/360 last=ect_qa/activity_global/9ef64d59-46f4-4bbe-8ef0-e70e82e1d8b4 K=10 esc=0 err=
+wrote summary C:\Users\xhu70\Documents\adaptive-k\residual_k3_workspace\k_budgets\SUMMARY_self_route.md
+done in 90.6s rows=360 ok=360 path=C:\Users\xhu70\Documents\adaptive-k\residual_k3_workspace\k_budgets\per_query_self_route.csv

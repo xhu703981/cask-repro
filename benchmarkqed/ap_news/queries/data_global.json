@@ -1,0 +1,182 @@
+[
+  {
+    "id": "35d3938d-e259-4358-8617-fce66591dc58",
+    "text": "Across the dataset, what are the common factors influencing debates and legislative decisions on healthcare funding, eligibility, and service provision in different states and countries during 2023 and 2024?",
+    "question_type": "data_global",
+    "references": null
+  },
+  {
+    "id": "0df528c2-ed2c-4ed9-a386-4b3216c422f0",
+    "text": "Across the dataset, how do governors justify their positions on controversial policy issues affecting state governance and public welfare?",
+    "question_type": "data_global",
+    "references": null
+  },
+  {
+    "id": "3412692b-d57e-4dac-8b8e-f4f7138bad32",
+    "text": "Across the dataset, how has the diagnosis of excited delirium influenced law enforcement and medical interventions during police encounters?",
+    "question_type": "data_global",
+    "references": null
+  },
+  {
+    "id": "face650b-349c-4c72-85de-c6ae0f12f374",
+    "text": "Across the dataset, what are the common strategies employed to manage public duties when a prominent individual temporarily withdraws due to health concerns?",
+    "question_type": "data_global",
+    "references": null
+  },
+  {
+    "id": "adf3f9ae-c2ef-4e8a-99d9-a07044609112",
+    "text": "Across the dataset, what are the key legal and legislative challenges shaping abortion policy in the United States as of 2024?",
+    "question_type": "data_global",
+    "references": null
+  },
+  {
+    "id": "da0a1692-8778-43b1-b8d4-8484782a19e7",
+    "text": "Across the dataset, what are the main motivations and concerns surrounding changes in medical school enrollment policies?",
+    "question_type": "data_global",
+    "references": null
+  },
+  {
+    "id": "27ef4107-2be5-4ecd-84e7-ff4c5684cf0c",
+    "text": "Across the dataset, how do political party differences influence legislative decisions and policy outcomes?",
+    "question_type": "data_global",
+    "references": null
+  },
+  {
+    "id": "bf8ce0a7-3134-403b-a29a-f92bfbd9dd13",
+    "text": "Across the dataset, what are the common factors influencing governors' decisions to oppose or veto legislation in their states?",
+    "question_type": "data_global",
+    "references": null
+  },
+  {
+    "id": "bc0caee8-5be4-4a84-b7a4-7bcbdd6b044c",
+    "text": "Across the dataset, how do legal interpretations of embryo personhood vary in relation to embryos outside the uterus?",
+    "question_type": "data_global",
+    "references": null
+  },
+  {
+    "id": "3c01dd85-95e0-43ef-af8a-96ae0d417125",
+    "text": "Across the dataset, how do health issues of a reigning monarch influence the distribution and management of royal duties within the monarchy?",
+    "question_type": "data_global",
+    "references": null
+  },
+  {
+    "id": "1c10fdec-88f5-456a-a595-ab6c80f74397",
+    "text": "Across the dataset, how do public figures manage the balance between health recovery and resuming professional responsibilities?",
+    "question_type": "data_global",
+    "references": null
+  },
+  {
+    "id": "0100a1ec-1653-4e10-9668-13a534dcfac2",
+    "text": "Across the dataset, how do ethical considerations influence medical policies and practices affecting marginalized or vulnerable populations?",
+    "question_type": "data_global",
+    "references": null
+  },
+  {
+    "id": "4a1b348b-8f17-461b-8a66-ed71f3149572",
+    "text": "Across the dataset, how do the types and durations of hospitalizations reflect the severity and management of respiratory and other acute illnesses?",
+    "question_type": "data_global",
+    "references": null
+  },
+  {
+    "id": "6da2a4a6-390a-486b-be2b-16cccc86f212",
+    "text": "Across the dataset, what are the common factors influencing hospitalization and medical treatment decisions for high-profile individuals?",
+    "question_type": "data_global",
+    "references": null
+  },
+  {
+    "id": "29ce39c6-dea0-4371-94cc-802ed1f7eda4",
+    "text": "Across the dataset, how do recent state legislative actions reflect differing policy priorities and legal challenges in areas such as abortion, voting procedures, and healthcare?",
+    "question_type": "data_global",
+    "references": null
+  },
+  {
+    "id": "59dcec30-a597-4156-b5fa-c6c93e27bbcf",
+    "text": "Across the dataset, how do vaccination coverage trends impact the occurrence and spread of infectious disease outbreaks?",
+    "question_type": "data_global",
+    "references": null
+  },
+  {
+    "id": "87b60527-317d-429f-b870-b8ab8e27b540",
+    "text": "Across the dataset, what are the key challenges and priorities in securing funding for healthcare institutions and initiatives?",
+    "question_type": "data_global",
+    "references": null
+  },
+  {
+    "id": "bec6477e-545a-401f-84d2-ca595b251a45",
+    "text": "Across the dataset, how do different vulnerable populations experience and cope with the impacts of severe food crises?",
+    "question_type": "data_global",
+    "references": null
+  },
+  {
+    "id": "b98652a2-045a-444a-9fca-fabb1ebdc0f5",
+    "text": "Across the dataset, what role does racial disparity play in the outcomes of individuals subjected to sedative administration during police restraint?",
+    "question_type": "data_global",
+    "references": null
+  },
+  {
+    "id": "77cb35d3-14db-41d6-ba33-41de0facd221",
+    "text": "Across the dataset, how do recent legislative changes and policy debates reflect broader challenges and priorities in Minnesota's education system?",
+    "question_type": "data_global",
+    "references": null
+  },
+  {
+    "id": "bc3b3ff2-0d25-40aa-9aa0-a50525819fa2",
+    "text": "Across the dataset, what are the main factors that contribute to legislative disagreements on social and legal issues in southern states?",
+    "question_type": "data_global",
+    "references": null
+  },
+  {
+    "id": "2ede2584-5152-4b06-8e19-38f6c2f31463",
+    "text": "Across the dataset, how do state-level political dynamics influence the allocation and priorities of public health funding?",
+    "question_type": "data_global",
+    "references": null
+  },
+  {
+    "id": "dcd93a31-bc40-42d4-908b-bd88713e3ed9",
+    "text": "Across the dataset, how do political and administrative decisions influence the enforcement and prioritization of environmental regulations?",
+    "question_type": "data_global",
+    "references": null
+  },
+  {
+    "id": "6f9982ce-50ab-4efe-b916-c12745bb0db8",
+    "text": "Across the dataset, how do serious health diagnoses of high-profile individuals influence their professional responsibilities and public roles?",
+    "question_type": "data_global",
+    "references": null
+  },
+  {
+    "id": "51d75379-aa81-4318-9259-b543c796cd7c",
+    "text": "Across the dataset, what role does international travel play in the transmission dynamics of infectious diseases within a country?",
+    "question_type": "data_global",
+    "references": null
+  },
+  {
+    "id": "4d2fd95b-4903-405e-8dbf-8015fc5a918a",
+    "text": "Across the dataset, how do legal, governmental, and policy decisions impact access to reproductive health services and community healthcare in diverse regions?",
+    "question_type": "data_global",
+    "references": null
+  },
+  {
+    "id": "9da9d278-7624-436e-9241-810a9d95dda5",
+    "text": "Across the dataset, what are the common strategies and considerations for resuming public engagements after a period of illness?",
+    "question_type": "data_global",
+    "references": null
+  },
+  {
+    "id": "fcd95365-abf8-459a-a3af-dd30e0b50cd6",
+    "text": "Across the dataset, how have recent public health policies addressed emerging health crises and regulatory challenges at state, national, and international levels?",
+    "question_type": "data_global",
+    "references": null
+  },
+  {
+    "id": "fb7005e7-7bbc-4b5b-b51d-eba4c8bf39a1",
+    "text": "Across the dataset, what are the main constitutional debates and legislative actions influencing abortion laws and rights in various political and legal contexts?",
+    "question_type": "data_global",
+    "references": null
+  },
+  {
+    "id": "911ce989-53a4-4248-bbdd-1ccd1bc50dea",
+    "text": "Across the dataset, what are the implications of current legislative measures on the rights and protections of various demographic groups?",
+    "question_type": "data_global",
+    "references": null
+  }
+]

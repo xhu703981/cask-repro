@@ -1,0 +1,26 @@
+base:
+  name: geo_adaptive
+  answer_base_path: C:/Users/xhu70/Documents/adaptive-k/benchmarkqed/podcast/answers/geo_adaptive
+others:
+  - name: taguchi
+    answer_base_path: C:/Users/xhu70/Documents/adaptive-k/benchmarkqed/podcast/answers/taguchi
+  - name: fixed_5
+    answer_base_path: C:/Users/xhu70/Documents/adaptive-k/benchmarkqed/podcast/answers/fixed_5
+  - name: fixed_20
+    answer_base_path: C:/Users/xhu70/Documents/adaptive-k/benchmarkqed/podcast/answers/fixed_20
+  - name: fixed_100
+    answer_base_path: C:/Users/xhu70/Documents/adaptive-k/benchmarkqed/podcast/answers/fixed_100
+question_sets:
+  - data_local
+  - data_global
+  - activity_local
+  - activity_global
+
+trials: 4
+
+llm_config:
+  model: gpt-4o
+  auth_type: api_key
+  api_key: ${OPENAI_API_KEY}
+  llm_provider: openai.chat
+  concurrent_requests: 4

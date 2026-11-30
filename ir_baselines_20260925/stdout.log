@@ -1,0 +1,56 @@
+start 2026-09-25 16:48:02
+annotations queries=240 rows=84000
+{'ap_news': 120, 'podcast': 120}
+loaded residual-k3: 240 keys from per_query_k3.csv (col=K3)
+loaded Taguchi: 240 keys from per_query_taguchi.csv (col=K)
+loaded TAA-k-top350: 240 keys from per_query_taa_k_top350.csv (col=K)
+loaded surprise-top350: 240 keys from per_query_surprise_top350.csv (col=K)
+embeddings ap_news: docs=3037 queries=120
+embeddings podcast: docs=1829 queries=120
+usable queries=239
+skip_pool=1 skip_zero_rel=0 skip_missing_k=0
+  SKIP pool ('podcast', 'activity_global', '984197d5-64f0-4d42-9403-990bcac0d9a9', 'pool_mismatch')
+coverage ap_news: 120/120
+coverage podcast: 119/120
+cache entries=125650
+cache_miss_queries=0
+done in 1.1s
+ corpus          method             ranker   n     mean_k  precision   recall       f1
+ap_news        fixed-10 bge-reranker-v2-m3 120  10.000000   0.789167 0.221939 0.285560
+ap_news        fixed-50 bge-reranker-v2-m3 120  50.000000   0.557000 0.526488 0.427614
+ap_news       fixed-100 bge-reranker-v2-m3 120 100.000000   0.433417 0.674315 0.424337
+ap_news       fixed-300 bge-reranker-v2-m3 120 300.000000   0.271694 0.949632 0.364779
+ap_news           K_sup bge-reranker-v2-m3 120 106.600000   0.576429 0.637268 0.549233
+ap_news     residual-k3 bge-reranker-v2-m3 120  99.716667   0.496961 0.638816 0.459220
+ap_news         Taguchi bge-reranker-v2-m3 120  10.191667   0.807902 0.220834 0.277295
+ap_news    TAA-k-top350 bge-reranker-v2-m3 120  29.550000   0.658567 0.375570 0.367105
+ap_news surprise-top350 bge-reranker-v2-m3 120 166.875000   0.368804 0.775579 0.400498
+podcast        fixed-10 bge-reranker-v2-m3 119  10.000000   0.744538 0.100352 0.161203
+podcast        fixed-50 bge-reranker-v2-m3 119  50.000000   0.593613 0.340093 0.387417
+podcast       fixed-100 bge-reranker-v2-m3 119 100.000000   0.500168 0.530188 0.469577
+podcast       fixed-300 bge-reranker-v2-m3 119 300.000000   0.330168 0.937969 0.462397
+podcast           K_sup bge-reranker-v2-m3 119  93.109244   0.560531 0.461633 0.463090
+podcast     residual-k3 bge-reranker-v2-m3 119  68.882353   0.570078 0.402434 0.419663
+podcast         Taguchi bge-reranker-v2-m3 119   7.831933   0.757921 0.080574 0.134155
+podcast    TAA-k-top350 bge-reranker-v2-m3 119  35.058824   0.663724 0.234713 0.290174
+podcast surprise-top350 bge-reranker-v2-m3 119 162.378151   0.443968 0.673703 0.474756
+---
+ corpus          method ranker   n     mean_k  precision   recall       f1
+ap_news        fixed-10  dense 120  10.000000   0.708333 0.190781 0.246437
+ap_news        fixed-50  dense 120  50.000000   0.473333 0.431388 0.353193
+ap_news       fixed-100  dense 120 100.000000   0.384250 0.582244 0.369182
+ap_news       fixed-300  dense 120 300.000000   0.268389 0.935280 0.360263
+ap_news           K_sup  dense 120 106.600000   0.509791 0.558218 0.484351
+ap_news     residual-k3  dense 120  99.716667   0.444042 0.558458 0.404082
+ap_news         Taguchi  dense 120  10.191667   0.725566 0.195374 0.244104
+ap_news    TAA-k-top350  dense 120  29.550000   0.562295 0.300680 0.298372
+ap_news surprise-top350  dense 120 166.875000   0.343061 0.712916 0.370794
+podcast        fixed-10  dense 119  10.000000   0.582353 0.075001 0.122115
+podcast        fixed-50  dense 119  50.000000   0.441345 0.240115 0.280665
+podcast       fixed-100  dense 119 100.000000   0.396891 0.410107 0.368225
+podcast       fixed-300  dense 119 300.000000   0.316303 0.894941 0.442680
+podcast           K_sup  dense 119  93.109244   0.448687 0.363486 0.367495
+podcast     residual-k3  dense 119  68.882353   0.436292 0.297145 0.316039
+podcast         Taguchi  dense 119   7.831933   0.616218 0.062181 0.104752
+podcast    TAA-k-top350  dense 119  35.058824   0.476276 0.166650 0.203437
+podcast surprise-top350  dense 119 162.378151   0.371265 0.572509 0.400359

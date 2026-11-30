@@ -1,0 +1,132 @@
+[
+  {
+    "id": "c844efb7-3930-4f89-8df5-7b552164f683",
+    "text": "Across the dataset, what recurring themes emerge regarding the ethical dilemmas associated with advancements in AI technology?",
+    "question_type": "activity_global",
+    "references": [
+      "Dataset description: The dataset primarily draws from diverse sources, including discussions with tech leaders, educators, and industry professionals, as well as insights from historical advancements in computing. Its prominent focus is on the interdisciplinary nature of AI development, emphasizing the integration of fields such as philosophy, ethics, and economics to ensure human-centered benefits. Related subtopics include the role of AI in healthcare, advancements in AI technology, and the significance of data and computational power. Other interconnected areas include the importance of curiosity and creativity in technology and entrepreneurship, mentorship in STEM fields, and the challenges of scaling technology companies. Additionally, the dataset explores the potential of innovative solutions in drug development, the integration of AI in programming, and the emotional aspects of creative endeavors, such as music and performance, while also addressing the societal implications of technological evolution."
+    ],
+    "text_original": "Across the dataset, what ethical dilemmas are associated with the advancements in AI technology?",
+    "ksup0": 195.802891825423,
+    "K0": 196,
+    "scope": "global",
+    "qtype": "activity_global"
+  },
+  {
+    "id": "1754603c-be19-4392-ac31-bd4481d2c99a",
+    "text": "Across the dataset, how do various disciplines intersect to shape the ethical considerations in AI development?",
+    "question_type": "activity_global",
+    "references": [
+      "Dataset description: The dataset primarily draws from diverse sources, including discussions with tech leaders, educators, and industry professionals, as well as insights from historical advancements in computing. Its prominent focus is on the interdisciplinary nature of AI development, emphasizing the integration of fields such as philosophy, ethics, and economics to ensure human-centered benefits. Related subtopics include the role of AI in healthcare, advancements in AI technology, and the significance of data and computational power. Other interconnected areas include the importance of curiosity and creativity in technology and entrepreneurship, mentorship in STEM fields, and the challenges of scaling technology companies. Additionally, the dataset explores the potential of innovative solutions in drug development, the integration of AI in programming, and the emotional aspects of creative endeavors, such as music and performance, while also addressing the societal implications of technological evolution."
+    ],
+    "text_original": "Across the dataset, how do different disciplines contribute to the ethical considerations in AI development?",
+    "ksup0": 195.13793774963827,
+    "K0": 196,
+    "scope": "global",
+    "qtype": "activity_global"
+  },
+  {
+    "id": "c346c0f3-3176-45ca-b23b-8d82d157059a",
+    "text": "Across the dataset, how do various perspectives on mentorship shape interdisciplinary collaboration and contribute to the growth of tech startups?",
+    "question_type": "activity_global",
+    "references": [
+      "Dataset description: The dataset primarily draws from diverse sources, including discussions with tech leaders, educators, and industry professionals, as well as insights from historical advancements in computing. Its prominent focus is on the interdisciplinary nature of AI development, emphasizing the integration of fields such as philosophy, ethics, and economics to ensure human-centered benefits. Related subtopics include the role of AI in healthcare, advancements in AI technology, and the significance of data and computational power. Other interconnected areas include the importance of curiosity and creativity in technology and entrepreneurship, mentorship in STEM fields, and the challenges of scaling technology companies. Additionally, the dataset explores the potential of innovative solutions in drug development, the integration of AI in programming, and the emotional aspects of creative endeavors, such as music and performance, while also addressing the societal implications of technological evolution."
+    ],
+    "text_original": "Across the dataset, how does mentorship influence the interdisciplinary collaboration necessary for the growth of tech startups?",
+    "ksup0": 195.13382942198953,
+    "K0": 196,
+    "scope": "global",
+    "qtype": "activity_global"
+  },
+  {
+    "id": "1845217e-d75d-486d-b92c-f00da80e4f7f",
+    "text": "Across the dataset, what key historical advancements in AI have collectively shaped the ethical considerations surrounding its development and deployment?",
+    "question_type": "activity_global",
+    "references": [
+      "Dataset description: The dataset primarily draws from diverse sources, including discussions with tech leaders, educators, and industry professionals, as well as insights from historical advancements in computing. Its prominent focus is on the interdisciplinary nature of AI development, emphasizing the integration of fields such as philosophy, ethics, and economics to ensure human-centered benefits. Related subtopics include the role of AI in healthcare, advancements in AI technology, and the significance of data and computational power. Other interconnected areas include the importance of curiosity and creativity in technology and entrepreneurship, mentorship in STEM fields, and the challenges of scaling technology companies. Additionally, the dataset explores the potential of innovative solutions in drug development, the integration of AI in programming, and the emotional aspects of creative endeavors, such as music and performance, while also addressing the societal implications of technological evolution."
+    ],
+    "text_original": "Across the dataset, what historical advancements in AI have significantly influenced ethical considerations in its development?",
+    "ksup0": 191.84774273264995,
+    "K0": 192,
+    "scope": "global",
+    "qtype": "activity_global"
+  },
+  {
+    "id": "7a149ada-5fee-43cd-9ae7-42658e9a28ed",
+    "text": "Across the dataset, how do historical advancements in computing inform the ethical considerations in AI development across different episodes?",
+    "question_type": "activity_global",
+    "references": [
+      "Dataset description: The dataset primarily draws from diverse sources, including discussions with tech leaders, educators, and industry professionals, as well as insights from historical advancements in computing. Its prominent focus is on the interdisciplinary nature of AI development, emphasizing the integration of fields such as philosophy, ethics, and economics to ensure human-centered benefits. Related subtopics include the role of AI in healthcare, advancements in AI technology, and the significance of data and computational power. Other interconnected areas include the importance of curiosity and creativity in technology and entrepreneurship, mentorship in STEM fields, and the challenges of scaling technology companies. Additionally, the dataset explores the potential of innovative solutions in drug development, the integration of AI in programming, and the emotional aspects of creative endeavors, such as music and performance, while also addressing the societal implications of technological evolution."
+    ],
+    "text_original": "Across the dataset, how do historical advancements in computing intersect with ethical considerations in AI development?",
+    "ksup0": 180.7921240233958,
+    "K0": 181,
+    "scope": "global",
+    "qtype": "activity_global"
+  },
+  {
+    "id": "5900ae58-8ea9-4e92-8ac9-0fdfe80709fe",
+    "text": "Across the dataset, how do insights from philosophy and ethics shape the broader discourse on the implications of AI advancements and programming techniques?",
+    "question_type": "activity_global",
+    "references": [
+      "Dataset description: The dataset primarily draws from diverse sources, including discussions with tech leaders, educators, and industry professionals, as well as insights from historical advancements in computing. Its prominent focus is on the interdisciplinary nature of AI development, emphasizing the integration of fields such as philosophy, ethics, and economics to ensure human-centered benefits. Related subtopics include the role of AI in healthcare, advancements in AI technology, and the significance of data and computational power. Other interconnected areas include the importance of curiosity and creativity in technology and entrepreneurship, mentorship in STEM fields, and the challenges of scaling technology companies. Additionally, the dataset explores the potential of innovative solutions in drug development, the integration of AI in programming, and the emotional aspects of creative endeavors, such as music and performance, while also addressing the societal implications of technological evolution."
+    ],
+    "text_original": "Across the dataset, how do insights from philosophy and ethics influence advancements in AI programming techniques?",
+    "ksup0": 179.94410496320393,
+    "K0": 180,
+    "scope": "global",
+    "qtype": "activity_global"
+  },
+  {
+    "id": "da28abfe-d3d1-490c-a52c-ced91adc792b",
+    "text": "Across the dataset, how do various disciplines, including philosophy and ethics, collectively shape the perspectives on AI integration in software development?",
+    "question_type": "activity_global",
+    "references": [
+      "Dataset description: The dataset primarily draws from diverse sources, including discussions with tech leaders, educators, and industry professionals, as well as insights from historical advancements in computing. Its prominent focus is on the interdisciplinary nature of AI development, emphasizing the integration of fields such as philosophy, ethics, and economics to ensure human-centered benefits. Related subtopics include the role of AI in healthcare, advancements in AI technology, and the significance of data and computational power. Other interconnected areas include the importance of curiosity and creativity in technology and entrepreneurship, mentorship in STEM fields, and the challenges of scaling technology companies. Additionally, the dataset explores the potential of innovative solutions in drug development, the integration of AI in programming, and the emotional aspects of creative endeavors, such as music and performance, while also addressing the societal implications of technological evolution."
+    ],
+    "text_original": "Across the dataset, how do different fields such as philosophy and ethics influence the integration of AI in software development?",
+    "ksup0": 176.0768770981134,
+    "K0": 177,
+    "scope": "global",
+    "qtype": "activity_global"
+  },
+  {
+    "id": "1d935dc6-a178-495b-8de1-c5c65a8a9155",
+    "text": "Across the dataset, what interdisciplinary influences are identified that shape global trends in data usage across various AI technologies?",
+    "question_type": "activity_global",
+    "references": [
+      "Dataset description: The dataset primarily draws from diverse sources, including discussions with tech leaders, educators, and industry professionals, as well as insights from historical advancements in computing. Its prominent focus is on the interdisciplinary nature of AI development, emphasizing the integration of fields such as philosophy, ethics, and economics to ensure human-centered benefits. Related subtopics include the role of AI in healthcare, advancements in AI technology, and the significance of data and computational power. Other interconnected areas include the importance of curiosity and creativity in technology and entrepreneurship, mentorship in STEM fields, and the challenges of scaling technology companies. Additionally, the dataset explores the potential of innovative solutions in drug development, the integration of AI in programming, and the emotional aspects of creative endeavors, such as music and performance, while also addressing the societal implications of technological evolution."
+    ],
+    "text_original": "Across the dataset, what interdisciplinary influences are identified that shape trends in data usage within AI technologies?",
+    "ksup0": 171.2512292524003,
+    "K0": 172,
+    "scope": "global",
+    "qtype": "activity_global"
+  },
+  {
+    "id": "c57e289f-552d-4295-86d4-82b6cc09450e",
+    "text": "Across the dataset, what recurring themes regarding the societal implications of AI development emerge that could guide the learning journey of an AI programmer?",
+    "question_type": "activity_global",
+    "references": [
+      "Dataset description: The dataset primarily draws from diverse sources, including discussions with tech leaders, educators, and industry professionals, as well as insights from historical advancements in computing. Its prominent focus is on the interdisciplinary nature of AI development, emphasizing the integration of fields such as philosophy, ethics, and economics to ensure human-centered benefits. Related subtopics include the role of AI in healthcare, advancements in AI technology, and the significance of data and computational power. Other interconnected areas include the importance of curiosity and creativity in technology and entrepreneurship, mentorship in STEM fields, and the challenges of scaling technology companies. Additionally, the dataset explores the potential of innovative solutions in drug development, the integration of AI in programming, and the emotional aspects of creative endeavors, such as music and performance, while also addressing the societal implications of technological evolution."
+    ],
+    "text_original": "Across the dataset, what societal implications of AI development are discussed that could inform further learning for an AI programmer?",
+    "ksup0": 168.72944454248557,
+    "K0": 169,
+    "scope": "global",
+    "qtype": "activity_global"
+  },
+  {
+    "id": "9b581608-7351-448a-af46-3bddfd68393f",
+    "text": "Across the dataset, what trends and themes emerge regarding the application of AI programming techniques in various sectors, including healthcare and drug development?",
+    "question_type": "activity_global",
+    "references": [
+      "Dataset description: The dataset primarily draws from diverse sources, including discussions with tech leaders, educators, and industry professionals, as well as insights from historical advancements in computing. Its prominent focus is on the interdisciplinary nature of AI development, emphasizing the integration of fields such as philosophy, ethics, and economics to ensure human-centered benefits. Related subtopics include the role of AI in healthcare, advancements in AI technology, and the significance of data and computational power. Other interconnected areas include the importance of curiosity and creativity in technology and entrepreneurship, mentorship in STEM fields, and the challenges of scaling technology companies. Additionally, the dataset explores the potential of innovative solutions in drug development, the integration of AI in programming, and the emotional aspects of creative endeavors, such as music and performance, while also addressing the societal implications of technological evolution."
+    ],
+    "text_original": "Across the dataset, what advancements in AI programming techniques are highlighted in the context of healthcare and drug development?",
+    "ksup0": 166.79148818405554,
+    "K0": 167,
+    "scope": "global",
+    "qtype": "activity_global"
+  }
+]

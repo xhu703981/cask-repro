@@ -1,0 +1,73 @@
+SMOKE ect_qa/data_local/5d0f9247-eb8f-49d3-bebc-e94501706638: {'K': 300, 'kneedle_topn': 2968, 'window_min': 2864, 'window_max': 3072, 'window_radius': 104, 'candidate_pool': 3148, 'raw_topn': 3023, 'clipped_to_max': 1}
+Target keys from per_query_k3.csv: 360
+ap_news pool=full N=3037
+  progress 20/360 (0.23 q/s, ETA 24.2 min)
+  data_local: done
+  progress 40/360 (0.26 q/s, ETA 20.6 min)
+  progress 60/360 (0.24 q/s, ETA 20.6 min)
+  activity_local: done
+  progress 80/360 (0.25 q/s, ETA 19.0 min)
+  data_global: done
+  progress 100/360 (0.25 q/s, ETA 17.0 min)
+  progress 120/360 (0.26 q/s, ETA 15.4 min)
+  activity_global: done
+podcast pool=full N=1829
+  progress 140/360 (0.28 q/s, ETA 13.2 min)
+  data_local: done
+  progress 160/360 (0.29 q/s, ETA 11.4 min)
+  progress 180/360 (0.30 q/s, ETA 9.8 min)
+  activity_local: done
+  progress 200/360 (0.31 q/s, ETA 8.5 min)
+  data_global: done
+  progress 220/360 (0.31 q/s, ETA 7.5 min)
+  progress 240/360 (0.31 q/s, ETA 6.5 min)
+  activity_global: done
+ect_qa pool=full N=3148
+  progress 260/360 (0.30 q/s, ETA 5.5 min)
+  data_local: done
+  progress 280/360 (0.29 q/s, ETA 4.5 min)
+  progress 300/360 (0.29 q/s, ETA 3.5 min)
+  activity_local: done
+  progress 320/360 (0.28 q/s, ETA 2.4 min)
+  data_global: done
+  progress 340/360 (0.28 q/s, ETA 1.2 min)
+  progress 360/360 (0.28 q/s, ETA 0.0 min)
+  activity_global: done
+Wrote C:\Users\xhu70\Documents\adaptive-k\residual_k3_workspace\k_budgets\per_query_taa_k.csv (360 rows); mean K=300.00; K==300: 360/360; elapsed 21.7 min
+Wrote C:\Users\xhu70\Documents\adaptive-k\residual_k3_workspace\k_budgets\SUMMARY_taa_k.md
+Emitting top-350 variant (clip=360/360, also_top350=False)
+ap_news pool=top-350 of N=3037
+  progress 20/360 (1.07 q/s, ETA 5.3 min)
+  data_local: done
+  progress 40/360 (1.13 q/s, ETA 4.7 min)
+  progress 60/360 (1.12 q/s, ETA 4.5 min)
+  activity_local: done
+  progress 80/360 (1.07 q/s, ETA 4.3 min)
+  data_global: done
+  progress 100/360 (1.06 q/s, ETA 4.1 min)
+  progress 120/360 (1.07 q/s, ETA 3.7 min)
+  activity_global: done
+podcast pool=top-350 of N=1829
+  progress 140/360 (1.09 q/s, ETA 3.4 min)
+  data_local: done
+  progress 160/360 (1.10 q/s, ETA 3.0 min)
+  progress 180/360 (1.09 q/s, ETA 2.7 min)
+  activity_local: done
+  progress 200/360 (1.08 q/s, ETA 2.5 min)
+  data_global: done
+  progress 220/360 (1.07 q/s, ETA 2.2 min)
+  progress 240/360 (1.07 q/s, ETA 1.9 min)
+  activity_global: done
+ect_qa pool=top-350 of N=3148
+  progress 260/360 (1.06 q/s, ETA 1.6 min)
+  data_local: done
+  progress 280/360 (1.05 q/s, ETA 1.3 min)
+  progress 300/360 (1.05 q/s, ETA 1.0 min)
+  activity_local: done
+  progress 320/360 (1.05 q/s, ETA 0.6 min)
+  data_global: done
+  progress 340/360 (1.06 q/s, ETA 0.3 min)
+  progress 360/360 (1.07 q/s, ETA 0.0 min)
+  activity_global: done
+Wrote C:\Users\xhu70\Documents\adaptive-k\residual_k3_workspace\k_budgets\per_query_taa_k_top350.csv (360 rows); mean K=30.93; K==300: 8/360; elapsed 5.6 min
+Wrote C:\Users\xhu70\Documents\adaptive-k\residual_k3_workspace\k_budgets\SUMMARY_taa_k_top350.md

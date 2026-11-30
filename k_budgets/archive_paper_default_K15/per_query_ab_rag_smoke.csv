@@ -1,0 +1,2 @@
+corpus,qtype,scope,question_id,K,iterations_used,stop_reason,final_conf,c_tok,c_con,v_ret,K0,k_step,T_max,tau,candidate_pool,model,signal1_kind
+ap_news,data_local,local,fbfde739-1902-4b2d-bc37-1057036779f1,15,3,budget_exhausted,0.3024,0.3333,0.8617,0.1039,5,5,3,0.6,350,google/gemini-2.5-flash,self_consistency

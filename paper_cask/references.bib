@@ -1,0 +1,394 @@
+% Verified 2026-09-30 against arXiv / ACL Anthology / ACM DL / publisher pages.
+% See RELATED_WORK_NOTES.md for what each entry is used for.
+
+%% ---------- Data, query generation, evaluation framework ----------
+@misc{edge2024graphrag,
+  title         = {From Local to Global: A Graph {RAG} Approach to Query-Focused Summarization},
+  author        = {Edge, Darren and Trinh, Ha and Cheng, Newman and Bradley, Joshua and Chao, Alex and Mody, Apurva and Truitt, Steven and Metropolitansky, Dasha and Ness, Robert Osazuwa and Larson, Jonathan},
+  year          = {2024},
+  eprint        = {2404.16130},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL}
+}
+
+@misc{edge2025benchmarkqed,
+  title        = {{BenchmarkQED}: Automated Benchmarking of {RAG} Systems},
+  author       = {Edge, Darren and Trinh, Ha and Morales Esquivel, Andres and Larson, Jonathan},
+  year         = {2025},
+  howpublished = {Microsoft Research Blog, \url{https://www.microsoft.com/en-us/research/blog/benchmarkqed-automated-benchmarking-of-rag-systems/}},
+  note         = {Software: \url{https://github.com/microsoft/benchmark-qed}}
+}
+
+@misc{han2025tgrag,
+  title         = {{RAG} Meets Temporal Graphs: Time-Sensitive Modeling and Retrieval for Evolving Knowledge},
+  author        = {Han, Jiale and Cheung, Austin and Wei, Yubai and Yu, Zheng and Wang, Xusheng and Zhu, Bing and Yang, Yi},
+  year          = {2025},
+  eprint        = {2510.13590},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  note          = {Introduces the ECT-QA earnings-call corpus}
+}
+
+%% ---------- Baselines: adaptive retrieval depth ----------
+@inproceedings{taguchi2025adaptivek,
+  title     = {Efficient Context Selection for Long-Context {QA}: No Tuning, No Iteration, Just Adaptive-$k$},
+  author    = {Taguchi, Chihiro and Maekawa, Seiji and Bhutani, Nikita},
+  booktitle = {Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing},
+  year      = {2025},
+  note      = {arXiv:2506.08479}
+}
+
+@misc{song2026taak,
+  title         = {Tail-Aware Adaptive-$k$: Query-Adaptive Context Selection for Retrieval-Augmented Generation},
+  author        = {Song, Ziyu and Fang, Jiaming and Li, Kuangyu and Xia, Tuo and Wang, Chuanpeng},
+  year          = {2026},
+  eprint        = {2606.11907},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.IR},
+  note          = {Accepted at ECML PKDD 2026}
+}
+
+@inproceedings{bahri2023surprise,
+  title     = {Surprise: Result List Truncation via Extreme Value Theory},
+  author    = {Bahri, Dara and Zheng, Che and Tay, Yi and Metzler, Donald and Tomkins, Andrew},
+  booktitle = {Proceedings of the 46th International ACM SIGIR Conference on Research and Development in Information Retrieval},
+  year      = {2023},
+  doi       = {10.1145/3539618.3592066}
+}
+
+@inproceedings{li2024selfroute,
+  title     = {Retrieval Augmented Generation or Long-Context {LLM}s? A Comprehensive Study and Hybrid Approach},
+  author    = {Li, Zhuowan and Li, Cheng and Zhang, Mingyang and Mei, Qiaozhu and Bendersky, Michael},
+  booktitle = {Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing: Industry Track},
+  pages     = {881--893},
+  year      = {2024},
+  url       = {https://aclanthology.org/2024.emnlp-industry.66/}
+}
+
+%% ---------- Ranked-list truncation and re-ranking depth ----------
+@inproceedings{lien2019bicut,
+  title     = {An Assumption-Free Approach to the Dynamic Truncation of Ranked Lists},
+  author    = {Lien, Yen-Chieh and Cohen, Daniel and Croft, W. Bruce},
+  booktitle = {Proceedings of the 2019 ACM SIGIR International Conference on Theory of Information Retrieval},
+  year      = {2019},
+  note      = {BiCut}
+}
+
+@inproceedings{bahri2020choppy,
+  title     = {Choppy: Cut Transformer for Ranked List Truncation},
+  author    = {Bahri, Dara and Tay, Yi and Zheng, Che and Metzler, Donald and Tomkins, Andrew},
+  booktitle = {Proceedings of the 43rd International ACM SIGIR Conference on Research and Development in Information Retrieval},
+  year      = {2020},
+  doi       = {10.1145/3397271.3401188}
+}
+
+@inproceedings{wu2021attncut,
+  title     = {Learning to Truncate Ranked Lists for Information Retrieval},
+  author    = {Wu, Chen and Zhang, Ruqing and Guo, Jiafeng and Fan, Yixing and Lan, Yanyan and Cheng, Xueqi},
+  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
+  volume    = {35},
+  number    = {5},
+  pages     = {4453--4461},
+  year      = {2021},
+  doi       = {10.1609/aaai.v35i5.16572},
+  note      = {AttnCut}
+}
+
+@inproceedings{meng2024rlt,
+  title     = {Ranked List Truncation for Large Language Model-based Re-Ranking},
+  author    = {Meng, Chuan and Arabzadeh, Negar and Askari, Arian and Aliannejadi, Mohammad and de Rijke, Maarten},
+  booktitle = {Proceedings of the 47th International ACM SIGIR Conference on Research and Development in Information Retrieval},
+  pages     = {141--151},
+  year      = {2024},
+  doi       = {10.1145/3626772.3657864}
+}
+
+@inproceedings{huo2026rerankdepth,
+  title     = {Optimal Re-Ranking Depth},
+  author    = {Huo, Siqing and Parry, Andrew and Ganguly, Debasis and Clarke, Charles L. A.},
+  pages     = {3799--3804},
+  booktitle = {Proceedings of the 49th International ACM SIGIR Conference on Research and Development in Information Retrieval},
+  year      = {2026},
+  doi       = {10.1145/3805712.3809953}
+}
+
+@misc{repantis2026tools,
+  title         = {How Many Tools Should an {LLM} Agent See? A Chance-Corrected Answer},
+  author        = {Repantis, Vyzantinos and Gawde, Ameya and Singh, Harshvardhan and Blackwell, II, Joey},
+  year          = {2026},
+  eprint        = {2605.24660},
+  archivePrefix = {arXiv}
+}
+
+@misc{zhang2026eahr,
+  title         = {Exact Adaptive Hybrid Retrieval Without Fixed Top-{L} Cutoffs},
+  author        = {Zhang, Chunran},
+  year          = {2026},
+  eprint        = {2608.07152},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.IR}
+}
+
+%% ---------- Adaptive / dynamic RAG ----------
+@inproceedings{asai2024selfrag,
+  title     = {Self-{RAG}: Learning to Retrieve, Generate, and Critique through Self-Reflection},
+  author    = {Asai, Akari and Wu, Zeqiu and Wang, Yizhong and Sil, Avirup and Hajishirzi, Hannaneh},
+  booktitle = {The Twelfth International Conference on Learning Representations},
+  year      = {2024}
+}
+
+@inproceedings{jeong2024adaptiverag,
+  title     = {Adaptive-{RAG}: Learning to Adapt Retrieval-Augmented Large Language Models through Question Complexity},
+  author    = {Jeong, Soyeong and Baek, Jinheon and Cho, Sukmin and Hwang, Sung Ju and Park, Jong C.},
+  booktitle = {Proceedings of the 2024 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers)},
+  year      = {2024},
+  url       = {https://aclanthology.org/2024.naacl-long.389/}
+}
+
+@inproceedings{su2024dragin,
+  title     = {{DRAGIN}: Dynamic Retrieval Augmented Generation based on the Real-time Information Needs of Large Language Models},
+  author    = {Su, Weihang and Tang, Yichen and Ai, Qingyao and Wu, Zhijing and Liu, Yiqun},
+  booktitle = {Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)},
+  year      = {2024},
+  url       = {https://aclanthology.org/2024.acl-long.702/}
+}
+
+@inproceedings{sun2025dynamicrag,
+  title     = {{DynamicRAG}: Leveraging Outputs of Large Language Model as Feedback for Dynamic Reranking in Retrieval-Augmented Generation},
+  author    = {Sun, Jiashuo and Zhong, Xianrui and Zhou, Sizhe and Han, Jiawei},
+  booktitle = {Advances in Neural Information Processing Systems},
+  year      = {2025},
+  note      = {arXiv:2505.07233}
+}
+
+@misc{meng2025dps,
+  title         = {From Ranking to Selection: A Simple but Efficient Dynamic Passage Selector for Retrieval Augmented Generation},
+  author        = {Meng, Siyuan and Liu, Junming and Chen, Yirong and Mao, Song and Cai, Pinlong and Yan, Guohang and Shi, Botian and Wang, Ding},
+  year          = {2025},
+  eprint        = {2508.09497},
+  archivePrefix = {arXiv}
+}
+
+@article{liu2024lost,
+  title   = {Lost in the Middle: How Language Models Use Long Contexts},
+  author  = {Liu, Nelson F. and Lin, Kevin and Hewitt, John and Paranjape, Ashwin and Bevilacqua, Michele and Petroni, Fabio and Liang, Percy},
+  journal = {Transactions of the Association for Computational Linguistics},
+  volume  = {12},
+  pages   = {157--173},
+  year    = {2024},
+  url     = {https://aclanthology.org/2024.tacl-1.9/}
+}
+
+%% ---------- Query performance prediction (score-distribution signals) ----------
+@inproceedings{cronen2002clarity,
+  title     = {Predicting Query Performance},
+  author    = {Cronen-Townsend, Steve and Zhou, Yun and Croft, W. Bruce},
+  booktitle = {Proceedings of the 25th Annual International ACM SIGIR Conference on Research and Development in Information Retrieval},
+  year      = {2002},
+  doi       = {10.1145/564376.564429}
+}
+
+@inproceedings{zhou2007wig,
+  title     = {Query Performance Prediction in Web Search Environments},
+  author    = {Zhou, Yun and Croft, W. Bruce},
+  booktitle = {Proceedings of the 30th Annual International ACM SIGIR Conference on Research and Development in Information Retrieval},
+  year      = {2007}
+}
+
+@article{shtok2012nqc,
+  title   = {Predicting Query Performance by Query-Drift Estimation},
+  author  = {Shtok, Anna and Kurland, Oren and Carmel, David and Raiber, Fiana and Markovits, Gad},
+  journal = {ACM Transactions on Information Systems},
+  volume  = {30},
+  number  = {2},
+  year    = {2012}
+}
+
+%% ---------- Embedding geometry / common component ----------
+@inproceedings{arora2017sif,
+  title     = {A Simple but Tough-to-Beat Baseline for Sentence Embeddings},
+  author    = {Arora, Sanjeev and Liang, Yingyu and Ma, Tengyu},
+  booktitle = {International Conference on Learning Representations},
+  year      = {2017}
+}
+
+@inproceedings{mu2018allbutthetop,
+  title     = {All-but-the-Top: Simple and Effective Postprocessing for Word Representations},
+  author    = {Mu, Jiaqi and Viswanath, Pramod},
+  booktitle = {International Conference on Learning Representations},
+  year      = {2018}
+}
+
+@inproceedings{ethayarajh2019contextual,
+  title     = {How Contextual are Contextualized Word Representations? Comparing the Geometry of {BERT}, {ELMo}, and {GPT-2} Embeddings},
+  author    = {Ethayarajh, Kawin},
+  booktitle = {Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP)},
+  pages     = {55--65},
+  year      = {2019},
+  url       = {https://aclanthology.org/D19-1006/}
+}
+
+%% ---------- Models ----------
+@inproceedings{zhang2024mgte,
+  title     = {{mGTE}: Generalized Long-Context Text Representation and Reranking Models for Multilingual Text Retrieval},
+  author    = {Zhang, Xin and Zhang, Yanzhao and Long, Dingkun and Xie, Wen and Dai, Ziqi and Tang, Jialong and Lin, Huan and Yang, Baosong and Xie, Pengjun and Huang, Fei and Zhang, Meishan and Li, Wenjie and Zhang, Min},
+  booktitle = {Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing: Industry Track},
+  year      = {2024},
+  note      = {arXiv:2407.19669. Covers gte-large-en-v1.5 and gte-multilingual-base}
+}
+
+@inproceedings{chen2024m3,
+  title     = {{M3-Embedding}: Multi-Linguality, Multi-Functionality, Multi-Granularity Text Embeddings Through Self-Knowledge Distillation},
+  author    = {Chen, Jianlyu and Xiao, Shitao and Zhang, Peitian and Luo, Kun and Lian, Defu and Liu, Zheng},
+  booktitle = {Findings of the Association for Computational Linguistics: ACL 2024},
+  pages     = {2318--2335},
+  year      = {2024},
+  url       = {https://aclanthology.org/2024.findings-acl.137/}
+}
+
+@misc{zhang2025qwen3emb,
+  title         = {{Qwen3 Embedding}: Advancing Text Embedding and Reranking Through Foundation Models},
+  author        = {Zhang, Yanzhao and Li, Mingxin and Long, Dingkun and Zhang, Xin and Lin, Huan and Yang, Baosong and Xie, Pengjun and Yang, An and Liu, Dayiheng and Lin, Junyang and Huang, Fei and Zhou, Jingren},
+  year          = {2025},
+  eprint        = {2506.05176},
+  archivePrefix = {arXiv}
+}
+
+@misc{comanici2025gemini25,
+  title         = {Gemini 2.5: Pushing the Frontier with Advanced Reasoning, Multimodality, Long Context, and Next Generation Agentic Capabilities},
+  author        = {Comanici, Gheorghe and others},
+  year          = {2025},
+  eprint        = {2507.06261},
+  archivePrefix = {arXiv}
+}
+
+%% ---------- Retrieval components ----------
+@inproceedings{cormack2009rrf,
+  title     = {Reciprocal Rank Fusion Outperforms Condorcet and Individual Rank Learning Methods},
+  author    = {Cormack, Gordon V. and Clarke, Charles L. A. and Buettcher, Stefan},
+  booktitle = {Proceedings of the 32nd International ACM SIGIR Conference on Research and Development in Information Retrieval},
+  year      = {2009}
+}
+
+@article{robertson2009bm25,
+  title   = {The Probabilistic Relevance Framework: {BM25} and Beyond},
+  author  = {Robertson, Stephen and Zaragoza, Hugo},
+  journal = {Foundations and Trends in Information Retrieval},
+  volume  = {3},
+  number  = {4},
+  pages   = {333--389},
+  year    = {2009}
+}
+
+%% ---------- LLM judges and LLM relevance labels ----------
+@inproceedings{zheng2023judge,
+  title     = {Judging {LLM}-as-a-Judge with {MT-Bench} and Chatbot Arena},
+  author    = {Zheng, Lianmin and Chiang, Wei-Lin and Sheng, Ying and Zhuang, Siyuan and Wu, Zhanghao and Zhuang, Yonghao and Lin, Zi and Li, Zhuohan and Li, Dacheng and Xing, Eric P. and Zhang, Hao and Gonzalez, Joseph E. and Stoica, Ion},
+  booktitle = {Advances in Neural Information Processing Systems (Datasets and Benchmarks Track)},
+  year      = {2023}
+}
+
+@inproceedings{thomas2024llmrel,
+  title     = {Large Language Models Can Accurately Predict Searcher Preferences},
+  author    = {Thomas, Paul and Spielman, Seth and Craswell, Nick and Mitra, Bhaskar},
+  booktitle = {Proceedings of the 47th International ACM SIGIR Conference on Research and Development in Information Retrieval},
+  pages     = {1930--1940},
+  year      = {2024}
+}
+
+@misc{upadhyay2024umbrela,
+  title         = {{UMBRELA}: {UM}brela is the (Open-Source Reproduction of the) {B}ing {REL}evance Assessor},
+  author        = {Upadhyay, Shivani and Pradeep, Ronak and Thakur, Nandan and Craswell, Nick and Lin, Jimmy},
+  year          = {2024},
+  eprint        = {2406.06519},
+  archivePrefix = {arXiv}
+}
+
+@misc{clarke2024llmrelcant,
+  title         = {{LLM}-based Relevance Assessment Still Can't Replace Human Relevance Assessment},
+  author        = {Clarke, Charles L. A. and Dietz, Laura},
+  year          = {2024},
+  eprint        = {2412.17156},
+  archivePrefix = {arXiv}
+}
+
+%% ---------- Statistics ----------
+@article{holm1979,
+  title   = {A Simple Sequentially Rejective Multiple Test Procedure},
+  author  = {Holm, Sture},
+  journal = {Scandinavian Journal of Statistics},
+  volume  = {6},
+  number  = {2},
+  pages   = {65--70},
+  year    = {1979}
+}
+
+@article{efron1979bootstrap,
+  title   = {Bootstrap Methods: Another Look at the Jackknife},
+  author  = {Efron, Bradley},
+  journal = {The Annals of Statistics},
+  volume  = {7},
+  number  = {1},
+  pages   = {1--26},
+  year    = {1979}
+}
+
+@article{cohen1960kappa,
+  title   = {A Coefficient of Agreement for Nominal Scales},
+  author  = {Cohen, Jacob},
+  journal = {Educational and Psychological Measurement},
+  volume  = {20},
+  number  = {1},
+  pages   = {37--46},
+  year    = {1960}
+}
+
+@article{fleiss1971kappa,
+  title   = {Measuring Nominal Scale Agreement among Many Raters},
+  author  = {Fleiss, Joseph L.},
+  journal = {Psychological Bulletin},
+  volume  = {76},
+  number  = {5},
+  pages   = {378--382},
+  year    = {1971}
+}
+
+@inproceedings{satopaa2011kneedle,
+  title     = {Finding a ``Kneedle'' in a Haystack: Detecting Knee Points in System Behavior},
+  author    = {Satopaa, Ville and Albrecht, Jeannie and Irwin, David and Raghavan, Barath},
+  booktitle = {31st International Conference on Distributed Computing Systems Workshops},
+  year      = {2011}
+}
+
+%% ---------- External evaluation corpora (added 2026-09-30) ----------
+@inproceedings{tang2024multihoprag,
+  title     = {{MultiHop-RAG}: Benchmarking Retrieval-Augmented Generation for Multi-Hop Queries},
+  author    = {Tang, Yixuan and Yang, Yi},
+  booktitle = {Conference on Language Modeling},
+  year      = {2024},
+  note      = {arXiv:2401.15391}
+}
+
+@inproceedings{xiang2026graphragbench,
+  title     = {When to use Graphs in {RAG}: A Comprehensive Analysis for Graph Retrieval-Augmented Generation},
+  author    = {Xiang, Zhishang and Wu, Chuanjie and Zhang, Qinggang and Chen, Shengyuan and Hong, Zijin and Huang, Xiao and Su, Jinsong},
+  booktitle = {International Conference on Learning Representations},
+  year      = {2026},
+  note      = {arXiv:2506.05690}
+}
+
+@inproceedings{zhang2024retrievalqa,
+  title     = {{RetrievalQA}: Assessing Adaptive Retrieval-Augmented Generation for Short-form Open-Domain Question Answering},
+  author    = {Zhang, Zihan and Fang, Meng and Chen, Ling},
+  booktitle = {Findings of the Association for Computational Linguistics: ACL 2024},
+  year      = {2024},
+  url       = {https://aclanthology.org/2024.findings-acl.415/}
+}
+
+@inproceedings{sun2026autosearch,
+  title     = {{AutoSearch}: Adaptive Search Depth for Efficient Agentic {RAG} via Reinforcement Learning},
+  author    = {Sun, Jingbo and Chong, Wenyue and Tu, Songjun and Zhang, Qichao and Zhang, Yaocheng and Chai, Jiajun and Wang, Xiaohan and Lin, Wei and Yin, Guojun and Zhao, Dongbin},
+  booktitle = {Findings of the Association for Computational Linguistics: ACL 2026},
+  year      = {2026},
+  url       = {https://arxiv.org/abs/2604.17337}
+}

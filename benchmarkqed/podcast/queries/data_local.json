@@ -1,0 +1,182 @@
+[
+  {
+    "id": "0e53353c-1231-47f9-909d-0c34b99e809b",
+    "text": "What examples of artificial intelligence applications in live music performance are explored by Jacob Collier, Ben Bloomberg, and Kevin Scott in their discussions?",
+    "question_type": "data_local",
+    "references": null
+  },
+  {
+    "id": "44334e1f-0170-4af3-80fb-16f194d80bfe",
+    "text": "How do software engineering experts like Jeff Dean and Ken Thompson handle abstraction boundaries to optimize system performance?",
+    "question_type": "data_local",
+    "references": null
+  },
+  {
+    "id": "c893e23a-643c-4ff6-b995-3627668cdc2c",
+    "text": "What outdoor activities does Dr. David Baker enjoy in the Pacific Northwest, and how do these activities complement his professional life?",
+    "question_type": "data_local",
+    "references": null
+  },
+  {
+    "id": "686fabff-5a7e-4454-886b-054d700361a3",
+    "text": "What guidance does Kimberly Bryant offer to parents in the United States on how to support and nurture their children's interests in technology from the 2010s onward?",
+    "question_type": "data_local",
+    "references": null
+  },
+  {
+    "id": "81738770-3ebe-473a-9dff-b8c4394d1a33",
+    "text": "What was the role and significance of the 2008 Asilomar workshop organized by Eric Horvitz in advancing discussions on artificial intelligence ethics?",
+    "question_type": "data_local",
+    "references": null
+  },
+  {
+    "id": "638765af-031e-4373-8c97-c6e963653166",
+    "text": "How does Justine Ezarik recount her journey into technology and the impact of role models on her career development in the United States from the 1990s onward?",
+    "question_type": "data_local",
+    "references": null
+  },
+  {
+    "id": "dbb9d411-025a-46dd-ab3b-c156f9c29709",
+    "text": "How does Dr. David Baker characterize the transition from traditional biological research to the intentional engineering of biological systems in the early 2020s?",
+    "question_type": "data_local",
+    "references": null
+  },
+  {
+    "id": "e068f36b-9bb7-450b-b17e-be1293465762",
+    "text": "How did the COVID-19 pandemic from 2020 to 2023 impact advances in synthetic biology and the design of therapeutics and vaccines?",
+    "question_type": "data_local",
+    "references": null
+  },
+  {
+    "id": "53c8cca9-f669-45be-8af9-01489c52b2c7",
+    "text": "Who coined the term 'virtual reality' in the late 1970s or early 1980s, and which earlier figures influenced this terminology?",
+    "question_type": "data_local",
+    "references": null
+  },
+  {
+    "id": "dd251841-2f5b-438c-a530-2e449ce8c30e",
+    "text": "How does Drew Endy describe the role of integrating engineering principles with biology in driving scientific innovation at Stanford University?",
+    "question_type": "data_local",
+    "references": null
+  },
+  {
+    "id": "dce757ff-65a3-4498-843f-ae35afb35fa2",
+    "text": "How does Microsoft technology leader Kevin Scott describe the difference in emotional experience between live musical performances and robotic playback of musical scores?",
+    "question_type": "data_local",
+    "references": null
+  },
+  {
+    "id": "b36f75f1-88a5-42b3-b0ea-95e4c3f9c440",
+    "text": "What examples illustrate the intersection of artificial intelligence and biology as described by Eric Horvitz and Drew Endy in their work at Microsoft and Stanford?",
+    "question_type": "data_local",
+    "references": null
+  },
+  {
+    "id": "a7f2ac51-577b-4c85-add3-7ee8faa10093",
+    "text": "According to Kevin Scott and Jaron Lanier, what are the benefits and drawbacks of using modern high-level programming abstractions in software development?",
+    "question_type": "data_local",
+    "references": null
+  },
+  {
+    "id": "cc006a21-4211-43b7-8cef-84a8023046fd",
+    "text": "In what ways did Kimberly Bryant's daughter Kai's early passion for gaming, including games like World of Warcraft and Dungeons and Dragons, shape her educational and career interests in computer science and digital art in the United States during the early 2010s and beyond?",
+    "question_type": "data_local",
+    "references": null
+  },
+  {
+    "id": "0e312792-a957-4c33-aa79-bdc9a810fd68",
+    "text": "In software development at Microsoft, how does Kevin Scott define and apply the concept of 'mean time to recovery' (MTTR) to manage system failures?",
+    "question_type": "data_local",
+    "references": null
+  },
+  {
+    "id": "84e3184d-dd70-49d6-b0a4-319a33559ed3",
+    "text": "What concerns has Bill Coughran raised about the decline in knowledge of low-level computing details among modern software developers?",
+    "question_type": "data_local",
+    "references": null
+  },
+  {
+    "id": "37c4c971-0119-4099-94c8-1a58943fbcf8",
+    "text": "What is few-shot learning in machine learning, and why is it particularly important for artificial intelligence applications in healthcare?",
+    "question_type": "data_local",
+    "references": null
+  },
+  {
+    "id": "0dc1789e-c428-47b6-a5a3-c9a1775b3707",
+    "text": "What were some early virtual reality applications developed by Jaron Lanier and his team at VPL Research in the 1980s, including any medical visualization projects?",
+    "question_type": "data_local",
+    "references": null
+  },
+  {
+    "id": "e98023be-6ece-4d50-8aa1-3c612d52c527",
+    "text": "What is Dr. David Baker's perspective on the future opportunities and potential risks associated with advances in digital and synthetic biology globally in the early 2020s and beyond?",
+    "question_type": "data_local",
+    "references": null
+  },
+  {
+    "id": "cd337fdb-0e69-4ecd-9dfc-1eae1b9a3999",
+    "text": "What is the role of high-performance computing in advancing artificial intelligence applications within biological research?",
+    "question_type": "data_local",
+    "references": null
+  },
+  {
+    "id": "e31f4ec5-37f8-4866-99f8-81d8c76f7c0a",
+    "text": "Why does Jaron Lanier consider knowledge of technology history important for advancing current innovations, particularly in virtual reality?",
+    "question_type": "data_local",
+    "references": null
+  },
+  {
+    "id": "45c61736-5f7a-4935-ba86-664b05254699",
+    "text": "What is Dr. David Baker's view on the role of broad education, including social studies and philosophy, in enhancing scientific research capabilities?",
+    "question_type": "data_local",
+    "references": null
+  },
+  {
+    "id": "3d3caf5a-f639-460a-ba9b-f4b484a673c3",
+    "text": "In what ways has artificial intelligence been applied globally to support research and response efforts during the COVID-19 pandemic?",
+    "question_type": "data_local",
+    "references": null
+  },
+  {
+    "id": "dbfaeb3e-983d-4bcf-9248-145680ee2baa",
+    "text": "Why do Kevin Scott, Jacob Collier, and Ben Bloomberg emphasize the importance of a safe and supportive environment for expressing bold and unconventional ideas in creative and engineering teams?",
+    "question_type": "data_local",
+    "references": null
+  },
+  {
+    "id": "578a4bd9-ef94-4788-a78b-818b7072c4b6",
+    "text": "What sustainability applications are enabled by reprogramming biological organisms such as yeast, according to experts Drew Endy and Eric Horvitz?",
+    "question_type": "data_local",
+    "references": null
+  },
+  {
+    "id": "e6ca37d4-8cb9-4644-9b72-279b28673114",
+    "text": "How does Danny Hillis's early experience building a tic-tac-toe machine in 1960s Kolkata illustrate the role of persistence and mindset in creative problem-solving?",
+    "question_type": "data_local",
+    "references": null
+  },
+  {
+    "id": "12c5861e-43be-47ba-a52d-4d4c761c426e",
+    "text": "Why do Kevin Scott and Kimberly Bryant consider intrinsic motivation crucial for sustaining interest and success in technology careers in the United States from the 2010s onward?",
+    "question_type": "data_local",
+    "references": null
+  },
+  {
+    "id": "2a693e61-1f62-42e9-9656-2893575553f5",
+    "text": "What is the primary research focus of Dr. David Baker at the Institute for Protein Design in the early 2020s?",
+    "question_type": "data_local",
+    "references": null
+  },
+  {
+    "id": "982ae9b5-447c-42b5-b701-3db78147742c",
+    "text": "How has access to computing equipment and educational resources for programming evolved from the 1970s to the present day in the United States?",
+    "question_type": "data_local",
+    "references": null
+  },
+  {
+    "id": "41fa8c01-60d6-4cf3-81e4-b21dfd731ad3",
+    "text": "In the early 2020s, how are de-novo designed proteins being applied in medical drug development and clinical trials?",
+    "question_type": "data_local",
+    "references": null
+  }
+]

@@ -1,0 +1,67 @@
+file,rows,columns,column_names
+00_key_tables/gte_budgets_360.csv,360,9,corpus | qtype | question_id | question | temperature | raw_support | K_estimated | K_common_component | evaluation_pool
+00_key_tables/gte_corpus_calibration.csv,3,14,corpus | n_chunks | n_documents | mean_chunks_per_document | chunk_weighted_target_mean | document_balanced_target_geomean | between_document_mean_cosine | fitted_temperature | objective | common_to_specific_amplitude_temperature | pseudo_K_T1_doc_balanced_geomean | pseudo_K_Tfit_doc_balanced_geomean | at_lower_bound | at_upper_bound
+00_key_tables/scope_qtype_summary.csv,12,6,corpus | qtype | n | mean_K | median_K | std_K
+00_key_tables/scope_separation.csv,4,13,group | n_local | n_global | mean_K_local | mean_K_global | mean_difference | ci_lo | ci_hi | auc_global_vs_local | cliffs_delta | p_value | holm_p_three_corpora | test
+01_embedding_robustness/bge_m3_corpus_calibration.csv,3,6,corpus | n_chunks | n_documents | between_document_mean_cosine | temperature | embedding_dimension
+01_embedding_robustness/bge_m3_qtype_summary.csv,12,7,corpus | qtype | n | mean_K | median_K | std_K | mean_K_T1
+01_embedding_robustness/bge_m3_scope_significance.csv,4,13,group | n_local | n_global | mean_K_local | mean_K_global | mean_difference | ci_lo | ci_hi | auc_global_vs_local | cliffs_delta | p_value | holm_p_three_corpora | test
+01_embedding_robustness/bge_m3_scope_summary.csv,6,9,corpus | scope | n | mean_K | median_K | std_K | min_K | max_K | mean_K_T1
+01_embedding_robustness/mgte_corpus_calibration.csv,3,6,corpus | n_chunks | n_documents | between_document_mean_cosine | temperature | embedding_dimension
+01_embedding_robustness/mgte_qtype_summary.csv,12,7,corpus | qtype | n | mean_K | median_K | std_K | mean_K_T1
+01_embedding_robustness/mgte_scope_significance.csv,4,13,group | n_local | n_global | mean_K_local | mean_K_global | mean_difference | ci_lo | ci_hi | auc_global_vs_local | cliffs_delta | p_value | holm_p_three_corpora | test
+01_embedding_robustness/mgte_scope_summary.csv,6,9,corpus | scope | n | mean_K | median_K | std_K | min_K | max_K | mean_K_T1
+01_embedding_robustness/model_summary.csv,4,5,model | mean_K | mean_K_T1 | mean_K_local | mean_K_global
+01_embedding_robustness/per_query_cross_model.csv,360,8,corpus | qtype | question_id | scope | GTE | Qwen3 | BGE-M3 | mGTE
+01_embedding_robustness/qwen3_corpus_calibration.csv,3,6,corpus | n_chunks | n_documents | between_document_mean_cosine | temperature | embedding_dimension
+01_embedding_robustness/qwen3_qtype_summary.csv,12,7,corpus | qtype | n | mean_K | median_K | std_K | mean_K_T1
+01_embedding_robustness/qwen3_scope_significance.csv,4,13,group | n_local | n_global | mean_K_local | mean_K_global | mean_difference | ci_lo | ci_hi | auc_global_vs_local | cliffs_delta | p_value | holm_p_three_corpora | test
+01_embedding_robustness/qwen3_scope_summary.csv,6,9,corpus | scope | n | mean_K | median_K | std_K | min_K | max_K | mean_K_T1
+01_embedding_robustness/spearman_k.csv,4,5,Unnamed: 0 | GTE | BGE-M3 | mGTE | Qwen3
+01_embedding_robustness/spearman_k_significance.csv,24,10,group | model_a | model_b | n | spearman_rho | ci_lo | ci_hi | p_value | primary_three_model_pair | holm_p_within_group
+02_retrieval_metrics/ir_f1_significance.csv,28,8,group | baseline | n | mean_f1_delta | ci_lo | ci_hi | paired_permutation_p | holm_p_within_group
+02_retrieval_metrics/k_oracle_alignment.csv,8,6,ranker | corpus | n | spearman_k_vs_oracle | p_value | mae_k_vs_oracle
+02_retrieval_metrics/paired_f1_deltas.csv,56,7,ranker | corpus | baseline | n | f1_delta | ci_lo | ci_hi
+02_retrieval_metrics/summary.csv,48,10,ranker | corpus | method | n | mean_k | precision | recall | f1 | ndcg | relevant_in_top500
+03_answer_quality/answer_quality_significance.csv,84,15,baseline | group | n | wins | losses | ties | win_rate | ci_lo | ci_hi | p_vs_half | mean_K_method | mean_K_baseline | mean_tok_method | mean_tok_baseline | holm_p_within_group
+03_answer_quality/dynamic_baselines_all_groups.csv,48,18,baseline | group | n | wins | losses | ties | win_rate | ci_lo | ci_hi | p_vs_half | mean_K_method | mean_K_baseline | mean_tok_method | mean_tok_baseline | mean_route_tokens | mean_tok_baseline_incl_route | method_token_change_vs_context | method_token_change_vs_total
+03_answer_quality/dynamic_baselines_pooled.csv,4,18,baseline | group | n | wins | losses | ties | win_rate | ci_lo | ci_hi | p_vs_half | mean_K_method | mean_K_baseline | mean_tok_method | mean_tok_baseline | mean_route_tokens | mean_tok_baseline_incl_route | method_token_change_vs_context | method_token_change_vs_total
+03_answer_quality/fixed_baselines_all_groups.csv,36,15,baseline | group | n | wins | losses | ties | win_rate | ci_lo | ci_hi | p_vs_half | mean_K_method | mean_K_baseline | mean_tok_method | mean_tok_baseline | method_token_change
+03_answer_quality/fixed_baselines_pooled.csv,3,15,baseline | group | n | wins | losses | ties | win_rate | ci_lo | ci_hi | p_vs_half | mean_K_method | mean_K_baseline | mean_tok_method | mean_tok_baseline | method_token_change
+04_token_cost/token_significance.csv,84,11,baseline | group | n | mean_tokens_method | mean_tokens_baseline | mean_token_savings | savings_ci_lo | savings_ci_hi | relative_token_savings | wilcoxon_p | holm_p_within_group
+05_traffic_mixture/mixture_sensitivity.csv,84,16,baseline | group | pi_local | n_per_draw | win_rate | wr_ci_lo | wr_ci_hi | p_vs_half | mean_K_method | mean_K_baseline | mean_tokens_method | mean_tokens_baseline | relative_token_savings | savings_ci_lo | savings_ci_hi | holm_p_within_group
+06_top350_correction/affected_queries.csv,18,5,corpus | qtype | question_id | old_k | new_k
+06_top350_correction/before_after_18_queries.csv,18,23,corpus | qtype | question_id | old_k | new_k | delta_k | old_context_tokens | new_context_tokens | delta_context_tokens | surprise_old_outcome | surprise_new_outcome | taguchi_old_outcome | taguchi_new_outcome | taa_k_old_outcome | taa_k_new_outcome | self_route_old_outcome | self_route_new_outcome | fixed_10_old_outcome | fixed_10_new_outcome | fixed_100_old_outcome | fixed_100_new_outcome | fixed_300_old_outcome | fixed_300_new_outcome
+06_top350_correction/correction_summary.csv,1,8,n_queries | mean_old_k | mean_new_k | mean_delta_k | mean_old_context_tokens | mean_new_context_tokens | mean_delta_context_tokens | total_delta_context_tokens
+07_per_query/aq_fixed_100_per_query.csv,360,12,corpus | qtype | scope | question_id | K_method | K_baseline | tok_method | tok_baseline | route_tokens | overall | score | tok_baseline_incl_route
+07_per_query/aq_fixed_10_per_query.csv,360,12,corpus | qtype | scope | question_id | K_method | K_baseline | tok_method | tok_baseline | route_tokens | overall | score | tok_baseline_incl_route
+07_per_query/aq_fixed_300_per_query.csv,360,12,corpus | qtype | scope | question_id | K_method | K_baseline | tok_method | tok_baseline | route_tokens | overall | score | tok_baseline_incl_route
+07_per_query/aq_self_route_per_query.csv,360,12,corpus | qtype | scope | question_id | K_method | K_baseline | tok_method | tok_baseline | route_tokens | overall | score | tok_baseline_incl_route
+07_per_query/aq_surprise_per_query.csv,360,14,corpus | qtype | scope | question_id | question | temperature | K_method | K_surprise | tok_method | tok_surprise | overall | score | answer_reused | judgment_reused
+07_per_query/aq_taa_k_per_query.csv,360,12,corpus | qtype | scope | question_id | K_method | K_baseline | tok_method | tok_baseline | route_tokens | overall | score | tok_baseline_incl_route
+07_per_query/aq_taguchi_per_query.csv,360,12,corpus | qtype | scope | question_id | K_method | K_baseline | tok_method | tok_baseline | route_tokens | overall | score | tok_baseline_incl_route
+07_per_query/bge_m3_k_per_query.csv,360,12,corpus | qtype | scope | question_id | raw_support | K_estimated | K_common_component | evaluation_pool | temperature | raw_support_T1 | K_T1_estimated | K_T1
+07_per_query/mgte_k_per_query.csv,360,12,corpus | qtype | scope | question_id | raw_support | K_estimated | K_common_component | evaluation_pool | temperature | raw_support_T1 | K_T1_estimated | K_T1
+07_per_query/qwen3_k_per_query.csv,360,12,corpus | qtype | scope | question_id | raw_support | K_estimated | K_common_component | evaluation_pool | temperature | raw_support_T1 | K_T1_estimated | K_T1
+07_per_query/retrieval_metrics_per_query.csv,5760,13,corpus | qtype | scope | question_id | ranker | method | k_scored | precision | recall_at_top500 | f1_at_top500 | ndcg_at_k | relevant_retrieved | relevant_in_top500
+07_per_query/retrieval_oracle_per_query.csv,720,8,corpus | qtype | scope | question_id | ranker | oracle_k_f1_1to300 | oracle_f1 | relevant_in_top500
+08_hybrid_no_reranker/answer_quality_and_tokens.csv,42,22,baseline | group | n | wins | losses | ties | win_rate | ci_lo | ci_hi | p_vs_half | sign_p | mean_K_method | mean_K_baseline | mean_tokens_method | mean_tokens_baseline_incl_route | token_difference | token_diff_ci_lo | token_diff_ci_hi | token_p_vs_zero | judge_cost | holm_p_vs_half | holm_token_p
+08_hybrid_no_reranker/per_query_comparisons.csv,2520,12,corpus | qtype | scope | question_id | baseline | overall | score | K_method | K_baseline | tok_method | tok_baseline | route_tokens
+08_hybrid_no_reranker/per_query_weight_sweep.csv,22680,12,split | corpus | qtype | scope | question_id | alpha_dense | alpha_bm25 | cutoff | K | ndcg_lower_bound | recall_known | judged_fraction
+08_hybrid_no_reranker/summary_methods.csv,8,5,method | n | mean_K | mean_context_tokens | generation_cost
+08_hybrid_no_reranker/weight_sweep_summary.csv,126,8,split | cutoff | alpha_dense | alpha_bm25 | n | mean_ndcg | mean_recall | mean_judged_fraction
+09_judge_agreement/gpt-4.1/agreement_by_criterion.csv,4,5,criterion | n | exact_agreement | cohen_kappa | linear_weighted_kappa
+09_judge_agreement/gpt-4.1/agreement_summary.csv,13,20,slice_type | slice | n | exact_agreement | cohen_kappa | linear_weighted_kappa | tie_vs_nontie_kappa | n_both_decisive | directional_agreement | opposite_direction_pairs | winrate_primary | winrate_alt | exact_agreement_ci_lo | exact_agreement_ci_hi | cohen_kappa_ci_lo | cohen_kappa_ci_hi | linear_weighted_kappa_ci_lo | linear_weighted_kappa_ci_hi | directional_agreement_ci_lo | directional_agreement_ci_hi
+09_judge_agreement/gpt-4.1/confusion_matrix.csv,3,4,primary_google/gemini-2.5-flash | adaptive | TIE | baseline
+09_judge_agreement/gpt-4.1/per_pair_judgments.csv,210,7,corpus | qtype | scope | question_id | baseline | primary_overall | alt_overall
+09_judge_agreement/gpt-4o/agreement_by_criterion.csv,4,5,criterion | n | exact_agreement | cohen_kappa | linear_weighted_kappa
+09_judge_agreement/gpt-4o/agreement_summary.csv,13,20,slice_type | slice | n | exact_agreement | cohen_kappa | linear_weighted_kappa | tie_vs_nontie_kappa | n_both_decisive | directional_agreement | opposite_direction_pairs | winrate_primary | winrate_alt | exact_agreement_ci_lo | exact_agreement_ci_hi | cohen_kappa_ci_lo | cohen_kappa_ci_hi | linear_weighted_kappa_ci_lo | linear_weighted_kappa_ci_hi | directional_agreement_ci_lo | directional_agreement_ci_hi
+09_judge_agreement/gpt-4o/confusion_matrix.csv,3,4,primary_google/gemini-2.5-flash | adaptive | TIE | baseline
+09_judge_agreement/gpt-4o/per_pair_judgments.csv,210,7,corpus | qtype | scope | question_id | baseline | primary_overall | alt_overall
+09_judge_agreement/three_judge_fleiss.csv,1,10,fleiss_kappa | ci_lo | ci_hi | n | unanimous | any_opposite_direction | winrate_gemini-2.5-flash | winrate_gpt-4o | winrate_gpt-4.1 | winrate_majority_vote
+09_judge_agreement/three_judge_pairwise.csv,3,8,judge_a | judge_b | n | exact_agreement | cohen_kappa | n_both_decisive | directional_agreement | opposite_direction_pairs
+10_annotation_agreement/chunk_agreement.csv,6,17,slice_type | slice | n_queries | n_chunks | exact_agreement_4level | within_one_agreement | quadratic_weighted_kappa | binary_agreement | binary_kappa | relevant_rate_primary | relevant_rate_alt | quadratic_weighted_kappa_ci_lo | quadratic_weighted_kappa_ci_hi | binary_kappa_ci_lo | binary_kappa_ci_hi | binary_agreement_ci_lo | binary_agreement_ci_hi
+10_annotation_agreement/label_confusion.csv,4,5,primary_gemini-2.5-flash | 0 | 1 | 2 | 3
+10_annotation_agreement/paired_f1_deltas_both_label_sets.csv,7,10,baseline | f1_delta_primary | ci_lo_primary | ci_hi_primary | wilcoxon_p_primary | f1_delta_alt | ci_lo_alt | ci_hi_alt | wilcoxon_p_alt | same_sign
+10_annotation_agreement/per_query_f1_both_label_sets.csv,576,8,corpus | qtype | question_id | labels | method | f1 | ndcg | relevant_in_top500
+10_annotation_agreement/query_level_agreement.csv,1,2,spearman_relevant_count | spearman_per_query_method_f1

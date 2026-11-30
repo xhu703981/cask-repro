@@ -1,0 +1,40 @@
+[
+  {
+    "corpus": "novel",
+    "n_chunks": 2270,
+    "n_docs": 20,
+    "n_questions": 2010,
+    "b_all_pairs": 0.5419087546952597,
+    "b_cross_document": 0.5329334369014429,
+    "T2": 1.182971209883657,
+    "share_statements_mapped": 0.562806568564726,
+    "n_questions_with_silver_gold": 1555,
+    "mean_statements_by_type": {
+      "Fact Retrieval": 1.3985581874356334,
+      "Complex Reasoning": 2.6049180327868853,
+      "Contextual Summarize": 3.494475138121547,
+      "Creative Generation": 7.119402985074627
+    },
+    "mean_silver_oracle_K": 13.227009646302252,
+    "median_silver_oracle_K": 3.0
+  },
+  {
+    "corpus": "medical",
+    "n_chunks": 443,
+    "n_docs": 1,
+    "n_questions": 2062,
+    "b_all_pairs": 0.556578305093097,
+    "b_cross_document": NaN,
+    "T2": 1.2551896117982035,
+    "share_statements_mapped": 0.5341896024464832,
+    "n_questions_with_silver_gold": 1662,
+    "mean_statements_by_type": {
+      "Fact Retrieval": 2.251366120218579,
+      "Complex Reasoning": 3.4518664047151275,
+      "Contextual Summarize": 6.103806228373703,
+      "Creative Generation": 13.144578313253012
+    },
+    "mean_silver_oracle_K": 16.919374247894105,
+    "median_silver_oracle_K": 3.0
+  }
+]

@@ -1,0 +1,4 @@
+﻿Paper-default AB-RAG partial run archived 2026-09-25 10:31:46 America/New_York
+Config: K0=5, k_step=5, T_max=3 -> schedule {5,10,15} (paper defaults)
+Partial: ~23 rows (all budget_exhausted at K=15); process stopped before full 360.
+Replaced by project-scale: K0=10, k_step=40, T_max=8 -> {10,50,90,130,170,210,250,290}, clip K_MAX=300.

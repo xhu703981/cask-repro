@@ -1,0 +1,121 @@
+cache_key,corpus,qtype,question_id,criteria,K_ro_refined_score,fixed_300_flash_score,pass_idx,reason
+87c2ca4b-0540-4b7d-8d61-f7e0014b7752_pass1,podcast,data_global,87c2ca4b-0540-4b7d-8d61-f7e0014b7752,comprehensiveness,0.5,0.5,1,error
+87c2ca4b-0540-4b7d-8d61-f7e0014b7752_pass1,podcast,data_global,87c2ca4b-0540-4b7d-8d61-f7e0014b7752,diversity,0.5,0.5,1,error
+87c2ca4b-0540-4b7d-8d61-f7e0014b7752_pass1,podcast,data_global,87c2ca4b-0540-4b7d-8d61-f7e0014b7752,empowerment,0.5,0.5,1,error
+87c2ca4b-0540-4b7d-8d61-f7e0014b7752_pass1,podcast,data_global,87c2ca4b-0540-4b7d-8d61-f7e0014b7752,relevance,0.5,0.5,1,error
+c5211f82-289f-42f7-b72a-509bcbf0b416_pass0,podcast,data_global,c5211f82-289f-42f7-b72a-509bcbf0b416,comprehensiveness,0.5,0.5,0,error
+c5211f82-289f-42f7-b72a-509bcbf0b416_pass0,podcast,data_global,c5211f82-289f-42f7-b72a-509bcbf0b416,diversity,0.5,0.5,0,error
+c5211f82-289f-42f7-b72a-509bcbf0b416_pass0,podcast,data_global,c5211f82-289f-42f7-b72a-509bcbf0b416,empowerment,0.5,0.5,0,error
+c5211f82-289f-42f7-b72a-509bcbf0b416_pass0,podcast,data_global,c5211f82-289f-42f7-b72a-509bcbf0b416,relevance,0.5,0.5,0,error
+87c2ca4b-0540-4b7d-8d61-f7e0014b7752_pass0,podcast,data_global,87c2ca4b-0540-4b7d-8d61-f7e0014b7752,comprehensiveness,0.5,0.5,0,error
+87c2ca4b-0540-4b7d-8d61-f7e0014b7752_pass0,podcast,data_global,87c2ca4b-0540-4b7d-8d61-f7e0014b7752,diversity,0.5,0.5,0,error
+87c2ca4b-0540-4b7d-8d61-f7e0014b7752_pass0,podcast,data_global,87c2ca4b-0540-4b7d-8d61-f7e0014b7752,empowerment,0.5,0.5,0,error
+87c2ca4b-0540-4b7d-8d61-f7e0014b7752_pass0,podcast,data_global,87c2ca4b-0540-4b7d-8d61-f7e0014b7752,relevance,0.5,0.5,0,error
+c5211f82-289f-42f7-b72a-509bcbf0b416_pass1,podcast,data_global,c5211f82-289f-42f7-b72a-509bcbf0b416,comprehensiveness,0.5,0.5,1,error
+c5211f82-289f-42f7-b72a-509bcbf0b416_pass1,podcast,data_global,c5211f82-289f-42f7-b72a-509bcbf0b416,diversity,0.5,0.5,1,error
+c5211f82-289f-42f7-b72a-509bcbf0b416_pass1,podcast,data_global,c5211f82-289f-42f7-b72a-509bcbf0b416,empowerment,0.5,0.5,1,error
+c5211f82-289f-42f7-b72a-509bcbf0b416_pass1,podcast,data_global,c5211f82-289f-42f7-b72a-509bcbf0b416,relevance,0.5,0.5,1,error
+a356a3ec-e611-4bd8-93ee-287dbb484f0c_pass0,podcast,data_global,a356a3ec-e611-4bd8-93ee-287dbb484f0c,comprehensiveness,0.5,0.5,0,error
+a356a3ec-e611-4bd8-93ee-287dbb484f0c_pass0,podcast,data_global,a356a3ec-e611-4bd8-93ee-287dbb484f0c,diversity,0.5,0.5,0,error
+a356a3ec-e611-4bd8-93ee-287dbb484f0c_pass0,podcast,data_global,a356a3ec-e611-4bd8-93ee-287dbb484f0c,empowerment,0.5,0.5,0,error
+a356a3ec-e611-4bd8-93ee-287dbb484f0c_pass0,podcast,data_global,a356a3ec-e611-4bd8-93ee-287dbb484f0c,relevance,0.5,0.5,0,error
+e1ea2f6e-a9df-462f-8a67-c34989b9beb7_pass1,podcast,data_global,e1ea2f6e-a9df-462f-8a67-c34989b9beb7,comprehensiveness,0.5,0.5,1,error
+e1ea2f6e-a9df-462f-8a67-c34989b9beb7_pass1,podcast,data_global,e1ea2f6e-a9df-462f-8a67-c34989b9beb7,diversity,0.5,0.5,1,error
+e1ea2f6e-a9df-462f-8a67-c34989b9beb7_pass1,podcast,data_global,e1ea2f6e-a9df-462f-8a67-c34989b9beb7,empowerment,0.5,0.5,1,error
+e1ea2f6e-a9df-462f-8a67-c34989b9beb7_pass1,podcast,data_global,e1ea2f6e-a9df-462f-8a67-c34989b9beb7,relevance,0.5,0.5,1,error
+a356a3ec-e611-4bd8-93ee-287dbb484f0c_pass1,podcast,data_global,a356a3ec-e611-4bd8-93ee-287dbb484f0c,comprehensiveness,0.5,0.5,1,error
+a356a3ec-e611-4bd8-93ee-287dbb484f0c_pass1,podcast,data_global,a356a3ec-e611-4bd8-93ee-287dbb484f0c,diversity,0.5,0.5,1,error
+a356a3ec-e611-4bd8-93ee-287dbb484f0c_pass1,podcast,data_global,a356a3ec-e611-4bd8-93ee-287dbb484f0c,empowerment,0.5,0.5,1,error
+a356a3ec-e611-4bd8-93ee-287dbb484f0c_pass1,podcast,data_global,a356a3ec-e611-4bd8-93ee-287dbb484f0c,relevance,0.5,0.5,1,error
+e1ea2f6e-a9df-462f-8a67-c34989b9beb7_pass0,podcast,data_global,e1ea2f6e-a9df-462f-8a67-c34989b9beb7,comprehensiveness,0.5,0.5,0,error
+e1ea2f6e-a9df-462f-8a67-c34989b9beb7_pass0,podcast,data_global,e1ea2f6e-a9df-462f-8a67-c34989b9beb7,diversity,0.5,0.5,0,error
+e1ea2f6e-a9df-462f-8a67-c34989b9beb7_pass0,podcast,data_global,e1ea2f6e-a9df-462f-8a67-c34989b9beb7,empowerment,0.5,0.5,0,error
+e1ea2f6e-a9df-462f-8a67-c34989b9beb7_pass0,podcast,data_global,e1ea2f6e-a9df-462f-8a67-c34989b9beb7,relevance,0.5,0.5,0,error
+7853def4-1b7e-4025-b63f-8a95ca118d92_pass0,podcast,data_global,7853def4-1b7e-4025-b63f-8a95ca118d92,comprehensiveness,0.5,0.5,0,error
+7853def4-1b7e-4025-b63f-8a95ca118d92_pass0,podcast,data_global,7853def4-1b7e-4025-b63f-8a95ca118d92,diversity,0.5,0.5,0,error
+7853def4-1b7e-4025-b63f-8a95ca118d92_pass0,podcast,data_global,7853def4-1b7e-4025-b63f-8a95ca118d92,empowerment,0.5,0.5,0,error
+7853def4-1b7e-4025-b63f-8a95ca118d92_pass0,podcast,data_global,7853def4-1b7e-4025-b63f-8a95ca118d92,relevance,0.5,0.5,0,error
+806a1f48-0989-4dd4-85e5-b7fd4f91c576_pass0,podcast,data_global,806a1f48-0989-4dd4-85e5-b7fd4f91c576,comprehensiveness,0.5,0.5,0,error
+806a1f48-0989-4dd4-85e5-b7fd4f91c576_pass0,podcast,data_global,806a1f48-0989-4dd4-85e5-b7fd4f91c576,diversity,0.5,0.5,0,error
+806a1f48-0989-4dd4-85e5-b7fd4f91c576_pass0,podcast,data_global,806a1f48-0989-4dd4-85e5-b7fd4f91c576,empowerment,0.5,0.5,0,error
+806a1f48-0989-4dd4-85e5-b7fd4f91c576_pass0,podcast,data_global,806a1f48-0989-4dd4-85e5-b7fd4f91c576,relevance,0.5,0.5,0,error
+806a1f48-0989-4dd4-85e5-b7fd4f91c576_pass1,podcast,data_global,806a1f48-0989-4dd4-85e5-b7fd4f91c576,comprehensiveness,0.5,0.5,1,error
+806a1f48-0989-4dd4-85e5-b7fd4f91c576_pass1,podcast,data_global,806a1f48-0989-4dd4-85e5-b7fd4f91c576,diversity,0.5,0.5,1,error
+806a1f48-0989-4dd4-85e5-b7fd4f91c576_pass1,podcast,data_global,806a1f48-0989-4dd4-85e5-b7fd4f91c576,empowerment,0.5,0.5,1,error
+806a1f48-0989-4dd4-85e5-b7fd4f91c576_pass1,podcast,data_global,806a1f48-0989-4dd4-85e5-b7fd4f91c576,relevance,0.5,0.5,1,error
+7853def4-1b7e-4025-b63f-8a95ca118d92_pass1,podcast,data_global,7853def4-1b7e-4025-b63f-8a95ca118d92,comprehensiveness,0.5,0.5,1,error
+7853def4-1b7e-4025-b63f-8a95ca118d92_pass1,podcast,data_global,7853def4-1b7e-4025-b63f-8a95ca118d92,diversity,0.5,0.5,1,error
+7853def4-1b7e-4025-b63f-8a95ca118d92_pass1,podcast,data_global,7853def4-1b7e-4025-b63f-8a95ca118d92,empowerment,0.5,0.5,1,error
+7853def4-1b7e-4025-b63f-8a95ca118d92_pass1,podcast,data_global,7853def4-1b7e-4025-b63f-8a95ca118d92,relevance,0.5,0.5,1,error
+7a6f93a7-2c80-40ee-b613-dabd205a4209_pass0,podcast,data_global,7a6f93a7-2c80-40ee-b613-dabd205a4209,comprehensiveness,0.5,0.5,0,error
+7a6f93a7-2c80-40ee-b613-dabd205a4209_pass0,podcast,data_global,7a6f93a7-2c80-40ee-b613-dabd205a4209,diversity,0.5,0.5,0,error
+7a6f93a7-2c80-40ee-b613-dabd205a4209_pass0,podcast,data_global,7a6f93a7-2c80-40ee-b613-dabd205a4209,empowerment,0.5,0.5,0,error
+7a6f93a7-2c80-40ee-b613-dabd205a4209_pass0,podcast,data_global,7a6f93a7-2c80-40ee-b613-dabd205a4209,relevance,0.5,0.5,0,error
+4ec0f89e-0881-4ff7-82be-46966a0eec11_pass1,podcast,data_global,4ec0f89e-0881-4ff7-82be-46966a0eec11,comprehensiveness,0.5,0.5,1,error
+4ec0f89e-0881-4ff7-82be-46966a0eec11_pass1,podcast,data_global,4ec0f89e-0881-4ff7-82be-46966a0eec11,diversity,0.5,0.5,1,error
+4ec0f89e-0881-4ff7-82be-46966a0eec11_pass1,podcast,data_global,4ec0f89e-0881-4ff7-82be-46966a0eec11,empowerment,0.5,0.5,1,error
+4ec0f89e-0881-4ff7-82be-46966a0eec11_pass1,podcast,data_global,4ec0f89e-0881-4ff7-82be-46966a0eec11,relevance,0.5,0.5,1,error
+4ec0f89e-0881-4ff7-82be-46966a0eec11_pass0,podcast,data_global,4ec0f89e-0881-4ff7-82be-46966a0eec11,comprehensiveness,0.5,0.5,0,error
+4ec0f89e-0881-4ff7-82be-46966a0eec11_pass0,podcast,data_global,4ec0f89e-0881-4ff7-82be-46966a0eec11,diversity,0.5,0.5,0,error
+4ec0f89e-0881-4ff7-82be-46966a0eec11_pass0,podcast,data_global,4ec0f89e-0881-4ff7-82be-46966a0eec11,empowerment,0.5,0.5,0,error
+4ec0f89e-0881-4ff7-82be-46966a0eec11_pass0,podcast,data_global,4ec0f89e-0881-4ff7-82be-46966a0eec11,relevance,0.5,0.5,0,error
+7a6f93a7-2c80-40ee-b613-dabd205a4209_pass1,podcast,data_global,7a6f93a7-2c80-40ee-b613-dabd205a4209,comprehensiveness,0.5,0.5,1,error
+7a6f93a7-2c80-40ee-b613-dabd205a4209_pass1,podcast,data_global,7a6f93a7-2c80-40ee-b613-dabd205a4209,diversity,0.5,0.5,1,error
+7a6f93a7-2c80-40ee-b613-dabd205a4209_pass1,podcast,data_global,7a6f93a7-2c80-40ee-b613-dabd205a4209,empowerment,0.5,0.5,1,error
+7a6f93a7-2c80-40ee-b613-dabd205a4209_pass1,podcast,data_global,7a6f93a7-2c80-40ee-b613-dabd205a4209,relevance,0.5,0.5,1,error
+c2b7bd3a-fc66-4c39-a9f0-eabe7678a16c_pass0,podcast,data_global,c2b7bd3a-fc66-4c39-a9f0-eabe7678a16c,comprehensiveness,0.5,0.5,0,error
+c2b7bd3a-fc66-4c39-a9f0-eabe7678a16c_pass0,podcast,data_global,c2b7bd3a-fc66-4c39-a9f0-eabe7678a16c,diversity,0.5,0.5,0,error
+c2b7bd3a-fc66-4c39-a9f0-eabe7678a16c_pass0,podcast,data_global,c2b7bd3a-fc66-4c39-a9f0-eabe7678a16c,empowerment,0.5,0.5,0,error
+c2b7bd3a-fc66-4c39-a9f0-eabe7678a16c_pass0,podcast,data_global,c2b7bd3a-fc66-4c39-a9f0-eabe7678a16c,relevance,0.5,0.5,0,error
+f9b8d755-3360-45eb-b164-ce41f2bd2892_pass0,podcast,data_global,f9b8d755-3360-45eb-b164-ce41f2bd2892,comprehensiveness,0.5,0.5,0,error
+f9b8d755-3360-45eb-b164-ce41f2bd2892_pass0,podcast,data_global,f9b8d755-3360-45eb-b164-ce41f2bd2892,diversity,0.5,0.5,0,error
+f9b8d755-3360-45eb-b164-ce41f2bd2892_pass0,podcast,data_global,f9b8d755-3360-45eb-b164-ce41f2bd2892,empowerment,0.5,0.5,0,error
+f9b8d755-3360-45eb-b164-ce41f2bd2892_pass0,podcast,data_global,f9b8d755-3360-45eb-b164-ce41f2bd2892,relevance,0.5,0.5,0,error
+f9b8d755-3360-45eb-b164-ce41f2bd2892_pass1,podcast,data_global,f9b8d755-3360-45eb-b164-ce41f2bd2892,comprehensiveness,0.5,0.5,1,error
+f9b8d755-3360-45eb-b164-ce41f2bd2892_pass1,podcast,data_global,f9b8d755-3360-45eb-b164-ce41f2bd2892,diversity,0.5,0.5,1,error
+f9b8d755-3360-45eb-b164-ce41f2bd2892_pass1,podcast,data_global,f9b8d755-3360-45eb-b164-ce41f2bd2892,empowerment,0.5,0.5,1,error
+f9b8d755-3360-45eb-b164-ce41f2bd2892_pass1,podcast,data_global,f9b8d755-3360-45eb-b164-ce41f2bd2892,relevance,0.5,0.5,1,error
+c2b7bd3a-fc66-4c39-a9f0-eabe7678a16c_pass1,podcast,data_global,c2b7bd3a-fc66-4c39-a9f0-eabe7678a16c,comprehensiveness,0.5,0.5,1,error
+c2b7bd3a-fc66-4c39-a9f0-eabe7678a16c_pass1,podcast,data_global,c2b7bd3a-fc66-4c39-a9f0-eabe7678a16c,diversity,0.5,0.5,1,error
+c2b7bd3a-fc66-4c39-a9f0-eabe7678a16c_pass1,podcast,data_global,c2b7bd3a-fc66-4c39-a9f0-eabe7678a16c,empowerment,0.5,0.5,1,error
+c2b7bd3a-fc66-4c39-a9f0-eabe7678a16c_pass1,podcast,data_global,c2b7bd3a-fc66-4c39-a9f0-eabe7678a16c,relevance,0.5,0.5,1,error
+efd93707-bd29-4d80-a8e5-89dc509a5958_pass0,podcast,data_global,efd93707-bd29-4d80-a8e5-89dc509a5958,comprehensiveness,0.5,0.5,0,error
+efd93707-bd29-4d80-a8e5-89dc509a5958_pass0,podcast,data_global,efd93707-bd29-4d80-a8e5-89dc509a5958,diversity,0.5,0.5,0,error
+efd93707-bd29-4d80-a8e5-89dc509a5958_pass0,podcast,data_global,efd93707-bd29-4d80-a8e5-89dc509a5958,empowerment,0.5,0.5,0,error
+efd93707-bd29-4d80-a8e5-89dc509a5958_pass0,podcast,data_global,efd93707-bd29-4d80-a8e5-89dc509a5958,relevance,0.5,0.5,0,error
+4be08bee-7240-4ccf-8826-b65c4c92a9d6_pass0,podcast,data_global,4be08bee-7240-4ccf-8826-b65c4c92a9d6,comprehensiveness,0.5,0.5,0,error
+4be08bee-7240-4ccf-8826-b65c4c92a9d6_pass0,podcast,data_global,4be08bee-7240-4ccf-8826-b65c4c92a9d6,diversity,0.5,0.5,0,error
+4be08bee-7240-4ccf-8826-b65c4c92a9d6_pass0,podcast,data_global,4be08bee-7240-4ccf-8826-b65c4c92a9d6,empowerment,0.5,0.5,0,error
+4be08bee-7240-4ccf-8826-b65c4c92a9d6_pass0,podcast,data_global,4be08bee-7240-4ccf-8826-b65c4c92a9d6,relevance,0.5,0.5,0,error
+4be08bee-7240-4ccf-8826-b65c4c92a9d6_pass1,podcast,data_global,4be08bee-7240-4ccf-8826-b65c4c92a9d6,comprehensiveness,0.5,0.5,1,error
+4be08bee-7240-4ccf-8826-b65c4c92a9d6_pass1,podcast,data_global,4be08bee-7240-4ccf-8826-b65c4c92a9d6,diversity,0.5,0.5,1,error
+4be08bee-7240-4ccf-8826-b65c4c92a9d6_pass1,podcast,data_global,4be08bee-7240-4ccf-8826-b65c4c92a9d6,empowerment,0.5,0.5,1,error
+4be08bee-7240-4ccf-8826-b65c4c92a9d6_pass1,podcast,data_global,4be08bee-7240-4ccf-8826-b65c4c92a9d6,relevance,0.5,0.5,1,error
+efd93707-bd29-4d80-a8e5-89dc509a5958_pass1,podcast,data_global,efd93707-bd29-4d80-a8e5-89dc509a5958,comprehensiveness,0.5,0.5,1,error
+efd93707-bd29-4d80-a8e5-89dc509a5958_pass1,podcast,data_global,efd93707-bd29-4d80-a8e5-89dc509a5958,diversity,0.5,0.5,1,error
+efd93707-bd29-4d80-a8e5-89dc509a5958_pass1,podcast,data_global,efd93707-bd29-4d80-a8e5-89dc509a5958,empowerment,0.5,0.5,1,error
+efd93707-bd29-4d80-a8e5-89dc509a5958_pass1,podcast,data_global,efd93707-bd29-4d80-a8e5-89dc509a5958,relevance,0.5,0.5,1,error
+e43b5f63-9274-4577-b211-5475a1efb7e3_pass0,podcast,data_global,e43b5f63-9274-4577-b211-5475a1efb7e3,comprehensiveness,1.0,0.0,0,"Answer A is slightly more comprehensive as it includes specific details that B omits, such as Horvitz's official title at Microsoft (Chief Scientific Officer), a quote from Kevin Scott contextualizing his influence, and his unique dual PhD/MD background which informs his perspective on ethics in biomedicine."
+e43b5f63-9274-4577-b211-5475a1efb7e3_pass0,podcast,data_global,e43b5f63-9274-4577-b211-5475a1efb7e3,diversity,0.0,1.0,0,"Answer B provides more diversity of perspective by contextualizing Horvitz's work within the broader AI community. For example, it mentions the 'Singularity' discussions prevalent during his AAAI presidency and compares his views on human-AI complementarity to those of other leaders like Oren Etzioni and Fei-Fei Li."
+e43b5f63-9274-4577-b211-5475a1efb7e3_pass0,podcast,data_global,e43b5f63-9274-4577-b211-5475a1efb7e3,empowerment,0.5,0.5,0,"Both answers provide a clear, well-structured, and thorough overview of Horvitz's contributions. They cover the same core information, and a user would be equally well-informed and empowered to understand the topic by reading either one. Neither has a distinct advantage in usability."
+e43b5f63-9274-4577-b211-5475a1efb7e3_pass0,podcast,data_global,e43b5f63-9274-4577-b211-5475a1efb7e3,relevance,1.0,0.0,0,"Answer A is slightly more relevant as it more directly connects Horvitz's actions to his influence on ethical frameworks. By structuring the answer around his leadership roles (AAAI President, Microsoft CSO), it emphasizes how he used these positions to shape the conversation and implement responsible AI practices, directly addressing the 'influence' aspect of the question."
+e43b5f63-9274-4577-b211-5475a1efb7e3_pass1,podcast,data_global,e43b5f63-9274-4577-b211-5475a1efb7e3,comprehensiveness,1.0,0.0,1,"Answer B is more comprehensive because it includes several key details that Answer A omits. Specifically, it mentions Horvitz's current role as Microsoft's first Chief Scientific Officer, includes a quote from Kevin Scott providing external validation of his influence, and highlights his unique interdisciplinary background (MD and PhD) as a factor in his perspective."
+e43b5f63-9274-4577-b211-5475a1efb7e3_pass1,podcast,data_global,e43b5f63-9274-4577-b211-5475a1efb7e3,diversity,1.0,0.0,1,"Answer B provides a greater diversity of perspectives. It not only details Horvitz's own work and initiatives but also incorporates an external viewpoint through the Kevin Scott quote. Furthermore, it introduces the angle of his dual medical and computer science background, offering a different lens through which to understand the origins of his influence."
+e43b5f63-9274-4577-b211-5475a1efb7e3_pass1,podcast,data_global,e43b5f63-9274-4577-b211-5475a1efb7e3,empowerment,0.5,0.5,1,"Both answers are highly effective at informing the user. They are well-structured, clearly written, and cover the most critical aspects of Horvitz's contributions. A user could confidently rely on either answer to gain a solid understanding of the topic, making them equally empowering."
+e43b5f63-9274-4577-b211-5475a1efb7e3_pass1,podcast,data_global,e43b5f63-9274-4577-b211-5475a1efb7e3,relevance,0.5,0.5,1,Both answers are exceptionally relevant and directly address the user's question. Every point in both answers details a specific contribution by Horvitz to AI ethics. Neither answer contains padding or irrelevant information.
+4dfd49bb-db8f-4378-b931-06e194f6168d_pass1,podcast,data_global,4dfd49bb-db8f-4378-b931-06e194f6168d,comprehensiveness,0.0,1.0,1,"Answer A's structure (Rise -> Concerns -> Resurgence -> Education) provides a clearer and more complete narrative of the 'evolution' of software development practices mentioned in the question. It effectively tells a story of how the balance has shifted over time, making it slightly more comprehensive in capturing the full arc of the topic."
+4dfd49bb-db8f-4378-b931-06e194f6168d_pass1,podcast,data_global,4dfd49bb-db8f-4378-b931-06e194f6168d,diversity,1.0,0.0,1,"Answer B introduces a wider range of distinct perspectives and concerns. It uniquely brings up angles like 'leaky abstractions,' subjective biases in ML frameworks, the ethical consequences of high-level thinking, and contrasts with non-deterministic systems like biology, providing a more diverse set of viewpoints."
+4dfd49bb-db8f-4378-b931-06e194f6168d_pass1,podcast,data_global,4dfd49bb-db8f-4378-b931-06e194f6168d,empowerment,0.5,0.5,1,"Both answers provide a thorough and well-supported analysis of the tension between high-level and low-level knowledge. A user reading either answer would be equally well-informed about the importance of both skill sets, current industry trends, and educational needs, making them equally useful for decision-making."
+4dfd49bb-db8f-4378-b931-06e194f6168d_pass1,podcast,data_global,4dfd49bb-db8f-4378-b931-06e194f6168d,relevance,0.0,1.0,1,"The question asks how perspectives reflect the 'evolution' of practices. Answer A's structure is more directly aligned with this, presenting the information as a chronological and thematic progression. Answer B is also highly relevant, but its structure is more of a static pro/con analysis rather than a narrative of change."
+4dfd49bb-db8f-4378-b931-06e194f6168d_pass0,podcast,data_global,4dfd49bb-db8f-4378-b931-06e194f6168d,comprehensiveness,1.0,0.0,0,"Answer A covers a slightly broader range of relevant aspects. While both are excellent, A explicitly discusses the ethical and societal consequences of high-level abstractions, the potential for biases in frameworks, and the interdisciplinary challenges highlighted by comparing computing to biology, making it more thorough."
+4dfd49bb-db8f-4378-b931-06e194f6168d_pass0,podcast,data_global,4dfd49bb-db8f-4378-b931-06e194f6168d,diversity,0.0,1.0,0,"Answer B organizes the information into more distinct thematic sections, such as the 'Resurgence of Low-Level Knowledge' and 'Educational Implications.' This framing provides a different and valuable angle on the topic. It also introduces a few unique perspectives and quotes, such as from Sam Schillace and Bill Gates, adding to the diversity of voices."
+4dfd49bb-db8f-4378-b931-06e194f6168d_pass0,podcast,data_global,4dfd49bb-db8f-4378-b931-06e194f6168d,empowerment,0.5,0.5,0,"The question asks for an analysis of perspectives, not for advice on a decision. Both answers provide a comprehensive and well-supported analysis of the tension between high-level abstractions and low-level knowledge. A user would be equally well-informed by either answer, as both effectively summarize the key arguments and evidence from the dataset."
+4dfd49bb-db8f-4378-b931-06e194f6168d_pass0,podcast,data_global,4dfd49bb-db8f-4378-b931-06e194f6168d,relevance,1.0,0.0,0,"Answer A's structure more directly addresses the 'balance' mentioned in the question. By organizing its points into 'Benefits of High-Level Abstractions,' 'Concerns of Losing Low-Level Knowledge,' and 'The Ideal Balance,' it perfectly mirrors the core tension and its resolution as discussed in the dataset. This makes the answer feel exceptionally tailored to the question."
+c0397481-5dc7-4984-a243-7e15415ff4fb_pass1,podcast,data_global,c0397481-5dc7-4984-a243-7e15415ff4fb,comprehensiveness,0.5,0.5,1,error
+c0397481-5dc7-4984-a243-7e15415ff4fb_pass1,podcast,data_global,c0397481-5dc7-4984-a243-7e15415ff4fb,diversity,0.5,0.5,1,error
+c0397481-5dc7-4984-a243-7e15415ff4fb_pass1,podcast,data_global,c0397481-5dc7-4984-a243-7e15415ff4fb,empowerment,0.5,0.5,1,error
+c0397481-5dc7-4984-a243-7e15415ff4fb_pass1,podcast,data_global,c0397481-5dc7-4984-a243-7e15415ff4fb,relevance,0.5,0.5,1,error
+c0397481-5dc7-4984-a243-7e15415ff4fb_pass0,podcast,data_global,c0397481-5dc7-4984-a243-7e15415ff4fb,comprehensiveness,0.5,0.5,0,error
+c0397481-5dc7-4984-a243-7e15415ff4fb_pass0,podcast,data_global,c0397481-5dc7-4984-a243-7e15415ff4fb,diversity,0.5,0.5,0,error
+c0397481-5dc7-4984-a243-7e15415ff4fb_pass0,podcast,data_global,c0397481-5dc7-4984-a243-7e15415ff4fb,empowerment,0.5,0.5,0,error
+c0397481-5dc7-4984-a243-7e15415ff4fb_pass0,podcast,data_global,c0397481-5dc7-4984-a243-7e15415ff4fb,relevance,0.5,0.5,0,error

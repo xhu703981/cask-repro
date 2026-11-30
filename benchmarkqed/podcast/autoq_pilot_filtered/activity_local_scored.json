@@ -1,0 +1,170 @@
+[
+  {
+    "id": "32485b54-4556-445d-bfcf-bc3076d52a5d",
+    "text": "What insights does Fei-Fei Li provide in this episode regarding the development of human-centered AI applications specifically for healthcare delivery?",
+    "question_type": "activity_local",
+    "references": [
+      "ImageNet: (A large dataset used for training AI models in object recognition, which has implications for medical imaging and diagnostics in healthcare. Understanding its role can help healthcare professionals leverage AI for better diagnostic tools.)",
+      "David Baker: (A researcher involved in the design of proteins for drug development, highlighting the role of AI in biomedicine. His work represents a significant application of AI in healthcare, particularly in drug discovery and development.)",
+      "Kevin Scott: (A key advocate for the application of AI in various fields, including healthcare. He discusses the potential of AI to improve healthcare accessibility and quality, making his insights relevant for healthcare professionals exploring AI applications.)",
+      "Fei-Fei Li: (A prominent figure in AI research, particularly in the intersection of AI and healthcare. Her work emphasizes the importance of human-centered AI, which is crucial for developing AI applications that enhance healthcare delivery.)"
+    ],
+    "text_original": "What insights does Fei-Fei Li provide regarding the development of human-centered AI applications in healthcare delivery?",
+    "ksup0": 18.28376836550595,
+    "K0": 19,
+    "scope": "local",
+    "qtype": "activity_local"
+  },
+  {
+    "id": "7f91b4ca-23a4-4005-9048-a9cffb5dd25f",
+    "text": "What specific role does Neil deGrasse Tyson mention that role models play in enhancing mentorship effectiveness in STEM education during this episode?",
+    "question_type": "activity_local",
+    "references": [
+      "Danielle Feinberg: (Danielle Feinberg is a passionate mentor in computer science who actively engages with younger generations to inspire them about STEM fields, particularly through her work at Pixar. Her dedication to mentoring and education makes her a relevant figure for developing a mentorship program framework.)",
+      "Neil deGrasse Tyson: (Neil deGrasse Tyson is an astrophysicist and science communicator who emphasizes the importance of role models in education. His insights on inspiring the next generation through visibility and mentorship are crucial for creating effective mentoring strategies in STEM.)",
+      "Kevin Scott: (Kevin Scott, the Chief Technology Officer at Microsoft, shares insights on the importance of collaboration and mentorship in technology. His experiences and discussions about fostering talent in STEM are relevant for developing a mentorship program framework.)",
+      "Fei-Fei Li: (A prominent figure in AI research, Fei-Fei Li emphasizes the importance of human-centered AI and interdisciplinary collaboration, which are crucial for developing effective mentorship strategies in STEM fields.)",
+      "Reid Hoffman: (Reid Hoffman, co-founder of LinkedIn, discusses the importance of learning from others and building on previous work, which is essential for mentorship. His experiences in entrepreneurship and scaling companies provide valuable lessons for mentors in STEM fields.)"
+    ],
+    "text_original": "How does Neil deGrasse Tyson suggest role models can enhance the effectiveness of mentorship in STEM education?",
+    "ksup0": 20.687243917348937,
+    "K0": 21,
+    "scope": "local",
+    "qtype": "activity_local"
+  },
+  {
+    "id": "a8244ecc-5952-49e6-824e-c7b29fbc044c",
+    "text": "What specific strategies does Danielle Feinberg discuss in her episode that she uses to mentor young people in computer science?",
+    "question_type": "activity_local",
+    "references": [
+      "Reid Hoffman: (Reid Hoffman, co-founder of LinkedIn, shares insights on entrepreneurship and mentorship in technology. His experiences in scaling companies and mentoring others in the tech space are relevant for those looking to enhance their mentoring strategies.)",
+      "Christina Warren: (Christina Warren is a tech journalist and commentator who discusses the importance of mentorship and inspiration in technology. Her perspectives on engaging the next generation in STEM fields are beneficial for mentors seeking to improve their strategies.)",
+      "Danielle Feinberg: (Danielle Feinberg is a passionate mentor in computer science who actively engages with younger generations to inspire them about STEM fields, particularly through her work at Pixar. Her dedication to mentoring and education makes her insights valuable for improving mentoring strategies in computer science.)",
+      "Kevin Scott: (Kevin Scott is a prominent figure in the tech industry and a host of the 'Behind the Tech' podcast, where he discusses mentorship and the importance of building on the work of others in technology. His experiences and discussions provide insights into effective mentorship practices.)",
+      "Fei-Fei Li: (A prominent figure in AI and computer science, Fei-Fei Li emphasizes the importance of human-centered AI and interdisciplinary collaboration, which are crucial for effective mentorship in STEM fields, particularly in computer science.)"
+    ],
+    "text_original": "How does Danielle Feinberg's approach to mentoring in computer science contribute to inspiring younger generations in STEM?",
+    "ksup0": 20.867542287674592,
+    "K0": 21,
+    "scope": "local",
+    "qtype": "activity_local"
+  },
+  {
+    "id": "a6c5bf53-820b-40d5-b6e7-93e257947fd5",
+    "text": "How does Fei-Fei Li discuss human-centered AI and its ethical implications specifically in the context of healthcare during this episode?",
+    "question_type": "activity_local",
+    "references": [
+      "Kevin Scott: (The Chief Technology Officer of Microsoft, who emphasizes the need for AI to provide human-centered benefits and discusses the ethical implications of AI in healthcare. His perspective is relevant for analyzing how AI can enhance healthcare accessibility and quality.)",
+      "David Kirtley: (A technology innovator who discusses the importance of building on previous work in technology and the ethical implications of new inventions. His perspective is relevant to understanding how AI technologies in healthcare should be developed with respect to existing ethical frameworks and societal impacts.)",
+      "Fei-Fei Li: (A prominent AI researcher who discusses the importance of human-centered AI and its implications in various fields, including healthcare. Her insights on the ethical considerations of AI development are crucial for understanding how AI can be applied responsibly in healthcare settings.)",
+      "Human-Centered AI: (A concept that focuses on designing AI systems that prioritize human welfare and ethical considerations. This is particularly relevant in healthcare, where AI applications must consider patient rights and equitable access to services.)",
+      "AI in Healthcare: (The application of artificial intelligence technologies in healthcare settings, which raises various ethical considerations regarding accessibility, quality of care, and the potential for bias. This topic is central to the user's task of analyzing ethical discussions in podcasts.)"
+    ],
+    "text_original": "How does Fei-Fei Li address the concept of human-centered AI in relation to ethical considerations in healthcare?",
+    "ksup0": 22.355261315945196,
+    "K0": 23,
+    "scope": "local",
+    "qtype": "activity_local"
+  },
+  {
+    "id": "93d34b4d-f068-40b1-aefa-b5100d6ff96f",
+    "text": "How does the guest in this episode explain the impact of ImageNet's object recognition capabilities on creativity in art and design?",
+    "question_type": "activity_local",
+    "references": [
+      "ImageNet: (A large dataset used for training AI models in object recognition, ImageNet represents a significant advancement in AI's ability to understand and interpret visual data. This capability is essential for enhancing creative applications in fields such as art and design.)",
+      "Fei-Fei Li: (A prominent figure in AI research, Fei-Fei Li discusses the intersection of human intelligence and AI, emphasizing the importance of human-centered AI. Her insights are relevant as they explore how AI can enhance creativity and innovation by modeling human intelligence and fostering interdisciplinary collaboration.)",
+      "Danielle Feinberg: (Danielle Feinberg is known for her work at Pixar, where she integrates technology with creativity in animation. Her passion for mentoring and inspiring the next generation of computer scientists highlights the role of AI in fostering creativity and innovation.)",
+      "Kevin Scott: (As a key voice in AI development, Kevin Scott highlights the potential of AI as a tool for enhancing human capabilities rather than replacing them. His perspective is crucial for understanding how AI can be leveraged to foster creativity and innovation in various fields.)",
+      "Human-centered AI: (This concept emphasizes the development of AI technologies that prioritize human benefits and ethical considerations. It is relevant to the task as it underlines the importance of integrating creativity and innovation into AI development.)"
+    ],
+    "text_original": "How does ImageNet contribute to the enhancement of creativity in fields such as art and design through its object recognition capabilities?",
+    "ksup0": 27.52433249506117,
+    "K0": 28,
+    "scope": "local",
+    "qtype": "activity_local"
+  },
+  {
+    "id": "8d895393-57fe-4237-9b9a-c7b59885a9b4",
+    "text": "What specific strategies does Danielle Feinberg discuss in her episode to engage younger generations in STEM fields?",
+    "question_type": "activity_local",
+    "references": [
+      "Danielle Feinberg: (Danielle Feinberg is a passionate mentor in computer science who actively engages with younger generations to inspire them about STEM fields, particularly through her work at Pixar. Her dedication to mentoring and education makes her a relevant figure for developing a mentorship program framework.)",
+      "Neil deGrasse Tyson: (Neil deGrasse Tyson is an astrophysicist and science communicator who emphasizes the importance of role models in education. His insights on inspiring the next generation through visibility and mentorship are crucial for creating effective mentoring strategies in STEM.)",
+      "Kevin Scott: (Kevin Scott, the Chief Technology Officer at Microsoft, shares insights on the importance of collaboration and mentorship in technology. His experiences and discussions about fostering talent in STEM are relevant for developing a mentorship program framework.)",
+      "Fei-Fei Li: (A prominent figure in AI research, Fei-Fei Li emphasizes the importance of human-centered AI and interdisciplinary collaboration, which are crucial for developing effective mentorship strategies in STEM fields.)",
+      "Reid Hoffman: (Reid Hoffman, co-founder of LinkedIn, discusses the importance of learning from others and building on previous work, which is essential for mentorship. His experiences in entrepreneurship and scaling companies provide valuable lessons for mentors in STEM fields.)"
+    ],
+    "text_original": "What strategies does Danielle Feinberg use to engage younger generations in STEM fields that could be incorporated into a mentorship program framework?",
+    "ksup0": 30.45241096436961,
+    "K0": 31,
+    "scope": "local",
+    "qtype": "activity_local"
+  },
+  {
+    "id": "6fc1905d-66d9-4a5d-a898-4aba05567a61",
+    "text": "What specific risks related to patient safety, data privacy, and ethical considerations did the guest discuss in the episode regarding the implementation of AI in patient care?",
+    "question_type": "activity_local",
+    "references": [
+      "Healthcare Technology: (Technological innovations used in the healthcare sector, including AI, that can transform patient care delivery. This is relevant as it encompasses the tools and systems that healthcare professionals will need to evaluate for potential benefits and risks.)",
+      "AI in Patient Care: (The application of artificial intelligence technologies in healthcare settings to improve patient outcomes, streamline processes, and enhance decision-making. This is relevant as healthcare professionals are exploring how AI can benefit patient care and what risks may arise from its implementation.)",
+      "Patient Safety: (The prevention of errors and adverse effects to patients associated with healthcare. Understanding the implications of AI on patient safety is crucial for healthcare professionals assessing the risks of AI applications in patient care.)",
+      "Data Privacy: (The protection of personal health information in the context of AI applications in healthcare. This is relevant as healthcare professionals must understand the risks associated with data handling and patient confidentiality when implementing AI solutions.)",
+      "Ethical Considerations in AI: (The moral implications and responsibilities associated with the use of AI in healthcare, including issues of bias, privacy, and consent. This is important for healthcare professionals to consider when assessing the risks of AI in patient care.)"
+    ],
+    "text_original": "What risks related to patient safety, data privacy, and ethical considerations should healthcare professionals be aware of when implementing AI in patient care?",
+    "ksup0": 32.69246699647518,
+    "K0": 33,
+    "scope": "local",
+    "qtype": "activity_local"
+  },
+  {
+    "id": "12475e72-ff99-41c5-a33e-872d358dca00",
+    "text": "What specific role did the ImageNet dataset play in the advancements discussed in the episode regarding medical imaging and diagnostics?",
+    "question_type": "activity_local",
+    "references": [
+      "ImageNet: (A large dataset used for training AI models in object recognition, which has implications for medical imaging and diagnostics in healthcare. Understanding its role can help healthcare professionals leverage AI for better diagnostic tools.)",
+      "David Baker: (A researcher involved in the design of proteins for drug development, highlighting the role of AI in biomedicine. His work represents a significant application of AI in healthcare, particularly in drug discovery and development.)",
+      "Kevin Scott: (A key advocate for the application of AI in various fields, including healthcare. He discusses the potential of AI to improve healthcare accessibility and quality, making his insights relevant for healthcare professionals exploring AI applications.)",
+      "Fei-Fei Li: (A prominent figure in AI research, particularly in the intersection of AI and healthcare. Her work emphasizes the importance of human-centered AI, which is crucial for developing AI applications that enhance healthcare delivery.)"
+    ],
+    "text_original": "How does the ImageNet dataset contribute to advancements in medical imaging and diagnostics through AI applications?",
+    "ksup0": 33.57746935119036,
+    "K0": 34,
+    "scope": "local",
+    "qtype": "activity_local"
+  },
+  {
+    "id": "86685fe2-7aa5-45c5-91bb-d009b04e76dc",
+    "text": "What specific challenges did the guest discuss regarding the implementation of AI technologies in patient care during the episode?",
+    "question_type": "activity_local",
+    "references": [
+      "AI in Healthcare: (The application of artificial intelligence technologies in clinical settings to improve patient care, streamline operations, and enhance decision-making processes. This is highly relevant as healthcare professionals are exploring best practices for implementing AI technologies effectively in their field.)",
+      "Clinical Decision Support Systems (CDSS): (AI-driven tools that assist healthcare providers in making clinical decisions by analyzing data and providing evidence-based recommendations. Understanding CDSS is essential for healthcare professionals looking to implement AI technologies in clinical settings.)",
+      "Interoperability in Healthcare AI: (The ability of different AI systems and healthcare technologies to work together and share data seamlessly. This is important for healthcare professionals to consider when implementing AI solutions to ensure they can integrate with existing systems.)",
+      "Data Privacy and Security in AI: (Concerns and regulations surrounding the protection of patient data when implementing AI technologies in healthcare. This is relevant as healthcare professionals must ensure compliance and safeguard patient information during AI integration.)",
+      "Best Practices for AI Implementation: (Guidelines and strategies for effectively integrating AI technologies into clinical workflows, ensuring that healthcare professionals can leverage AI to enhance patient outcomes and operational efficiency. This is crucial for the user's task of identifying effective methods for AI adoption in healthcare.)"
+    ],
+    "text_original": "What are the key considerations for healthcare professionals when implementing AI technologies to improve patient care in clinical settings?",
+    "ksup0": 36.5593592695173,
+    "K0": 37,
+    "scope": "local",
+    "qtype": "activity_local"
+  },
+  {
+    "id": "5e026c10-bda1-4223-a9f2-1c093344ce07",
+    "text": "What specific ethical dilemmas related to the responsibility of AI creators are discussed in this episode with [Guest Name]?",
+    "question_type": "activity_local",
+    "references": [
+      "Ethical Dilemmas in AI: (The discussions in the podcasts often touch on the ethical implications of AI, such as the responsibility of creators in ensuring their technologies do not harm society, and the potential for AI to exacerbate inequalities. These dilemmas are central to the philosophical examination of AI's impact on society.)",
+      "Business Models in AI: (The conversation about the business models surrounding AI technologies raises ethical questions about profit motives versus societal good. This is crucial for philosophers examining how AI should be developed and deployed in a way that prioritizes ethical considerations.)",
+      "Ethics in AI: (The discussion around the ethical implications of AI technologies, including fairness, accountability, and the potential societal impacts, which are crucial for philosophers examining AI's role in society.)",
+      "Human-Centered AI: (A concept emphasizing that AI development should prioritize human benefits and equitable distribution of its advantages, highlighting the ethical responsibility in AI's impact on society. This is crucial for philosophers exploring the ethical dimensions of AI.)",
+      "Impact on Future Generations: (Neil deGrasse Tyson emphasizes the importance of creating a positive impact on future generations through education and technology. This highlights ethical considerations regarding the long-term effects of AI on society and the responsibility of current creators to consider these impacts.)"
+    ],
+    "text_original": "What ethical dilemmas related to the responsibility of AI creators are discussed in the podcasts?",
+    "ksup0": 38.06246524388565,
+    "K0": 39,
+    "scope": "local",
+    "qtype": "activity_local"
+  }
+]

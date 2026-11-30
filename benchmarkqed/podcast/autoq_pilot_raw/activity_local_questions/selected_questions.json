@@ -1,0 +1,278 @@
+[
+    {
+        "id": "22822b92-4d21-4024-b4da-4b61a5acbb63",
+        "text": "What potential benefits does AI in patient care offer in terms of transforming healthcare technology and improving patient outcomes?",
+        "question_type": "activity_local",
+        "references": [
+            "Healthcare Technology: (Technological innovations used in the healthcare sector, including AI, that can transform patient care delivery. This is relevant as it encompasses the tools and systems that healthcare professionals will need to evaluate for potential benefits and risks.)",
+            "AI in Patient Care: (The application of artificial intelligence technologies in healthcare settings to improve patient outcomes, streamline processes, and enhance decision-making. This is relevant as healthcare professionals are exploring how AI can benefit patient care and what risks may arise from its implementation.)",
+            "Patient Safety: (The prevention of errors and adverse effects to patients associated with healthcare. Understanding the implications of AI on patient safety is crucial for healthcare professionals assessing the risks of AI applications in patient care.)",
+            "Data Privacy: (The protection of personal health information in the context of AI applications in healthcare. This is relevant as healthcare professionals must understand the risks associated with data handling and patient confidentiality when implementing AI solutions.)",
+            "Ethical Considerations in AI: (The moral implications and responsibilities associated with the use of AI in healthcare, including issues of bias, privacy, and consent. This is important for healthcare professionals to consider when assessing the risks of AI in patient care.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "Healthcare professionals exploring AI applications in their field.",
+            "task": "Assess the potential benefits and risks of AI in patient care as discussed in the podcasts.",
+            "entities": [
+                "Healthcare Technology: Technological innovations used in the healthcare sector, including AI, that can transform patient care delivery.",
+                "AI in Patient Care: The application of artificial intelligence technologies in healthcare settings to improve patient outcomes, streamline processes, and enhance decision-making."
+            ],
+            "reference_count": 5,
+            "reference_coverage": 0.4,
+            "min_reference_similarity": 0.5733149017705023,
+            "max_reference_similarity": 0.7733421609576325,
+            "mean_reference_similarity": 0.6484089601139172,
+            "intra_inter_similarity_ratio": 1.6155649078041585,
+            "is_representative": true
+        }
+    },
+    {
+        "id": "603ae0fe-2f75-4c16-a22f-dab3257bb13b",
+        "text": "What insights does Reid Hoffman provide on effective mentorship practices in technology that can enhance mentoring strategies in computer science?",
+        "question_type": "activity_local",
+        "references": [
+            "Reid Hoffman: (Reid Hoffman, co-founder of LinkedIn, shares insights on entrepreneurship and mentorship in technology. His experiences in scaling companies and mentoring others in the tech space are relevant for those looking to enhance their mentoring strategies.)",
+            "Christina Warren: (Christina Warren is a tech journalist and commentator who discusses the importance of mentorship and inspiration in technology. Her perspectives on engaging the next generation in STEM fields are beneficial for mentors seeking to improve their strategies.)",
+            "Danielle Feinberg: (Danielle Feinberg is a passionate mentor in computer science who actively engages with younger generations to inspire them about STEM fields, particularly through her work at Pixar. Her dedication to mentoring and education makes her insights valuable for improving mentoring strategies in computer science.)",
+            "Kevin Scott: (Kevin Scott is a prominent figure in the tech industry and a host of the 'Behind the Tech' podcast, where he discusses mentorship and the importance of building on the work of others in technology. His experiences and discussions provide insights into effective mentorship practices.)",
+            "Fei-Fei Li: (A prominent figure in AI and computer science, Fei-Fei Li emphasizes the importance of human-centered AI and interdisciplinary collaboration, which are crucial for effective mentorship in STEM fields, particularly in computer science.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "Mentors in STEM fields looking to improve their mentoring strategies.",
+            "task": "Review insights on effective mentorship practices in computer science from the dataset.",
+            "entities": [
+                "Reid Hoffman: Reid Hoffman, co-founder of LinkedIn, shares insights on entrepreneurship and mentorship in technology."
+            ],
+            "reference_count": 5,
+            "reference_coverage": 0.2,
+            "min_reference_similarity": 0.43492239902225416,
+            "max_reference_similarity": 0.7490794215363773,
+            "mean_reference_similarity": 0.5341869525637073,
+            "intra_inter_similarity_ratio": 2.1306245253230838,
+            "is_representative": true
+        }
+    },
+    {
+        "id": "db19e825-15bb-40dd-ad3e-e3ccff1cf020",
+        "text": "What ethical dilemmas related to the responsibility of AI creators are discussed in the podcasts?",
+        "question_type": "activity_local",
+        "references": [
+            "Ethical Dilemmas in AI: (The discussions in the podcasts often touch on the ethical implications of AI, such as the responsibility of creators in ensuring their technologies do not harm society, and the potential for AI to exacerbate inequalities. These dilemmas are central to the philosophical examination of AI's impact on society.)",
+            "Business Models in AI: (The conversation about the business models surrounding AI technologies raises ethical questions about profit motives versus societal good. This is crucial for philosophers examining how AI should be developed and deployed in a way that prioritizes ethical considerations.)",
+            "Ethics in AI: (The discussion around the ethical implications of AI technologies, including fairness, accountability, and the potential societal impacts, which are crucial for philosophers examining AI's role in society.)",
+            "Human-Centered AI: (A concept emphasizing that AI development should prioritize human benefits and equitable distribution of its advantages, highlighting the ethical responsibility in AI's impact on society. This is crucial for philosophers exploring the ethical dimensions of AI.)",
+            "Impact on Future Generations: (Neil deGrasse Tyson emphasizes the importance of creating a positive impact on future generations through education and technology. This highlights ethical considerations regarding the long-term effects of AI on society and the responsibility of current creators to consider these impacts.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "Philosophers examining the implications of AI on society.",
+            "task": "Compile a list of ethical dilemmas related to AI discussed in the podcasts.",
+            "entities": [
+                "Ethical Dilemmas in AI: The discussions in the podcasts often touch on the ethical implications of AI, such as the responsibility of creators in ensuring their technologies do not harm society, and the potential for AI to exacerbate inequalities."
+            ],
+            "reference_count": 5,
+            "reference_coverage": 0.2,
+            "min_reference_similarity": 0.5183711034764248,
+            "max_reference_similarity": 0.8595143261891119,
+            "mean_reference_similarity": 0.6430028727445437,
+            "intra_inter_similarity_ratio": 1.6215797684801103,
+            "is_representative": true
+        }
+    },
+    {
+        "id": "4853b256-1bd3-4dc2-a58a-1464a74bc10d",
+        "text": "How does the quantity of data available for training influence the effectiveness of machine learning algorithms in AI advancements?",
+        "question_type": "activity_local",
+        "references": [
+            "Data Quantity: (Data quantity refers to the volume of data available for analysis and model training. In AI development, having a large quantity of data can enhance model performance by providing more examples for learning, which is crucial for understanding how data influences AI advancements.)",
+            "Machine Learning: (Machine learning is a subset of AI that focuses on the development of algorithms that allow computers to learn from and make predictions based on data. The quality and quantity of data are critical factors that influence the effectiveness of machine learning models, making it relevant to the user's investigation.)",
+            "AI Advancements: (AI advancements encompass the progress and improvements made in artificial intelligence technologies, often driven by the availability and quality of data. Understanding these advancements is key for data scientists interested in the significance of data in AI development.)",
+            "ImageNet: (A large visual database designed for use in visual object recognition software research, ImageNet provides a substantial dataset that has been crucial for training AI models, highlighting the significance of data quality and quantity in AI development.)",
+            "Data Quality: (Data quality refers to the condition of a dataset, including its accuracy, completeness, reliability, and relevance. High-quality data is essential for training AI models effectively, as it directly impacts the performance and outcomes of AI systems, making it highly relevant to the user's task.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "Data scientists interested in the significance of data in AI development.",
+            "task": "Investigate the role of data quality and quantity in AI advancements from the dataset.",
+            "entities": [
+                "Data Quantity: Data quantity refers to the volume of data available for analysis and model training.",
+                "Machine Learning: Machine learning is a subset of AI that focuses on the development of algorithms that allow computers to learn from and make predictions based on data."
+            ],
+            "reference_count": 5,
+            "reference_coverage": 0.4,
+            "min_reference_similarity": 0.4347107282164582,
+            "max_reference_similarity": 0.6486712815301667,
+            "mean_reference_similarity": 0.5483521684621075,
+            "intra_inter_similarity_ratio": 1.7143731262889779,
+            "is_representative": true
+        }
+    },
+    {
+        "id": "200433f8-b46d-4b4b-9efe-d439e70c1546",
+        "text": "How does robustness contribute to the overall evaluation of AI performance metrics in real-world applications?",
+        "question_type": "activity_local",
+        "references": [
+            "Robustness: (A key metric that refers to the ability of an AI system to perform reliably under a variety of conditions, which is essential for ensuring that AI applications are dependable and effective. This is important for evaluating AI performance.)",
+            "Data and Compute: (Data and compute are critical components driving advancements in AI. The availability of large datasets and powerful computing resources are key metrics for evaluating the performance and scalability of AI systems, making them essential for the user's task.)",
+            "AI Performance Metrics: (Metrics used to evaluate the performance of AI systems, which are crucial for data scientists to assess the effectiveness and efficiency of AI models in real-world applications. This is directly relevant to the task of identifying key metrics for evaluating AI performance.)",
+            "Fault Tolerance: (The capability of an AI system to continue functioning correctly even in the event of a failure, which is a critical aspect of evaluating AI performance in high-stakes environments. This metric is relevant for assessing the reliability of AI systems.)",
+            "Human-Centered AI: (Human-centered AI refers to the design and implementation of AI systems that prioritize human needs and ethical considerations. This concept is essential for evaluating AI performance in terms of societal impact and fairness, making it a significant metric.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "Data scientists interested in the significance of data in AI development.",
+            "task": "Identify key metrics for evaluating AI performance as mentioned in the podcasts.",
+            "entities": [
+                "Robustness: A key metric that refers to the ability of an AI system to perform reliably under a variety of conditions",
+                "AI Performance Metrics: Metrics used to evaluate the performance of AI systems"
+            ],
+            "reference_count": 5,
+            "reference_coverage": 0.4,
+            "min_reference_similarity": 0.4141424646139227,
+            "max_reference_similarity": 0.7826437455094994,
+            "mean_reference_similarity": 0.564132725636175,
+            "intra_inter_similarity_ratio": 1.5760206804669812,
+            "is_representative": true
+        }
+    },
+    {
+        "id": "6e2e3b6e-3157-4b70-a798-89e36f7738f2",
+        "text": "How do Neil deGrasse Tyson and Kevin Scott highlight the role of mentorship in inspiring students within STEM fields?",
+        "question_type": "activity_local",
+        "references": [
+            "Neil deGrasse Tyson: (Neil deGrasse Tyson is an influential astrophysicist who emphasizes the importance of role models in education. His perspective on inspiring the next generation aligns with the goals of mentorship programs in STEM.)",
+            "Kevin Scott: (Kevin Scott is a prominent figure in technology and education, discussing the importance of mentorship and the impact of role models in STEM fields. His insights can help evaluate the effectiveness of mentorship programs.)",
+            "Danielle Feinberg: (Danielle Feinberg is a passionate advocate for mentoring young computer scientists and promoting STEM education. She shares her experiences from Pixar to inspire the next generation, making her relevant to evaluating mentorship programs in STEM.)",
+            "Fei-Fei Li: (A prominent figure in AI research, Fei-Fei Li emphasizes the importance of human-centered AI and interdisciplinary approaches, which are crucial for developing effective mentorship programs in STEM fields that integrate AI topics.)",
+            "Human-centered AI: (This concept focuses on designing AI systems that prioritize human benefits and ethical considerations, which is essential for developing effective mentorship programs in STEM that prepare students for responsible AI use.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "Educators looking to integrate AI topics into their curriculum.",
+            "task": "Evaluate the effectiveness of mentorship programs in STEM as discussed in the dataset.",
+            "entities": [
+                "Neil deGrasse Tyson: influential astrophysicist emphasizing the importance of role models in education",
+                "Kevin Scott: prominent figure in technology discussing the impact of role models in STEM"
+            ],
+            "reference_count": 5,
+            "reference_coverage": 0.4,
+            "min_reference_similarity": 0.3891123741962377,
+            "max_reference_similarity": 0.7662256483341348,
+            "mean_reference_similarity": 0.5408934563967576,
+            "intra_inter_similarity_ratio": 2.964893380679901,
+            "is_representative": true
+        }
+    },
+    {
+        "id": "c8dc0ea7-e30b-431d-82f3-df09f1750cf0",
+        "text": "How does ImageNet contribute to the enhancement of creativity in fields such as art and design through its object recognition capabilities?",
+        "question_type": "activity_local",
+        "references": [
+            "ImageNet: (A large dataset used for training AI models in object recognition, ImageNet represents a significant advancement in AI's ability to understand and interpret visual data. This capability is essential for enhancing creative applications in fields such as art and design.)",
+            "Fei-Fei Li: (A prominent figure in AI research, Fei-Fei Li discusses the intersection of human intelligence and AI, emphasizing the importance of human-centered AI. Her insights are relevant as they explore how AI can enhance creativity and innovation by modeling human intelligence and fostering interdisciplinary collaboration.)",
+            "Danielle Feinberg: (Danielle Feinberg is known for her work at Pixar, where she integrates technology with creativity in animation. Her passion for mentoring and inspiring the next generation of computer scientists highlights the role of AI in fostering creativity and innovation.)",
+            "Kevin Scott: (As a key voice in AI development, Kevin Scott highlights the potential of AI as a tool for enhancing human capabilities rather than replacing them. His perspective is crucial for understanding how AI can be leveraged to foster creativity and innovation in various fields.)",
+            "Human-centered AI: (This concept emphasizes the development of AI technologies that prioritize human benefits and ethical considerations. It is relevant to the task as it underlines the importance of integrating creativity and innovation into AI development.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "Creative professionals exploring the intersection of AI and creativity.",
+            "task": "Evaluate the potential for AI to enhance creativity and innovation as mentioned in the dataset.",
+            "entities": [
+                "ImageNet: A large dataset used for training AI models in object recognition, representing a significant advancement in AI's ability to understand and interpret visual data."
+            ],
+            "reference_count": 5,
+            "reference_coverage": 0.2,
+            "min_reference_similarity": 0.3068605119037302,
+            "max_reference_similarity": 0.714930925484949,
+            "mean_reference_similarity": 0.40925173334314646,
+            "intra_inter_similarity_ratio": 1.6973617288254375,
+            "is_representative": true
+        }
+    },
+    {
+        "id": "8c23cdea-d937-479d-9965-59bdbdeecb69",
+        "text": "How is Natural Language Processing reshaping creative writing and content generation for creative professionals?",
+        "question_type": "activity_local",
+        "references": [
+            "Natural Language Processing: (A field of AI that focuses on the interaction between computers and humans through natural language. Its advancements are reshaping creative writing, content generation, and communication, making it a key area of interest for creative professionals exploring AI.)",
+            "Danielle Feinberg: (Danielle Feinberg is a computer scientist known for her work at Pixar, where she integrates technology and creativity in animation. Her passion for mentoring young computer scientists and promoting STEM education highlights how AI and technology can enhance creative processes in filmmaking and animation.)",
+            "Human-Centered AI: (This concept refers to the design and implementation of AI systems that prioritize human needs and ethical considerations. It is relevant to the task as it underscores the importance of integrating human creativity and values into AI development.)",
+            "Fei-Fei Li: (A prominent figure in AI research, Fei-Fei Li discusses the intersection of AI with human-centered design and creativity, emphasizing the importance of interdisciplinary approaches in AI development. Her insights are relevant as they highlight how AI can enhance creative processes rather than replace them.)",
+            "Kevin Scott: (As a key voice in AI technology, Kevin Scott emphasizes the role of AI as a tool for enhancing human creativity and problem-solving. His perspective on AI's potential to augment rather than threaten creative processes is crucial for understanding AI's influence in creative fields.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "Creative professionals exploring the intersection of AI and creativity.",
+            "task": "Analyze how AI is influencing creative processes in various fields from the dataset.",
+            "entities": [
+                "Natural Language Processing: A field of AI that focuses on the interaction between computers and humans through natural language."
+            ],
+            "reference_count": 5,
+            "reference_coverage": 0.2,
+            "min_reference_similarity": 0.23693793309982425,
+            "max_reference_similarity": 0.6695475875149055,
+            "mean_reference_similarity": 0.39372064249430966,
+            "intra_inter_similarity_ratio": 1.6535095071842034,
+            "is_representative": true
+        }
+    },
+    {
+        "id": "0ee9fb30-5b0d-445c-bbf3-bf4bf1e39f60",
+        "text": "What role do data and compute play in enhancing the fault tolerance of AI systems?",
+        "question_type": "activity_local",
+        "references": [
+            "Robustness: (A key metric that refers to the ability of an AI system to perform reliably under a variety of conditions, which is essential for ensuring that AI applications are dependable and effective. This is important for evaluating AI performance.)",
+            "Data and Compute: (Data and compute are critical components driving advancements in AI. The availability of large datasets and powerful computing resources are key metrics for evaluating the performance and scalability of AI systems, making them essential for the user's task.)",
+            "AI Performance Metrics: (Metrics used to evaluate the performance of AI systems, which are crucial for data scientists to assess the effectiveness and efficiency of AI models in real-world applications. This is directly relevant to the task of identifying key metrics for evaluating AI performance.)",
+            "Fault Tolerance: (The capability of an AI system to continue functioning correctly even in the event of a failure, which is a critical aspect of evaluating AI performance in high-stakes environments. This metric is relevant for assessing the reliability of AI systems.)",
+            "Human-Centered AI: (Human-centered AI refers to the design and implementation of AI systems that prioritize human needs and ethical considerations. This concept is essential for evaluating AI performance in terms of societal impact and fairness, making it a significant metric.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "Data scientists interested in the significance of data in AI development.",
+            "task": "Identify key metrics for evaluating AI performance as mentioned in the podcasts.",
+            "entities": [
+                "Data and Compute: Critical components driving advancements in AI",
+                "Fault Tolerance: The capability of an AI system to continue functioning correctly even in the event of a failure"
+            ],
+            "reference_count": 5,
+            "reference_coverage": 0.4,
+            "min_reference_similarity": 0.344953377479148,
+            "max_reference_similarity": 0.6724221091445617,
+            "mean_reference_similarity": 0.5136891817784719,
+            "intra_inter_similarity_ratio": 1.4247340755086682,
+            "is_representative": true
+        }
+    },
+    {
+        "id": "c7ec7805-c332-46c0-ac9d-511f02040c71",
+        "text": "How do Jacob Collier and Phil Spencer illustrate the integration of AI in their creative processes within music and gaming, respectively?",
+        "question_type": "activity_local",
+        "references": [
+            "Kevin Scott: (As a key figure in AI discussions, Kevin Scott emphasizes the role of AI as a tool for enhancing human creativity and problem-solving. His perspective is crucial for understanding how AI can be applied beneficially in creative industries.)",
+            "Danielle Feinberg: (Danielle Feinberg is a director of photography at Pixar who is passionate about mentoring young computer scientists and inspiring them through the intersection of technology and creativity in filmmaking. Her work at Pixar exemplifies the successful application of AI in creative industries, particularly in animation and visual storytelling.)",
+            "Jacob Collier: (Jacob Collier is a musician and producer who utilizes technology and AI in his music creation process. His innovative use of technology to enhance musical performance and composition showcases the potential of AI in the music industry, making him a relevant example for creative professionals.)",
+            "Phil Spencer: (Phil Spencer is a prominent figure in the gaming industry, known for his leadership at Xbox. His insights into the integration of technology and creativity in game development illustrate successful AI applications in interactive entertainment, which is crucial for creative professionals in the gaming sector.)",
+            "Fei-Fei Li: (A prominent figure in AI research, Fei-Fei Li discusses the intersection of AI with human-centered design and creativity, emphasizing the importance of interdisciplinary approaches in AI development. Her insights are relevant as they highlight how AI can enhance creative processes rather than replace them.)"
+        ],
+        "attributes": {
+            "input_question": "",
+            "persona": "Creative professionals exploring the intersection of AI and creativity.",
+            "task": "Compile examples of successful AI applications in creative industries discussed in the podcasts.",
+            "entities": [
+                "Jacob Collier: a musician and producer utilizing technology and AI in music creation",
+                "Phil Spencer: a prominent figure in the gaming industry known for his leadership at Xbox"
+            ],
+            "reference_count": 5,
+            "reference_coverage": 0.4,
+            "min_reference_similarity": 0.28798679110608405,
+            "max_reference_similarity": 0.6745677104129139,
+            "mean_reference_similarity": 0.4896340903821656,
+            "intra_inter_similarity_ratio": 1.652927861063102,
+            "is_representative": true
+        }
+    }
+]

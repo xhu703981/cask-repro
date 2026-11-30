@@ -1,0 +1,306 @@
+[
+  {
+    "id": "7e364aa5-a8fc-4cc4-afd8-49ec3cd2974c",
+    "text": "Across the dataset, what trends can be observed in the earnings reports of companies across various sectors?",
+    "question_type": "data_global",
+    "references": [
+      "What was the adjusted funds from operations (AFFO) per share reported by Realty Income Corporation for the first quarter of 2023?",
+      "What was the non-GAAP earnings per share reported by Western Digital for the fiscal third quarter of 2024?",
+      "What was the diluted earnings per share on a GAAP basis reported by EPAM Systems for the fourth quarter of 2023?"
+    ]
+  },
+  {
+    "id": "9229f8d0-4dfd-4b3e-ba85-d6f168fe8042",
+    "text": "Across the dataset, what trends can be identified in the sales performance of retail companies over the specified periods?",
+    "question_type": "data_global",
+    "references": [
+      "What was the sales per square foot figure reported by the Macerich Company for their retail properties as of March 31, 2023?",
+      "What was the total sales figure reported by The Home Depot for the third quarter of 2023 in the United States?",
+      "What was the percentage growth in Skechers' global direct-to-consumer sales during the fourth quarter of 2023?",
+      "What was the performance of Skechers' wholesale sales in the Americas during the second quarter of 2024?"
+    ]
+  },
+  {
+    "id": "57ed5d52-39c8-42fb-a01d-3fd1763709d3",
+    "text": "Across the dataset, how do refinancing transactions impact the liquidity positions of companies?",
+    "question_type": "data_global",
+    "references": [
+      "What was the fixed interest rate for the $370 million refinance transaction completed by the Macerich Company for their campus at Green Acres on January 3, 2023?",
+      "What was the total amount of available liquidity reported by the Macerich Company as of December 31, 2023?"
+    ]
+  },
+  {
+    "id": "0925c277-b56f-4d87-8be4-2d579f2d23e9",
+    "text": "Across the dataset, how do different retail companies' sales metrics compare in terms of growth and performance?",
+    "question_type": "data_global",
+    "references": [
+      "What was the sales per square foot figure reported by the Macerich Company for their retail properties as of March 31, 2023?",
+      "What was the total sales figure reported by The Home Depot for the third quarter of 2023 in the United States?",
+      "What was the percentage growth in Skechers' global direct-to-consumer sales during the fourth quarter of 2023?",
+      "What was the performance of Skechers' wholesale sales in the Americas during the second quarter of 2024?"
+    ]
+  },
+  {
+    "id": "0753ad2d-7d31-4c21-9a56-f557b5413848",
+    "text": "Across the dataset, how do financial performance metrics vary across different companies and time periods?",
+    "question_type": "data_global",
+    "references": [
+      "What was the change in the combined ratio for Markel Corporation's underwriting operations in the United States from the year 2020 to the year 2021?",
+      "What was the total sales figure reported by The Home Depot for the third quarter of 2023 in the United States?"
+    ]
+  },
+  {
+    "id": "7fc93637-6809-4e12-ab0f-abb811f73604",
+    "text": "Across the dataset, what are the key strategic initiatives companies have undertaken to adapt to market challenges in recent years?",
+    "question_type": "data_global",
+    "references": [
+      "What specific actions has DXC Technology implemented to enhance its operating model during fiscal year 2023?",
+      "What revenue targets has Crocs, Inc. established for the Crocs brand by 2026 and for the HEYDUDE brand by 2024?",
+      "What specific strategies has JD.com employed to assist its merchants in navigating the challenges posed by the COVID-19 pandemic in China?",
+      "What specific strategies did Yum China employ to enhance restaurant margins in its operations during the fourth quarter of 2022?",
+      "In what ways has the Aon United strategy influenced the financial performance of Aon during the year 2023 across its global operations?",
+      "Which company did Iron Mountain acquire in 2022 to improve its asset lifecycle management capabilities in the United States?",
+      "What were the names of the companies that EPAM acquired in 2021 to strengthen its service offerings?"
+    ]
+  },
+  {
+    "id": "e255aa5f-ae39-4fa8-a357-c4d7b9aebc4c",
+    "text": "Across the dataset, how do external economic factors influence the dividend policies of companies?",
+    "question_type": "data_global",
+    "references": [
+      "By what percentage did EOG Resources increase its regular dividend in 2024?",
+      "As of 2024, how many consecutive years has Realty Income Corporation maintained its practice of increasing dividends?"
+    ]
+  },
+  {
+    "id": "2036eb9d-1077-4666-a8f4-8cef84203a7b",
+    "text": "Across the dataset, how do revenue trends for technology companies reflect their growth in AI and cloud services?",
+    "question_type": "data_global",
+    "references": [
+      "What is the expected revenue range for Baidu, the Chinese technology company, for the fourth quarter of 2021?",
+      "What was the year-over-year growth percentage of Baidu's AI Cloud revenue in the third quarter of 2021?"
+    ]
+  },
+  {
+    "id": "56017621-34fc-4547-9415-40955669b652",
+    "text": "Across the dataset, how have acquisitions influenced the operational capabilities and market positioning of companies?",
+    "question_type": "data_global",
+    "references": [
+      "What specific actions has DXC Technology implemented to enhance its operating model during fiscal year 2023?",
+      "What revenue targets has Crocs, Inc. established for the Crocs brand by 2026 and for the HEYDUDE brand by 2024?",
+      "What specific strategies has JD.com employed to assist its merchants in navigating the challenges posed by the COVID-19 pandemic in China?",
+      "What specific strategies did Yum China employ to enhance restaurant margins in its operations during the fourth quarter of 2022?",
+      "In what ways has the Aon United strategy influenced the financial performance of Aon during the year 2023 across its global operations?",
+      "Which company did Iron Mountain acquire in 2022 to improve its asset lifecycle management capabilities in the United States?",
+      "What were the names of the companies that EPAM acquired in 2021 to strengthen its service offerings?"
+    ]
+  },
+  {
+    "id": "c9034b7f-7d60-4f4b-914c-9c262d813aee",
+    "text": "Across the dataset, what factors appear to drive revenue growth for companies in the technology sector?",
+    "question_type": "data_global",
+    "references": [
+      "What percentage of total revenue did the cloud segment of Western Digital represent in the fiscal fourth quarter of 2024?",
+      "By how much did Western Digital's total revenue increase in the fiscal fourth quarter of 2024 compared to the fiscal third quarter of 2024?",
+      "What was the non-GAAP earnings per share reported by Western Digital for the fiscal third quarter of 2024?",
+      "What was the total revenue growth percentage reported by Autodesk for its global operations in the third quarter of 2023?",
+      "Which key products contributed to Autodesk's revenue growth during the second quarter of 2022 across its global operations?"
+    ]
+  },
+  {
+    "id": "240165ca-5672-4e1a-b443-01a3ec1ce65e",
+    "text": "Across the dataset, how do different companies' earnings metrics compare in terms of reporting standards?",
+    "question_type": "data_global",
+    "references": [
+      "What was the adjusted funds from operations (AFFO) per share reported by Realty Income Corporation for the first quarter of 2023?",
+      "What was the non-GAAP earnings per share reported by Western Digital for the fiscal third quarter of 2024?",
+      "What was the diluted earnings per share on a GAAP basis reported by EPAM Systems for the fourth quarter of 2023?"
+    ]
+  },
+  {
+    "id": "b4ab461b-2118-4538-92fb-c5c949aa34b2",
+    "text": "Across the dataset, how have corporate governance strategies impacted financial performance in the year 2023?",
+    "question_type": "data_global",
+    "references": [
+      "What was the EBIT margin reported by DXC Technology for the fourth quarter of fiscal year 2023?",
+      "What specific actions has DXC Technology implemented to enhance its operating model during fiscal year 2023?",
+      "In what ways has the Aon United strategy influenced the financial performance of Aon during the year 2023 across its global operations?"
+    ]
+  },
+  {
+    "id": "f00302b7-6707-4fc1-a07a-ca8780557466",
+    "text": "Across the dataset, how do financing terms impact the overall performance of real estate properties?",
+    "question_type": "data_global",
+    "references": [
+      "What was the fixed interest rate for the $370 million refinance transaction completed by the Macerich Company for their campus at Green Acres on January 3, 2023?",
+      "What was the sales per square foot figure reported by the Macerich Company for their retail properties as of March 31, 2023?"
+    ]
+  },
+  {
+    "id": "d7a390e8-2add-4c96-96c4-b8c8768a0a93",
+    "text": "Across the dataset, how do different real estate investment trusts compare in terms of their financial performance metrics?",
+    "question_type": "data_global",
+    "references": [
+      "What was the adjusted funds from operations (AFFO) per share reported by Realty Income Corporation for the first quarter of 2023?",
+      "As of 2024, how many consecutive years has Realty Income Corporation maintained its practice of increasing dividends?"
+    ]
+  },
+  {
+    "id": "60221347-c8c4-4a0a-8055-67c29d7b306f",
+    "text": "Across the dataset, how do different geographic locations impact the investment strategies of real estate companies?",
+    "question_type": "data_global",
+    "references": [
+      "What is the total amount of capital that VICI Properties has deployed in acquisitions and investments over the past 42 months leading up to 2024 in Las Vegas?",
+      "What percentage of the total rent collected by VICI Properties comes from its assets located in Las Vegas as of 2024?"
+    ]
+  },
+  {
+    "id": "4356058a-5442-4d76-970e-b22728370342",
+    "text": "Across the dataset, what common themes emerge in the strategies employed by companies to enhance financial performance and operational efficiency?",
+    "question_type": "data_global",
+    "references": [
+      "What specific actions has DXC Technology implemented to enhance its operating model during fiscal year 2023?",
+      "What revenue targets has Crocs, Inc. established for the Crocs brand by 2026 and for the HEYDUDE brand by 2024?",
+      "What specific strategies has JD.com employed to assist its merchants in navigating the challenges posed by the COVID-19 pandemic in China?",
+      "What specific strategies did Yum China employ to enhance restaurant margins in its operations during the fourth quarter of 2022?",
+      "In what ways has the Aon United strategy influenced the financial performance of Aon during the year 2023 across its global operations?",
+      "Which company did Iron Mountain acquire in 2022 to improve its asset lifecycle management capabilities in the United States?",
+      "What were the names of the companies that EPAM acquired in 2021 to strengthen its service offerings?"
+    ]
+  },
+  {
+    "id": "686089ad-600f-4290-ad21-cc169a3188ab",
+    "text": "Across the dataset, how do companies manage their capital returns to shareholders?",
+    "question_type": "data_global",
+    "references": [
+      "What was the reported adjusted net income for EOG Resources during the third quarter of 2024?",
+      "By what percentage did EOG Resources increase its regular dividend in 2024?",
+      "What was the total amount of available liquidity reported by the Macerich Company as of December 31, 2023?",
+      "What was the total amount of capital returned to shareholders by Prudential during the fourth quarter of 2023 in the United States?",
+      "What was the diluted earnings per share on a GAAP basis reported by EPAM Systems for the fourth quarter of 2023?",
+      "What was the cash flow from operations reported by EPAM Systems for the first quarter of 2024?"
+    ]
+  },
+  {
+    "id": "689674bc-44eb-403b-86ee-6453d56b6536",
+    "text": "Across the dataset, what trends can be identified in the underwriting operations of major insurance corporations?",
+    "question_type": "data_global",
+    "references": [
+      "What was the total gross written premium reported by Markel Corporation for its underwriting operations in the United States during the first nine months of 2021?",
+      "What was the change in the combined ratio for Markel Corporation's underwriting operations in the United States from the year 2020 to the year 2021?",
+      "What was Prudential's pre-tax adjusted operating income reported for the fourth quarter of 2024 in the United States?"
+    ]
+  },
+  {
+    "id": "9e6bbd2e-94e2-43d0-9aa4-3ee3e6d3baa4",
+    "text": "Across the dataset, how do changes in combined ratios reflect the overall health of the insurance industry?",
+    "question_type": "data_global",
+    "references": [
+      "What was the total gross written premium reported by Markel Corporation for its underwriting operations in the United States during the first nine months of 2021?",
+      "What was the change in the combined ratio for Markel Corporation's underwriting operations in the United States from the year 2020 to the year 2021?",
+      "What was Prudential's pre-tax adjusted operating income reported for the fourth quarter of 2024 in the United States?"
+    ]
+  },
+  {
+    "id": "e17fa132-745b-4e55-a17b-4e97341b8858",
+    "text": "Across the dataset, what are the key factors influencing consumer spending in various sectors during 2023?",
+    "question_type": "data_global",
+    "references": [
+      "What specific challenges is The Home Depot encountering regarding consumer demand and spending on home improvement projects in the United States during 2023?",
+      "What specific factors contributed to the growth of Aon's health solutions segment in its global operations during the year 2023?",
+      "What was the performance of Skechers' wholesale sales in the Americas during the second quarter of 2024?"
+    ]
+  },
+  {
+    "id": "95c94625-fcb7-4ca3-9ee5-765b1af93662",
+    "text": "Across the dataset, how are global companies adapting their strategies in response to market challenges in 2023?",
+    "question_type": "data_global",
+    "references": [
+      "What specific challenges is The Home Depot encountering regarding consumer demand and spending on home improvement projects in the United States during 2023?",
+      "What specific factors contributed to the growth of Aon's health solutions segment in its global operations during the year 2023?",
+      "What was the performance of Skechers' wholesale sales in the Americas during the second quarter of 2024?"
+    ]
+  },
+  {
+    "id": "ce5834c7-a948-4c31-97ac-197f1e68e106",
+    "text": "Across the dataset, what are the key operational enhancements implemented by companies to improve their governance frameworks in 2023?",
+    "question_type": "data_global",
+    "references": [
+      "What was the EBIT margin reported by DXC Technology for the fourth quarter of fiscal year 2023?",
+      "What specific actions has DXC Technology implemented to enhance its operating model during fiscal year 2023?",
+      "In what ways has the Aon United strategy influenced the financial performance of Aon during the year 2023 across its global operations?"
+    ]
+  },
+  {
+    "id": "adaac543-f625-4985-a6b3-b7d07e03ee25",
+    "text": "Across the dataset, what trends can be observed in capital expenditure projections for energy companies over the next few years?",
+    "question_type": "data_global",
+    "references": [
+      "What was the reported adjusted net income for EOG Resources during the third quarter of 2024?",
+      "What is the projected capital expenditure for EOG Resources in 2025?"
+    ]
+  },
+  {
+    "id": "1a96502c-2c67-4f67-b41b-481ae4aa9f21",
+    "text": "Across the dataset, what are the key factors influencing net income reports in the energy sector?",
+    "question_type": "data_global",
+    "references": [
+      "What was the reported adjusted net income for EOG Resources during the third quarter of 2024?",
+      "What is the projected capital expenditure for EOG Resources in 2025?"
+    ]
+  },
+  {
+    "id": "1841ec1a-5dea-4c55-b280-5ae1d57f024e",
+    "text": "Across the dataset, how are consumer spending patterns evolving in the home improvement sector?",
+    "question_type": "data_global",
+    "references": [
+      "What specific challenges is The Home Depot encountering regarding consumer demand and spending on home improvement projects in the United States during 2023?",
+      "What was the percentage growth in Skechers' global direct-to-consumer sales during the fourth quarter of 2023?"
+    ]
+  },
+  {
+    "id": "8060ef2e-e0d6-4586-ba8a-40c561921c76",
+    "text": "Across the dataset, what factors are influencing the growth of direct-to-consumer sales across various brands?",
+    "question_type": "data_global",
+    "references": [
+      "What specific challenges is The Home Depot encountering regarding consumer demand and spending on home improvement projects in the United States during 2023?",
+      "What was the percentage growth in Skechers' global direct-to-consumer sales during the fourth quarter of 2023?"
+    ]
+  },
+  {
+    "id": "c3fa82b8-4e18-4d2a-a150-b408122b4429",
+    "text": "Across the dataset, what factors influence the adjusted funds from operations (AFFO) across various real estate investment trusts?",
+    "question_type": "data_global",
+    "references": [
+      "What was the adjusted funds from operations (AFFO) per share reported by Realty Income Corporation for the first quarter of 2023?",
+      "As of 2024, how many consecutive years has Realty Income Corporation maintained its practice of increasing dividends?"
+    ]
+  },
+  {
+    "id": "9dd26c5e-7c72-4c08-9da3-88329e063a01",
+    "text": "Across the dataset, what trends can be observed in year-over-year revenue growth among leading firms?",
+    "question_type": "data_global",
+    "references": [
+      "What was the year-over-year growth percentage of Baidu's AI Cloud revenue in the third quarter of 2021?",
+      "Which key products contributed to Autodesk's revenue growth during the second quarter of 2022 across its global operations?"
+    ]
+  },
+  {
+    "id": "009eb20f-463d-491b-b96a-489c9e1b3cee",
+    "text": "Across the dataset, how does the rental income distribution vary among different assets held by real estate investment companies?",
+    "question_type": "data_global",
+    "references": [
+      "What is the total amount of capital that VICI Properties has deployed in acquisitions and investments over the past 42 months leading up to 2024 in Las Vegas?",
+      "What percentage of the total rent collected by VICI Properties comes from its assets located in Las Vegas as of 2024?"
+    ]
+  },
+  {
+    "id": "c9484f03-bdc0-4822-81ae-7db3051fefb3",
+    "text": "Across the dataset, what trends can be identified in the revenue generation of IT service providers over recent quarters?",
+    "question_type": "data_global",
+    "references": [
+      "What was the total revenue generated by EPAM during the third quarter of 2023?",
+      "What were the names of the companies that EPAM acquired in 2021 to strengthen its service offerings?"
+    ]
+  }
+]

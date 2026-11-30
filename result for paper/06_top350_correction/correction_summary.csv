@@ -1,0 +1,2 @@
+n_queries,mean_old_k,mean_new_k,mean_delta_k,mean_old_context_tokens,mean_new_context_tokens,mean_delta_context_tokens,total_delta_context_tokens
+18,300.0,338.22222222222223,38.22222222222222,175068.83333333334,195140.55555555556,20071.722222222223,361291

@@ -1,0 +1,159 @@
+{
+  "final": {
+    "answer": "Manufacturers of disposable e-cigarettes, particularly those from China like Elf Bar, have employed several methods to circumvent U.S. import restrictions on unauthorized vaping products between 2022 and 2023. These methods exploit loopholes in customs and regulatory enforcement, often involving mislabeling and strategic rebranding.\n\nHere are the key methods identified:\n\n1.  **Mislabelling Shipments:**\n    *   **Description:** Manufacturers routinely mislabel their shipments to disguise the true nature of the products. Instead of declaring them as e-cigarettes or vaping devices, they label them as innocent-sounding items that are less likely to draw scrutiny from customs officials.\n    *   **Examples:** Shipments have been mislabeled as \"battery chargers,\" \"flashlights,\" \"shoes,\" \"toys,\" \"atomizers,\" and other household items.\n    *   **Impact:** This tactic hampers efforts to block illegal products, as customs officials need to individually open and verify the contents of numerous containers, a time-consuming and resource-intensive process. For instance, in July 2023, officials intercepted $18 million worth of illegal vapes, including Elf Bar, that were mislabeled as shoes, toys, and other items, requiring officials to open and verify over two dozen containers. Esco Bars, a rival to Elf Bar, imported 30 shipments labeled as \"atomizers,\" a generic hardware component, and Magellan Technology routinely labeled its imports as \"battery chargers.\"\n\n2.  **Dodging Customs and Avoiding Taxes/Import Fees:**\n    *   **Description:** Companies actively engaged in practices to avoid paying U.S. customs duties, taxes, and import fees. This involves intentionally misrepresenting the value and nature of the goods.\n    *   **Examples:** Heaven Gifts, the parent company of iMiracle (maker of Elf Bar), explicitly advertised \"discreet\" shipping methods to buyers on its website. These methods included not mentioning e-cigarettes or the company name on the package and marking a lower value for shipments to avoid tax. The company even offered customers the option to suggest their own declared value.\n    *   **Impact:** This directly reduces the cost of importing the products, making them more competitive and increasing profit margins for sellers (e.g., Elf Bar offered a 30% profit margin, double that of other disposable e-cigarettes).\n\n3.  **Rebranding and Product Diversification:**\n    *   **Description:** When regulatory pressure increased or trademark disputes arose for specific brand names, manufacturers would simply rebrand their products under new names to continue importing and selling them.\n    *   **Examples:** iMiracle abandoned the \"Elf Bar\" name in the U.S. due to a trademark dispute and efforts by regulators to seize its imports. Its products are now sold as \"EB Create\" (and previously \"EB Design\") in various flavors. Similarly, after the FDA barred products from Chinese manufacturer Fume in July 2022, Fume launched a slew of new products, with roughly 98% of its Q3 2023 U.S. sales coming from products not on the FDA's \"red list.\"\n    *   **Impact:** This allows companies to bypass import bans and continue market penetration, making it difficult for regulators to keep up. The FDA has no fixed schedule for updating its import lists, allowing companies to quickly adapt and re-enter the market with slightly altered or renamed products.\n\n4.  **Exploiting Regulatory Loopholes:**\n    *   **Description:** Manufacturers capitalized on gaps or inconsistencies in U.S. vaping regulations.\n    *   **Examples:** Elf Bar's entry into the U.S. market in late 2021 exploited a loophole where the FDA had prohibited kid-appealing flavors from reusable vapes (like Juul) but not from disposable ones. This allowed a surge of flavored disposable e-cigarettes into the U.S. market.\n    *   **Impact:** This regulatory gap enabled the rapid growth and popularity of disposable vapes, particularly among underage teens.\n\n5.  **Using Third-Party Shippers/Freight Forwarders:**\n    *   **Description:** U.S. companies avoid direct disclosure of recipient information by utilizing third-party shippers, known as freight forwarders, who handle foreign goods on behalf of importers.\n    *   **Examples:** Customs data showed that for approximately 45 out of over 100 e-cigarette shipments from China in 2023, the U.S. recipient information was listed as \"not available.\"\n    *   **Impact:** This makes it harder for authorities to trace the ultimate recipients and hold them accountable, indicating a sophisticated understanding and manipulation of the import system.\n\nThese methods collectively highlight a sophisticated and adaptive strategy by Chinese e-cigarette manufacturers to bypass U.S. regulations, contributing to the chaotic state of the U.S. vaping market and the continued rise in teen vaping.",
+    "conf": 0.2821000415788784,
+    "K": 300,
+    "iters": 9,
+    "c_tok": 0.3333333333333333,
+    "c_con": 0.7927057168527131,
+    "v_ret": 0.03652568961163769,
+    "signal1_kind": "self_consistency",
+    "prompt_tokens": 2532460,
+    "completion_tokens": 19107,
+    "total_tokens": 2551567,
+    "stop_reason": "budget_exhausted"
+  },
+  "trace": [
+    {
+      "t": 1,
+      "K": 10,
+      "answer": "Manufacturers of disposable e-cigarettes like Elf Bar have employed several methods to circumvent U.S. import restrictions on unauthorized vaping products between 2022 and 2023. These methods include:\n\n1.  **Mislabelling Shipments**:\n    *   **Generic or unrelated items**: Companies routinely mislabel their shipments as \"battery chargers,\" \"flashlights,\" \"shoes,\" \"toys,\" \"atomizers,\" or other household items to avoid detection by customs officials. This practice was noted in the July 2023 seizur",
+      "conf": 0.3006,
+      "c_tok": 0.3333,
+      "c_con": 0.8622,
+      "v_ret": 0.0967,
+      "signal1_kind": "self_consistency",
+      "prompt_tokens": 19011,
+      "completion_tokens": 2384,
+      "total_tokens": 21395
+    },
+    {
+      "t": 2,
+      "K": 50,
+      "answer": "Manufacturers of disposable e-cigarettes like Elf Bar have employed several methods to circumvent U.S. import restrictions on unauthorized vaping products between 2022 and 2023. These methods include:\n\n1.  **Mislabelling Shipments:** Manufacturers routinely mislabel their shipments to avoid detection by customs officials. Examples of mislabeling include declaring products as \"battery chargers,\" \"flashlights,\" \"shoes,\" \"toys,\" \"atomizers,\" or \"other items.\" This tactic makes it difficult for offi",
+      "conf": 0.3071,
+      "c_tok": 0.3333,
+      "c_con": 0.7546,
+      "v_ret": 0.1443,
+      "signal1_kind": "self_consistency",
+      "prompt_tokens": 84933,
+      "completion_tokens": 2192,
+      "total_tokens": 87125
+    },
+    {
+      "t": 3,
+      "K": 90,
+      "answer": "Between 2022 and 2023, manufacturers of disposable e-cigarettes like Elf Bar employed several methods to circumvent U.S. import restrictions on unauthorized vaping products. These methods include:\n\n1.  **Mislabelling Shipments:** A primary tactic used by these manufacturers is to mislabel their product shipments. Instead of declaring them as e-cigarettes or vaping products, they routinely label them as innocuous",
+      "conf": 0.2755,
+      "c_tok": 0.3333,
+      "c_con": 0.3346,
+      "v_ret": 0.1017,
+      "signal1_kind": "self_consistency",
+      "prompt_tokens": 102808,
+      "completion_tokens": 1571,
+      "total_tokens": 104379
+    },
+    {
+      "t": 4,
+      "K": 130,
+      "answer": "Based on the provided context, manufacturers of disposable e-cigarettes like Elf Bar have used several methods to circumvent U.S. import restrictions on unauthorized vaping products between 2022 and 2023:\n\n1.  **Mislabelling Shipments**:\n    *   Manufacturers routinely mislabel their shipments as other items to avoid detection by customs officials. Examples include:\n        *   \"battery chargers\"\n        *   \"flashlights\"\n        *   \"shoes\"\n        *   \"toys\"\n        *   \"atomizers\" (a generic ",
+      "conf": 0.2908,
+      "c_tok": 0.3333,
+      "c_con": 0.7664,
+      "v_ret": 0.0765,
+      "signal1_kind": "self_consistency",
+      "prompt_tokens": 224652,
+      "completion_tokens": 1893,
+      "total_tokens": 226545
+    },
+    {
+      "t": 5,
+      "K": 170,
+      "answer": "Based on the provided context, manufacturers of disposable e-cigarettes like Elf Bar have used several methods to circumvent U.S. import restrictions on unauthorized vaping products between 2022 and 2023:\n\n1.  **Mislabelling Shipments**:\n    *   Manufacturers routinely mislabel their shipments as other items to avoid detection by customs officials. Examples mentioned include \"battery chargers,\" \"flashlights,\" \"toys,\" and \"shoes.\" This tactic makes it difficult for authorities to identify and blo",
+      "conf": 0.286,
+      "c_tok": 0.3333,
+      "c_con": 0.7491,
+      "v_ret": 0.0609,
+      "signal1_kind": "self_consistency",
+      "prompt_tokens": 294327,
+      "completion_tokens": 2132,
+      "total_tokens": 296459
+    },
+    {
+      "t": 6,
+      "K": 210,
+      "answer": "Between 2022 and 2023, manufacturers of disposable e-cigarettes like Elf Bar employed several methods to circumvent U.S. import restrictions on unauthorized vaping products. These methods primarily involved mislabeling shipments, rebranding products, and utilizing complex shipping tactics.\n\nHere's a comprehensive breakdown of the methods observed:\n\n1.  **Mislabelling Shipments**:\n    *   **Generic Descriptions**: Manufacturers routinely mislabeled their shipments to avoid detection by customs of",
+      "conf": 0.2833,
+      "c_tok": 0.3333,
+      "c_con": 0.7464,
+      "v_ret": 0.0506,
+      "signal1_kind": "self_consistency",
+      "prompt_tokens": 366957,
+      "completion_tokens": 2406,
+      "total_tokens": 369363
+    },
+    {
+      "t": 7,
+      "K": 250,
+      "answer": "Manufacturers of disposable e-cigarettes, including Elf Bar, have employed several methods to circumvent U.S. import restrictions on unauthorized vaping products between 2022 and 2023. These methods primarily involve mislabeling shipments and exploiting regulatory loopholes.\n\nHere are the specific methods identified:\n\n1.  **Mislabelling Shipments:**\n    *   **Generic Descriptions:** Manufacturers routinely mislabel their shipments with generic descriptions to avoid detection by customs officials",
+      "conf": 0.2799,
+      "c_tok": 0.3333,
+      "c_con": 0.7145,
+      "v_ret": 0.0432,
+      "signal1_kind": "self_consistency",
+      "prompt_tokens": 432309,
+      "completion_tokens": 2062,
+      "total_tokens": 434371
+    },
+    {
+      "t": 8,
+      "K": 290,
+      "answer": "Between 2022 and 2023, manufacturers of disposable e-cigarettes like Elf Bar employed several methods to circumvent U.S. import restrictions on unauthorized vaping products:\n\n1.  **Mislabelling Shipments:** Manufacturers routinely mislabeled their shipments as other items to evade customs detection. Examples cited include labeling products as \"battery chargers,\" \"flashlights,\" \"shoes,\" and \"toys.\" This tactic makes it difficult for officials to identify and block the illegal products. For instan",
+      "conf": 0.2788,
+      "c_tok": 0.3333,
+      "c_con": 0.7212,
+      "v_ret": 0.0377,
+      "signal1_kind": "self_consistency",
+      "prompt_tokens": 495969,
+      "completion_tokens": 1918,
+      "total_tokens": 497887
+    },
+    {
+      "t": 9,
+      "K": 300,
+      "answer": "Manufacturers of disposable e-cigarettes, particularly those from China like Elf Bar, have employed several methods to circumvent U.S. import restrictions on unauthorized vaping products between 2022 and 2023. These methods exploit loopholes in customs and regulatory enforcement, often involving mislabeling and strategic rebranding.\n\nHere are the key methods identified:\n\n1.  **Mislabelling Shipments:**\n    *   **Description:** Manufacturers routinely mislabel their shipments to disguise the true",
+      "conf": 0.2821,
+      "c_tok": 0.3333,
+      "c_con": 0.7927,
+      "v_ret": 0.0365,
+      "signal1_kind": "self_consistency",
+      "prompt_tokens": 511494,
+      "completion_tokens": 2549,
+      "total_tokens": 514043
+    }
+  ],
+  "usage_total": {
+    "prompt_tokens": 2532460,
+    "completion_tokens": 19107,
+    "total_tokens": 2551567
+  },
+  "wall_sec": 87.927,
+  "context_tokens": 162705,
+  "config": {
+    "K0": 10,
+    "k_step": 40,
+    "T_max": 9,
+    "tau": 0.6,
+    "schedule": [
+      10,
+      50,
+      90,
+      130,
+      170,
+      210,
+      250,
+      290,
+      300
+    ]
+  }
+}

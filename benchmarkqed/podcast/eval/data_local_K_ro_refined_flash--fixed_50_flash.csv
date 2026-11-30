@@ -1,0 +1,121 @@
+cache_key,corpus,qtype,question_id,criteria,K_ro_refined_score,fixed_50_flash_score,pass_idx,reason
+0e53353c-1231-47f9-909d-0c34b99e809b_pass0,podcast,data_local,0e53353c-1231-47f9-909d-0c34b99e809b,comprehensiveness,0.5,0.5,0,error
+0e53353c-1231-47f9-909d-0c34b99e809b_pass0,podcast,data_local,0e53353c-1231-47f9-909d-0c34b99e809b,diversity,0.5,0.5,0,error
+0e53353c-1231-47f9-909d-0c34b99e809b_pass0,podcast,data_local,0e53353c-1231-47f9-909d-0c34b99e809b,empowerment,0.5,0.5,0,error
+0e53353c-1231-47f9-909d-0c34b99e809b_pass0,podcast,data_local,0e53353c-1231-47f9-909d-0c34b99e809b,relevance,0.5,0.5,0,error
+44334e1f-0170-4af3-80fb-16f194d80bfe_pass1,podcast,data_local,44334e1f-0170-4af3-80fb-16f194d80bfe,comprehensiveness,0.5,0.5,1,"The two answers are identical, word-for-word. They cover the same points, including the core concept of 'disrespecting abstraction boundaries,' the holistic system view, and understanding underlying assumptions."
+44334e1f-0170-4af3-80fb-16f194d80bfe_pass1,podcast,data_local,44334e1f-0170-4af3-80fb-16f194d80bfe,diversity,0.5,0.5,1,"The answers are identical and therefore present the exact same perspectives and examples, such as quoting Kevin Scott's theories about Jeff Dean."
+44334e1f-0170-4af3-80fb-16f194d80bfe_pass1,podcast,data_local,44334e1f-0170-4af3-80fb-16f194d80bfe,empowerment,0.5,0.5,1,"As the answers are identical, they are equally empowering. Both explain the mindset and specific approaches (like deep dives and questioning assumptions) that a user could learn from and apply to their own work."
+44334e1f-0170-4af3-80fb-16f194d80bfe_pass1,podcast,data_local,44334e1f-0170-4af3-80fb-16f194d80bfe,relevance,0.5,0.5,1,The answers are identical. Both directly and effectively address the question of how experts like Dean and Thompson handle abstraction boundaries to optimize performance.
+44334e1f-0170-4af3-80fb-16f194d80bfe_pass0,podcast,data_local,44334e1f-0170-4af3-80fb-16f194d80bfe,comprehensiveness,0.5,0.5,0,"The two answers are identical. They both cover the same key points, such as having a holistic system view, deep diving into technology, and understanding underlying assumptions, using the exact same phrasing and examples."
+44334e1f-0170-4af3-80fb-16f194d80bfe_pass0,podcast,data_local,44334e1f-0170-4af3-80fb-16f194d80bfe,diversity,0.5,0.5,0,The answers are identical and therefore present the exact same perspectives and angles. Both reference Kevin Scott and mention Sanjay in the same context.
+44334e1f-0170-4af3-80fb-16f194d80bfe_pass0,podcast,data_local,44334e1f-0170-4af3-80fb-16f194d80bfe,empowerment,0.5,0.5,0,"As the answers are identical, they provide the same level of insight into the mindset and techniques used by these experts. A user would gain the same understanding from either text."
+44334e1f-0170-4af3-80fb-16f194d80bfe_pass0,podcast,data_local,44334e1f-0170-4af3-80fb-16f194d80bfe,relevance,0.5,0.5,0,Both answers are identical and directly address the question about how experts handle abstraction boundaries for performance optimization. There is no difference in their relevance.
+c893e23a-643c-4ff6-b995-3627668cdc2c_pass0,podcast,data_local,c893e23a-643c-4ff6-b995-3627668cdc2c,comprehensiveness,1.0,0.0,0,"Answer A includes more of the specific things Dr. Baker enjoys, such as 'loving the mountains' and 'getting away from things,' which are distinct aspects of his enjoyment even if they aren't discrete activities like kayaking. This provides a slightly fuller picture of his motivations."
+c893e23a-643c-4ff6-b995-3627668cdc2c_pass0,podcast,data_local,c893e23a-643c-4ff6-b995-3627668cdc2c,diversity,0.0,1.0,0,"Answer B provides more context about Dr. Baker's professional life, mentioning his specific work in protein design and co-founding companies. This adds a different angle by better illustrating *why* his work is so demanding and requires the mental reset his hobbies provide."
+c893e23a-643c-4ff6-b995-3627668cdc2c_pass0,podcast,data_local,c893e23a-643c-4ff6-b995-3627668cdc2c,empowerment,0.5,0.5,0,"The question is informational, seeking facts about a person's hobbies. Both answers provide the requested information clearly and effectively. Neither answer empowers a user to make a decision more than the other."
+c893e23a-643c-4ff6-b995-3627668cdc2c_pass0,podcast,data_local,c893e23a-643c-4ff6-b995-3627668cdc2c,relevance,1.0,0.0,0,"Answer A is slightly more relevant because it sticks very closely to the two parts of the question: the activities and how they complement his work. Answer B includes extra details about his professional accomplishments which, while interesting, are less directly relevant to the question asked."
+638765af-031e-4373-8c97-c6e963653166_pass0,podcast,data_local,638765af-031e-4373-8c97-c6e963653166,comprehensiveness,0.5,0.5,0,error
+638765af-031e-4373-8c97-c6e963653166_pass0,podcast,data_local,638765af-031e-4373-8c97-c6e963653166,diversity,0.5,0.5,0,error
+638765af-031e-4373-8c97-c6e963653166_pass0,podcast,data_local,638765af-031e-4373-8c97-c6e963653166,empowerment,0.5,0.5,0,error
+638765af-031e-4373-8c97-c6e963653166_pass0,podcast,data_local,638765af-031e-4373-8c97-c6e963653166,relevance,0.5,0.5,0,error
+0e53353c-1231-47f9-909d-0c34b99e809b_pass1,podcast,data_local,0e53353c-1231-47f9-909d-0c34b99e809b,comprehensiveness,0.5,0.5,1,error
+0e53353c-1231-47f9-909d-0c34b99e809b_pass1,podcast,data_local,0e53353c-1231-47f9-909d-0c34b99e809b,diversity,0.5,0.5,1,error
+0e53353c-1231-47f9-909d-0c34b99e809b_pass1,podcast,data_local,0e53353c-1231-47f9-909d-0c34b99e809b,empowerment,0.5,0.5,1,error
+0e53353c-1231-47f9-909d-0c34b99e809b_pass1,podcast,data_local,0e53353c-1231-47f9-909d-0c34b99e809b,relevance,0.5,0.5,1,error
+638765af-031e-4373-8c97-c6e963653166_pass1,podcast,data_local,638765af-031e-4373-8c97-c6e963653166,comprehensiveness,0.5,0.5,1,error
+638765af-031e-4373-8c97-c6e963653166_pass1,podcast,data_local,638765af-031e-4373-8c97-c6e963653166,diversity,0.5,0.5,1,error
+638765af-031e-4373-8c97-c6e963653166_pass1,podcast,data_local,638765af-031e-4373-8c97-c6e963653166,empowerment,0.5,0.5,1,error
+638765af-031e-4373-8c97-c6e963653166_pass1,podcast,data_local,638765af-031e-4373-8c97-c6e963653166,relevance,0.5,0.5,1,error
+c893e23a-643c-4ff6-b995-3627668cdc2c_pass1,podcast,data_local,c893e23a-643c-4ff6-b995-3627668cdc2c,comprehensiveness,0.5,0.5,1,error
+c893e23a-643c-4ff6-b995-3627668cdc2c_pass1,podcast,data_local,c893e23a-643c-4ff6-b995-3627668cdc2c,diversity,0.5,0.5,1,error
+c893e23a-643c-4ff6-b995-3627668cdc2c_pass1,podcast,data_local,c893e23a-643c-4ff6-b995-3627668cdc2c,empowerment,0.5,0.5,1,error
+c893e23a-643c-4ff6-b995-3627668cdc2c_pass1,podcast,data_local,c893e23a-643c-4ff6-b995-3627668cdc2c,relevance,0.5,0.5,1,error
+686fabff-5a7e-4454-886b-054d700361a3_pass1,podcast,data_local,686fabff-5a7e-4454-886b-054d700361a3,comprehensiveness,0.5,0.5,1,error
+686fabff-5a7e-4454-886b-054d700361a3_pass1,podcast,data_local,686fabff-5a7e-4454-886b-054d700361a3,diversity,0.5,0.5,1,error
+686fabff-5a7e-4454-886b-054d700361a3_pass1,podcast,data_local,686fabff-5a7e-4454-886b-054d700361a3,empowerment,0.5,0.5,1,error
+686fabff-5a7e-4454-886b-054d700361a3_pass1,podcast,data_local,686fabff-5a7e-4454-886b-054d700361a3,relevance,0.5,0.5,1,error
+81738770-3ebe-473a-9dff-b8c4394d1a33_pass0,podcast,data_local,81738770-3ebe-473a-9dff-b8c4394d1a33,comprehensiveness,0.5,0.5,0,error
+81738770-3ebe-473a-9dff-b8c4394d1a33_pass0,podcast,data_local,81738770-3ebe-473a-9dff-b8c4394d1a33,diversity,0.5,0.5,0,error
+81738770-3ebe-473a-9dff-b8c4394d1a33_pass0,podcast,data_local,81738770-3ebe-473a-9dff-b8c4394d1a33,empowerment,0.5,0.5,0,error
+81738770-3ebe-473a-9dff-b8c4394d1a33_pass0,podcast,data_local,81738770-3ebe-473a-9dff-b8c4394d1a33,relevance,0.5,0.5,0,error
+81738770-3ebe-473a-9dff-b8c4394d1a33_pass1,podcast,data_local,81738770-3ebe-473a-9dff-b8c4394d1a33,comprehensiveness,0.5,0.5,1,error
+81738770-3ebe-473a-9dff-b8c4394d1a33_pass1,podcast,data_local,81738770-3ebe-473a-9dff-b8c4394d1a33,diversity,0.5,0.5,1,error
+81738770-3ebe-473a-9dff-b8c4394d1a33_pass1,podcast,data_local,81738770-3ebe-473a-9dff-b8c4394d1a33,empowerment,0.5,0.5,1,error
+81738770-3ebe-473a-9dff-b8c4394d1a33_pass1,podcast,data_local,81738770-3ebe-473a-9dff-b8c4394d1a33,relevance,0.5,0.5,1,error
+686fabff-5a7e-4454-886b-054d700361a3_pass0,podcast,data_local,686fabff-5a7e-4454-886b-054d700361a3,comprehensiveness,0.5,0.5,0,error
+686fabff-5a7e-4454-886b-054d700361a3_pass0,podcast,data_local,686fabff-5a7e-4454-886b-054d700361a3,diversity,0.5,0.5,0,error
+686fabff-5a7e-4454-886b-054d700361a3_pass0,podcast,data_local,686fabff-5a7e-4454-886b-054d700361a3,empowerment,0.5,0.5,0,error
+686fabff-5a7e-4454-886b-054d700361a3_pass0,podcast,data_local,686fabff-5a7e-4454-886b-054d700361a3,relevance,0.5,0.5,0,error
+dbb9d411-025a-46dd-ab3b-c156f9c29709_pass1,podcast,data_local,dbb9d411-025a-46dd-ab3b-c156f9c29709,comprehensiveness,0.5,0.5,1,error
+dbb9d411-025a-46dd-ab3b-c156f9c29709_pass1,podcast,data_local,dbb9d411-025a-46dd-ab3b-c156f9c29709,diversity,0.5,0.5,1,error
+dbb9d411-025a-46dd-ab3b-c156f9c29709_pass1,podcast,data_local,dbb9d411-025a-46dd-ab3b-c156f9c29709,empowerment,0.5,0.5,1,error
+dbb9d411-025a-46dd-ab3b-c156f9c29709_pass1,podcast,data_local,dbb9d411-025a-46dd-ab3b-c156f9c29709,relevance,0.5,0.5,1,error
+dbb9d411-025a-46dd-ab3b-c156f9c29709_pass0,podcast,data_local,dbb9d411-025a-46dd-ab3b-c156f9c29709,comprehensiveness,0.5,0.5,0,error
+dbb9d411-025a-46dd-ab3b-c156f9c29709_pass0,podcast,data_local,dbb9d411-025a-46dd-ab3b-c156f9c29709,diversity,0.5,0.5,0,error
+dbb9d411-025a-46dd-ab3b-c156f9c29709_pass0,podcast,data_local,dbb9d411-025a-46dd-ab3b-c156f9c29709,empowerment,0.5,0.5,0,error
+dbb9d411-025a-46dd-ab3b-c156f9c29709_pass0,podcast,data_local,dbb9d411-025a-46dd-ab3b-c156f9c29709,relevance,0.5,0.5,0,error
+53c8cca9-f669-45be-8af9-01489c52b2c7_pass0,podcast,data_local,53c8cca9-f669-45be-8af9-01489c52b2c7,comprehensiveness,0.5,0.5,0,error
+53c8cca9-f669-45be-8af9-01489c52b2c7_pass0,podcast,data_local,53c8cca9-f669-45be-8af9-01489c52b2c7,diversity,0.5,0.5,0,error
+53c8cca9-f669-45be-8af9-01489c52b2c7_pass0,podcast,data_local,53c8cca9-f669-45be-8af9-01489c52b2c7,empowerment,0.5,0.5,0,error
+53c8cca9-f669-45be-8af9-01489c52b2c7_pass0,podcast,data_local,53c8cca9-f669-45be-8af9-01489c52b2c7,relevance,0.5,0.5,0,error
+53c8cca9-f669-45be-8af9-01489c52b2c7_pass1,podcast,data_local,53c8cca9-f669-45be-8af9-01489c52b2c7,comprehensiveness,0.5,0.5,1,error
+53c8cca9-f669-45be-8af9-01489c52b2c7_pass1,podcast,data_local,53c8cca9-f669-45be-8af9-01489c52b2c7,diversity,0.5,0.5,1,error
+53c8cca9-f669-45be-8af9-01489c52b2c7_pass1,podcast,data_local,53c8cca9-f669-45be-8af9-01489c52b2c7,empowerment,0.5,0.5,1,error
+53c8cca9-f669-45be-8af9-01489c52b2c7_pass1,podcast,data_local,53c8cca9-f669-45be-8af9-01489c52b2c7,relevance,0.5,0.5,1,error
+dd251841-2f5b-438c-a530-2e449ce8c30e_pass1,podcast,data_local,dd251841-2f5b-438c-a530-2e449ce8c30e,comprehensiveness,0.5,0.5,1,error
+dd251841-2f5b-438c-a530-2e449ce8c30e_pass1,podcast,data_local,dd251841-2f5b-438c-a530-2e449ce8c30e,diversity,0.5,0.5,1,error
+dd251841-2f5b-438c-a530-2e449ce8c30e_pass1,podcast,data_local,dd251841-2f5b-438c-a530-2e449ce8c30e,empowerment,0.5,0.5,1,error
+dd251841-2f5b-438c-a530-2e449ce8c30e_pass1,podcast,data_local,dd251841-2f5b-438c-a530-2e449ce8c30e,relevance,0.5,0.5,1,error
+dd251841-2f5b-438c-a530-2e449ce8c30e_pass0,podcast,data_local,dd251841-2f5b-438c-a530-2e449ce8c30e,comprehensiveness,0.5,0.5,0,error
+dd251841-2f5b-438c-a530-2e449ce8c30e_pass0,podcast,data_local,dd251841-2f5b-438c-a530-2e449ce8c30e,diversity,0.5,0.5,0,error
+dd251841-2f5b-438c-a530-2e449ce8c30e_pass0,podcast,data_local,dd251841-2f5b-438c-a530-2e449ce8c30e,empowerment,0.5,0.5,0,error
+dd251841-2f5b-438c-a530-2e449ce8c30e_pass0,podcast,data_local,dd251841-2f5b-438c-a530-2e449ce8c30e,relevance,0.5,0.5,0,error
+e068f36b-9bb7-450b-b17e-be1293465762_pass1,podcast,data_local,e068f36b-9bb7-450b-b17e-be1293465762,comprehensiveness,0.5,0.5,1,error
+e068f36b-9bb7-450b-b17e-be1293465762_pass1,podcast,data_local,e068f36b-9bb7-450b-b17e-be1293465762,diversity,0.5,0.5,1,error
+e068f36b-9bb7-450b-b17e-be1293465762_pass1,podcast,data_local,e068f36b-9bb7-450b-b17e-be1293465762,empowerment,0.5,0.5,1,error
+e068f36b-9bb7-450b-b17e-be1293465762_pass1,podcast,data_local,e068f36b-9bb7-450b-b17e-be1293465762,relevance,0.5,0.5,1,error
+e068f36b-9bb7-450b-b17e-be1293465762_pass0,podcast,data_local,e068f36b-9bb7-450b-b17e-be1293465762,comprehensiveness,0.5,0.5,0,error
+e068f36b-9bb7-450b-b17e-be1293465762_pass0,podcast,data_local,e068f36b-9bb7-450b-b17e-be1293465762,diversity,0.5,0.5,0,error
+e068f36b-9bb7-450b-b17e-be1293465762_pass0,podcast,data_local,e068f36b-9bb7-450b-b17e-be1293465762,empowerment,0.5,0.5,0,error
+e068f36b-9bb7-450b-b17e-be1293465762_pass0,podcast,data_local,e068f36b-9bb7-450b-b17e-be1293465762,relevance,0.5,0.5,0,error
+0e312792-a957-4c33-aa79-bdc9a810fd68_pass0,podcast,data_local,0e312792-a957-4c33-aa79-bdc9a810fd68,comprehensiveness,0.5,0.5,0,error
+0e312792-a957-4c33-aa79-bdc9a810fd68_pass0,podcast,data_local,0e312792-a957-4c33-aa79-bdc9a810fd68,diversity,0.5,0.5,0,error
+0e312792-a957-4c33-aa79-bdc9a810fd68_pass0,podcast,data_local,0e312792-a957-4c33-aa79-bdc9a810fd68,empowerment,0.5,0.5,0,error
+0e312792-a957-4c33-aa79-bdc9a810fd68_pass0,podcast,data_local,0e312792-a957-4c33-aa79-bdc9a810fd68,relevance,0.5,0.5,0,error
+dce757ff-65a3-4498-843f-ae35afb35fa2_pass0,podcast,data_local,dce757ff-65a3-4498-843f-ae35afb35fa2,comprehensiveness,0.5,0.5,0,error
+dce757ff-65a3-4498-843f-ae35afb35fa2_pass0,podcast,data_local,dce757ff-65a3-4498-843f-ae35afb35fa2,diversity,0.5,0.5,0,error
+dce757ff-65a3-4498-843f-ae35afb35fa2_pass0,podcast,data_local,dce757ff-65a3-4498-843f-ae35afb35fa2,empowerment,0.5,0.5,0,error
+dce757ff-65a3-4498-843f-ae35afb35fa2_pass0,podcast,data_local,dce757ff-65a3-4498-843f-ae35afb35fa2,relevance,0.5,0.5,0,error
+0e312792-a957-4c33-aa79-bdc9a810fd68_pass1,podcast,data_local,0e312792-a957-4c33-aa79-bdc9a810fd68,comprehensiveness,0.5,0.5,1,error
+0e312792-a957-4c33-aa79-bdc9a810fd68_pass1,podcast,data_local,0e312792-a957-4c33-aa79-bdc9a810fd68,diversity,0.5,0.5,1,error
+0e312792-a957-4c33-aa79-bdc9a810fd68_pass1,podcast,data_local,0e312792-a957-4c33-aa79-bdc9a810fd68,empowerment,0.5,0.5,1,error
+0e312792-a957-4c33-aa79-bdc9a810fd68_pass1,podcast,data_local,0e312792-a957-4c33-aa79-bdc9a810fd68,relevance,0.5,0.5,1,error
+dce757ff-65a3-4498-843f-ae35afb35fa2_pass1,podcast,data_local,dce757ff-65a3-4498-843f-ae35afb35fa2,comprehensiveness,0.5,0.5,1,error
+dce757ff-65a3-4498-843f-ae35afb35fa2_pass1,podcast,data_local,dce757ff-65a3-4498-843f-ae35afb35fa2,diversity,0.5,0.5,1,error
+dce757ff-65a3-4498-843f-ae35afb35fa2_pass1,podcast,data_local,dce757ff-65a3-4498-843f-ae35afb35fa2,empowerment,0.5,0.5,1,error
+dce757ff-65a3-4498-843f-ae35afb35fa2_pass1,podcast,data_local,dce757ff-65a3-4498-843f-ae35afb35fa2,relevance,0.5,0.5,1,error
+b36f75f1-88a5-42b3-b0ea-95e4c3f9c440_pass0,podcast,data_local,b36f75f1-88a5-42b3-b0ea-95e4c3f9c440,comprehensiveness,0.5,0.5,0,error
+b36f75f1-88a5-42b3-b0ea-95e4c3f9c440_pass0,podcast,data_local,b36f75f1-88a5-42b3-b0ea-95e4c3f9c440,diversity,0.5,0.5,0,error
+b36f75f1-88a5-42b3-b0ea-95e4c3f9c440_pass0,podcast,data_local,b36f75f1-88a5-42b3-b0ea-95e4c3f9c440,empowerment,0.5,0.5,0,error
+b36f75f1-88a5-42b3-b0ea-95e4c3f9c440_pass0,podcast,data_local,b36f75f1-88a5-42b3-b0ea-95e4c3f9c440,relevance,0.5,0.5,0,error
+cc006a21-4211-43b7-8cef-84a8023046fd_pass1,podcast,data_local,cc006a21-4211-43b7-8cef-84a8023046fd,comprehensiveness,0.5,0.5,1,error
+cc006a21-4211-43b7-8cef-84a8023046fd_pass1,podcast,data_local,cc006a21-4211-43b7-8cef-84a8023046fd,diversity,0.5,0.5,1,error
+cc006a21-4211-43b7-8cef-84a8023046fd_pass1,podcast,data_local,cc006a21-4211-43b7-8cef-84a8023046fd,empowerment,0.5,0.5,1,error
+cc006a21-4211-43b7-8cef-84a8023046fd_pass1,podcast,data_local,cc006a21-4211-43b7-8cef-84a8023046fd,relevance,0.5,0.5,1,error
+b36f75f1-88a5-42b3-b0ea-95e4c3f9c440_pass1,podcast,data_local,b36f75f1-88a5-42b3-b0ea-95e4c3f9c440,comprehensiveness,0.5,0.5,1,error
+b36f75f1-88a5-42b3-b0ea-95e4c3f9c440_pass1,podcast,data_local,b36f75f1-88a5-42b3-b0ea-95e4c3f9c440,diversity,0.5,0.5,1,error
+b36f75f1-88a5-42b3-b0ea-95e4c3f9c440_pass1,podcast,data_local,b36f75f1-88a5-42b3-b0ea-95e4c3f9c440,empowerment,0.5,0.5,1,error
+b36f75f1-88a5-42b3-b0ea-95e4c3f9c440_pass1,podcast,data_local,b36f75f1-88a5-42b3-b0ea-95e4c3f9c440,relevance,0.5,0.5,1,error
+cc006a21-4211-43b7-8cef-84a8023046fd_pass0,podcast,data_local,cc006a21-4211-43b7-8cef-84a8023046fd,comprehensiveness,0.5,0.5,0,error
+cc006a21-4211-43b7-8cef-84a8023046fd_pass0,podcast,data_local,cc006a21-4211-43b7-8cef-84a8023046fd,diversity,0.5,0.5,0,error
+cc006a21-4211-43b7-8cef-84a8023046fd_pass0,podcast,data_local,cc006a21-4211-43b7-8cef-84a8023046fd,empowerment,0.5,0.5,0,error
+cc006a21-4211-43b7-8cef-84a8023046fd_pass0,podcast,data_local,cc006a21-4211-43b7-8cef-84a8023046fd,relevance,0.5,0.5,0,error
+a7f2ac51-577b-4c85-add3-7ee8faa10093_pass1,podcast,data_local,a7f2ac51-577b-4c85-add3-7ee8faa10093,comprehensiveness,0.5,0.5,1,error
+a7f2ac51-577b-4c85-add3-7ee8faa10093_pass1,podcast,data_local,a7f2ac51-577b-4c85-add3-7ee8faa10093,diversity,0.5,0.5,1,error
+a7f2ac51-577b-4c85-add3-7ee8faa10093_pass1,podcast,data_local,a7f2ac51-577b-4c85-add3-7ee8faa10093,empowerment,0.5,0.5,1,error
+a7f2ac51-577b-4c85-add3-7ee8faa10093_pass1,podcast,data_local,a7f2ac51-577b-4c85-add3-7ee8faa10093,relevance,0.5,0.5,1,error
+a7f2ac51-577b-4c85-add3-7ee8faa10093_pass0,podcast,data_local,a7f2ac51-577b-4c85-add3-7ee8faa10093,comprehensiveness,0.5,0.5,0,error
+a7f2ac51-577b-4c85-add3-7ee8faa10093_pass0,podcast,data_local,a7f2ac51-577b-4c85-add3-7ee8faa10093,diversity,0.5,0.5,0,error
+a7f2ac51-577b-4c85-add3-7ee8faa10093_pass0,podcast,data_local,a7f2ac51-577b-4c85-add3-7ee8faa10093,empowerment,0.5,0.5,0,error
+a7f2ac51-577b-4c85-add3-7ee8faa10093_pass0,podcast,data_local,a7f2ac51-577b-4c85-add3-7ee8faa10093,relevance,0.5,0.5,0,error
