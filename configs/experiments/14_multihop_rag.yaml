@@ -1,0 +1,10 @@
+id: 14_multihop_rag
+title: MultiHop-RAG external corpus
+kind: historical
+api: false
+command: python archive/legacy_scripts/multihop_rag_ir.py
+shipped_dir: results/paper/14_multihop_rag
+historical_script: archive/legacy_scripts/multihop_rag_ir.py
+note: Offline IR on MultiHop-RAG. The corpus files are not in this clone. The manifest lists results/multihop_rag. The paper treats this as an external check, not the main table.
+inputs:
+  - results/multihop_rag

@@ -1,0 +1,17 @@
+id: 00_published_budgets
+title: Shipped GTE budgets
+kind: estimate
+api: false
+formula: size_rescaled_nref
+b_definition: between_document
+n_ref: 3037
+evaluation_pool: 350
+command: python -m cask estimate --config configs/experiments/00_published_budgets.yaml --output results/runs/00_published_budgets.csv
+shipped_dir: results/paper/00_key_tables
+historical_script: archive/legacy_scripts/cask_ablation.py
+note: cask_ablation.py checks gte_budgets_360.csv against min(ceil(S_T * 3037 / N), 350). No script in this tree writes that CSV. This command writes K_hat without the pool cut, and K_eval with evaluation_pool 350.
+inputs:
+  - embeddings_gte-large-en-v1.5/{corpus}_doc_emb.npy
+  - embeddings_gte-large-en-v1.5/{corpus}_{qtype}_q_emb.npy
+  - benchmarkqed/{corpus}/queries/{qtype}.json
+  - data/{corpus}/text_units.parquet

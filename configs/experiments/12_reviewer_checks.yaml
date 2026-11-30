@@ -1,0 +1,11 @@
+id: 12_reviewer_checks
+title: Reviewer checks
+kind: historical
+api: false
+command: python archive/legacy_scripts/cask_reviewer_checks.py
+shipped_dir: results/paper/12_reviewer_checks
+historical_script: archive/legacy_scripts/cask_reviewer_checks.py
+note: Offline once labels and embeddings exist. Also written by extra_checks.py, fixedk_sweep.py, phrase_ablation.py, intuition_check.py, mix_sweep.py, and within_scope_oracle.py. phrase_ablation.py can call the API.
+inputs:
+  - embeddings_gte-large-en-v1.5/{corpus}_doc_emb.npy
+  - results/gte_mainline/relevance_annotations/full_top500_remaining/annotations.jsonl

@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cask"
+version = "0.1.0"
+description = "CASK per-query retrieval depth for the paper reproduction."
+requires-python = ">=3.11"
+dependencies = [
+  "numpy==2.2.6",
+  "pandas==2.2.3",
+  "PyYAML==6.0.2",
+  "scipy==1.15.3",
+]
+
+[project.scripts]
+cask = "cask.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

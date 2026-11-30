@@ -1,0 +1,11 @@
+id: 09_judge_agreement
+title: Judge agreement
+kind: historical
+api: true
+command: python archive/legacy_scripts/judge_agreement_cask_gpt.py
+shipped_dir: results/paper/09_judge_agreement
+historical_script: archive/legacy_scripts/judge_agreement_cask_gpt.py
+note: Running this script calls a second judge. It writes under results/paper/09_judge_agreement. Answers are cut to 12000 characters in the archived script. That cut is not in the paper. See docs/CAPS_AUDIT.md.
+inputs:
+  - results/paper/00_key_tables/gte_budgets_360.csv
+  - results/gte_mainline/full_common_component_vs_surprise/per_query.csv

@@ -1,0 +1,10 @@
+id: 15_graphrag_bench
+title: GraphRAG-Bench external corpora
+kind: historical
+api: false
+command: python archive/legacy_scripts/graphrag_bench_ir.py
+shipped_dir: results/paper/15_graphrag_bench
+historical_script: archive/legacy_scripts/graphrag_bench_ir.py
+note: Offline IR on Novel and Medical. The manifest lists results/graphrag_bench. Those files are not in this clone.
+inputs:
+  - results/graphrag_bench

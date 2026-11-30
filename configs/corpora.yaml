@@ -1,0 +1,17 @@
+# Study design for the three corpora in the paper. Chunk counts are the
+# reported sizes. They are not used to clip K.
+corpora:
+  - id: ap_news
+    chunks: 3037
+    documents: 1397
+  - id: podcast
+    chunks: 1829
+    documents: 60
+  - id: ect_qa
+    chunks: 3148
+    documents: 480
+qtypes:
+  - data_local
+  - activity_local
+  - data_global
+  - activity_global

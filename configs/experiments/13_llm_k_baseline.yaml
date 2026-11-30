@@ -1,0 +1,11 @@
+id: 13_llm_k_baseline
+title: LLM-K baseline
+kind: historical
+api: true
+command: python archive/legacy_scripts/llm_k_baseline.py
+shipped_dir: results/paper/13_llm_k_baseline
+historical_script: archive/legacy_scripts/llm_k_baseline.py
+note: The question-only K call uses max_tokens 16 in the archived script. That cap is not part of CASK. The script writes results/paper/13_llm_k_baseline.
+inputs:
+  - results/paper/00_key_tables/gte_budgets_360.csv
+  - benchmarkqed/{corpus}/queries/{qtype}.json

@@ -1,0 +1,8 @@
+# Paper section 4. gemini-2.5-flash at temperature 0.
+# The paper does not state an output token cap. max_tokens stays null
+# until the author sets it. The 2026-09-27 protocol recorded 8192.
+model: google/gemini-2.5-flash
+temperature: 0
+max_tokens: null
+prompt_file: configs/prompts/generate.txt
+route_env: OPENROUTER_API_KEY

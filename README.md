@@ -1,64 +1,71 @@
-﻿# residual-k3 workspace
+﻿# CASK
 
-Clean working tree for the **ungated residual-k3** mainline only.
-Created 2026-09-24. Old experiments stay under `analysis/` (untouched).
+CASK estimates how many passages a query should receive. The formula is in `METHOD.md`. The manuscript is `paper_cask/main_revised.tex`. The numeric tables cited by that manuscript are in `results/paper/`.
 
-## Method (mainline)
+This repo was the author's `residual_k3_workspace` folder. The reproduction commands are `python -m cask`. Older runners are in `archive/legacy_scripts/`. Their Windows paths were rewritten to the repo root. What moved, and why, is in `archive/NOTE.md`.
 
-- Soft-support after QR-removing the dense top-3 document span from the corpus embedding matrix
-- Budget `K = clip(ceil(K_sup_residual), 1, 300)`
-- Contexts: bge-reranker-v2-m3 reorder of dense top-350, then take top-K
-- AQ: OpenRouter `google/gemini-2.5-flash`; pairwise judge **v2** (no Prefer-TIE)
-- Corpora: AP News, Podcast, ECT-QA (MultiHop shelved for weak local/global stratification)
+## Install
 
-**Not in this folder:** gate30 (`K0<30` lift), Prefer-TIE judge v1 as primary, `max(K0,K3)`, old IR ksup batteries, adaptive_k_v2 / simple_adaptive.
+```bash
+python3 -m venv .venv
+.venv/bin/pip install -r requirements.txt
+.venv/bin/pip install -e .
+.venv/bin/python -m cask doctor
+```
+
+`requirements.txt` pins numpy, pandas, PyYAML, and scipy. Copy `.env.example` to the environment only when you intend to run an archived script that calls a model. The commands below do not read the key.
+
+## Commands
+
+| Command | What it does |
+|---|---|
+| `python -m cask doctor` | Checks the four libraries and the config files. |
+| `python -m cask plan --dry-run` | Lists each paper folder, the command that regenerates it, and which inputs are missing. |
+| `python -m cask show --experiment 00_published_budgets` | Prints row counts for one shipped directory. |
+| `python -m cask estimate --config configs/experiments/00_paper_formula.yaml --dry-run` | Resolves the paper formula and the embedding paths. Writes nothing. |
+| `python -m cask estimate --config configs/experiments/00_paper_formula.yaml --output results/runs/00_paper_formula.csv` | Computes K-hat when the embedding files exist. Refuses to write into `results/paper`. |
+| `python -m cask smoke --evidence docs/verification/smoke_evidence.json` | Runs the formula on synthetic scores and a stub LLM client. |
+| `make test` | Runs `tests/test_cask.py`. |
+| `scripts/verify_cask.sh` | Installs the env and runs the checks in `.cursor/skills/verify-cask/SKILL.md`. |
+
+`scripts/run_pipeline.py` forwards arguments to the same CLI. With no arguments it prints the plan.
+
+## Paper result map
+
+`docs/PAPER_RESULTS.md` is the map. `python -m cask plan --dry-run` prints the same ids with `present` or `MISSING` on each input.
+
+Two budget commands exist on purpose.
+
+- `configs/experiments/00_paper_formula.yaml` is `K_hat = max(1, ceil(T^2 * S_T))` with all-pairs `b`. That is the manuscript.
+- `configs/experiments/00_published_budgets.yaml` is `max(1, ceil(S_T * 3037 / N))` with between-document `b`, then `K_eval = min(K_hat, 350)`. That is the rule `cask_ablation.py` checks against `gte_budgets_360.csv`.
+
+The 350-candidate pool is an execution limit in those experiment files. It is not a parameter of `estimate_k`.
 
 ## Layout
 
 ```
-residual_k3_workspace/
-  README.md                 (this file)
-  METHOD.md                 short method card
-  bge_m3_cache.json         rerank cache (copied; writable)
-  k_budgets/                per-query K3 tables
-  scripts/                  runners pointed at this workspace
-  results/
-    answers/{residual_k3_rr,fixed_10_rr,fixed_100_rr,fixed_300_rr}/{ap_news,podcast,ect_qa}/
-    judgments/*__judge_v2.jsonl   (ungated residual vs fixed only)
-    SUMMARY_*.md, JUDGE_PROMPT_V2.txt, budget/roster/flat csvs
+src/cask/                 estimator, CLI, stub LLM client
+configs/                  method, corpora, generation, baselines, one YAML per paper stage
+configs/prompts/          generation prompt from the 2026-09-27 protocol
+paper_cask/               manuscript, bibliography, figures
+results/paper/            shipped CSV and JSON tables
+results/runs/             outputs of a fresh estimate. gitignored except .gitkeep
+benchmarkqed/             AutoQ question packs and older eval dumps
+data/                     small maps that were in the snapshot. See data/README.md
+archive/legacy_scripts/   original runners
+archive/residual_k3/      residual-k3 budgets, IR table, protocol notes
+archive/paper_drafts/     early markdown drafts
+docs/                     result map, cap audit, open questions, verification log
 ```
 
-Self-contained data (copied into this workspace):
-- `benchmarkqed/` — `.env`, `embeddings/`, and query packs for `ap_news` / `podcast` / `ect_qa`
-- `data/` — raw chunks for the same three corpora (~587 MB)
+## Large artifacts
 
-Not copied (still only under repo `benchmarkqed/` / `data/`): triviaqa, asqa, relevance_annotations, qasper, arxiv, multihop_rag, and the old numbered experiment scripts (~3+ GB of unrelated archives).
+`_FULL_FILE_MANIFEST.tsv` lists 31,002 files from the working folder, about 3.9 GiB. They are not in git. `ARTIFACTS.md` lists each file of at least 5 MB, plus directory totals, the step that produces or consumes it, and a blank download field. Hosting is not decided. Zenodo fits a versioned dump of `results/gte_mainline` and the embedding folders. Hugging Face Datasets fits the embedding matrices and the query packs. GitHub Releases fits the two rerank caches, which are about 10 MB each. The author can pick one later. The download column in `ARTIFACTS.md` is empty until then.
 
-## Scripts
+## Verification
 
-| Script | Role |
-|--------|------|
-| `compute_residual_k3_new.py` | Recompute K3 → `k_budgets/` |
-| `run_aq_residual_k3.py` | AP/Podcast generate residual answers (+ legacy judge v1) |
-| `run_aq_ect_residual_vs_fixed.py` | ECT generate residual + fixed answers |
-| `run_aq_ect_residual_k3_judge_v2.py` | ECT judge v2 |
-| `run_aq_ap_podcast_judge_v2.py` | AP/Podcast judge v2 |
-| `judge_v2.py` / probes / `diag_fixed100.py` | helpers |
+`.cursor/skills/verify-cask/SKILL.md` is the check. A passing run shows the synthetic K-hat is above 350, the stub client is used, and no socket connect is attempted. It does not regenerate the paper tables. The log from the run that built this tree is `docs/verification/command_log.txt`.
 
-All runners use `OUT = residual_k3_workspace/results` and `RES_CSV = k_budgets/per_query_k3.csv`.
+## Caps
 
-## Canonical summaries
-
-- `results/SUMMARY_ect_residual_k3_v2.md`
-- `results/SUMMARY_ap_podcast_v2.md`
-
-## Where the old stuff is
-
-Frozen (do not extend for mainline):
-- `analysis/ksup_rerank_ir_20260919/` — full prior IR + AQ dump, including gate30 + Prefer-TIE
-- `analysis/adaptive_k_v2/`, `analysis/simple_adaptive_20260921/`
-- `scripts/` at repo root — originals; prefer copies under this workspace
-
-## Next experiments (suggested)
-
-Non-inferiority + token savings significance on existing judge-v2 jsonl; then matched-budget fixed-K at mean K3 per corpus.
+`docs/CAPS_AUDIT.md` lists defaults and caps found in the tree. The estimator keeps `max(1, ceil(...))` because that is the paper formula. Pool sizes, fixed-K baselines, and the self-route values 10 and 300 are named in `configs/baselines.yaml` and `configs/primary_pipeline.yaml`. Archived scripts still contain 300-clips, `max_tokens=8192`, and a 12000-character judge cut. Those need a decision before a rerun should drop them. Questions for the author are in `docs/OPEN_QUESTIONS.md`.

@@ -1,0 +1,13 @@
+id: 11_ablation
+title: Formula ablation
+kind: historical
+api: false
+command: python archive/legacy_scripts/cask_ablation.py
+shipped_dir: results/paper/11_ablation
+historical_script: archive/legacy_scripts/cask_ablation.py
+note: Offline. Needs GTE embeddings, the rerank cache, and the top-500 labels. Writes results/paper/11_ablation. The script applies min(K, 350) to every variant, including the paper formula.
+inputs:
+  - embeddings_gte-large-en-v1.5/{corpus}_doc_emb.npy
+  - data/{corpus}/text_units.parquet
+  - benchmarkqed/{corpus}/queries/{qtype}.json
+  - caches/bge_m3_rerank_gte_top350.json

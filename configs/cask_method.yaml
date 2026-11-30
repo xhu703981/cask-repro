@@ -1,0 +1,4 @@
+formula: khat
+b_definition: all_pairs
+sigma: population
+paper: paper_cask/main_revised.tex equation for K-hat

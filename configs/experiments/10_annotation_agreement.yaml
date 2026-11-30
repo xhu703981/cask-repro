@@ -1,0 +1,10 @@
+id: 10_annotation_agreement
+title: Annotation agreement
+kind: historical
+api: true
+command: python archive/legacy_scripts/annotation_agreement_gpt.py
+shipped_dir: results/paper/10_annotation_agreement
+historical_script: archive/legacy_scripts/annotation_agreement_gpt.py
+note: Running this script calls gpt-4.1 to relabel chunks. It writes results/paper/10_annotation_agreement.
+inputs:
+  - results/gte_mainline/relevance_annotations/full_top500_remaining/annotations.jsonl

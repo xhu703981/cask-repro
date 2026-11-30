@@ -1,0 +1,7 @@
+Based on the following context, answer the question. Be comprehensive and specific.
+
+Context:
+{context}
+
+Question: {question}
+Answer:

@@ -1,0 +1,30 @@
+{
+  "command": "python -m cask smoke",
+  "formula": "khat",
+  "temperature_used_for_wide_scores": 1.0,
+  "raw_support": 559.7629902169887,
+  "k_hat": 560,
+  "k_hat_exceeds_350": true,
+  "evaluation_pool_applied_inside_estimator": false,
+  "zero_row_raises": true,
+  "zero_sigma_raises": true,
+  "b_of_random_unit_rows": 0.06064259364975017,
+  "stub_answer": "stub-answer",
+  "stub_calls": 1,
+  "stub_max_tokens": null,
+  "openai_imported": false,
+  "network_connect_attempts": 0,
+  "generation_model": "google/gemini-2.5-flash",
+  "generation_temperature": 0,
+  "generation_max_tokens_in_config": null,
+  "files_written": [
+    "/tmp/cask-verify-Be2o/smoke_evidence.json"
+  ],
+  "does_not_prove": [
+    "The synthetic scores are not AP News, Podcast, or earnings calls.",
+    "No embedding file was loaded.",
+    "No OpenRouter or Gemini request was sent.",
+    "Shipped CSVs in results/paper were not recomputed.",
+    "A K_hat above 350 only shows that this process did not apply the evaluation pool."
+  ]
+}
