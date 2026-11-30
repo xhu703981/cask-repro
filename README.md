@@ -53,8 +53,8 @@ The 350-candidate pool is an execution limit in those experiment files. It is no
 ```
 src/cask/                 corpus, embed, retrieve, baselines, estimator, generate, evaluate, pipeline
 configs/                  one YAML per stage, plus primary_pipeline.yaml and the smoke fixture
-configs/prompts/          generation, self-route, LLM-K, and judge prompts
-third_party/              pinned TAA-k, Surprise, and DynamicRAG sources. AB-RAG is fetched, not vendored
+configs/prompts/          generation, self-route, and judge prompts
+third_party/              pinned TAA-k and Adaptive-k sources
 paper_cask/               manuscript, bibliography, figures
 results/paper/            shipped CSV and JSON tables
 results/runs/             outputs of a fresh run. gitignored except .gitkeep
@@ -68,7 +68,7 @@ docs/                     result map, cap audit, open questions, verification lo
 
 ## Large artifacts
 
-`_FULL_FILE_MANIFEST.tsv` lists 31,002 files from the working folder, about 3.9 GiB. They are not in git. `ARTIFACTS.md` lists each file of at least 5 MB, plus directory totals, the step that produces or consumes it, and a blank download field. Hosting is not decided. Zenodo fits a versioned dump of `results/gte_mainline` and the embedding folders. Hugging Face Datasets fits the embedding matrices and the query packs. GitHub Releases fits the two rerank caches, which are about 10 MB each. The author can pick one later. The download column in `ARTIFACTS.md` is empty until then.
+`_FULL_FILE_MANIFEST.tsv` lists 31,002 files from the working folder, about 3.9 GiB. They are not in git. `ARTIFACTS.md` lists each large file. Datasets are third-party: obtain them from their original sources. Embeddings are regenerable with the pipeline. No separate hosting is needed.
 
 ## Verification
 

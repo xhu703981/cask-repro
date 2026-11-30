@@ -1,4 +1,4 @@
-# LLM-K baseline
+# Query-only estimates
 
 ## Sub-features
 
@@ -7,7 +7,7 @@
 
 ## How to get to it (user POV)
 
-The shipped tables are already in `results/paper/13_llm_k_baseline`. Regeneration is `python archive/legacy_scripts/llm_k_baseline.py`.
+The robustness section asks an LLM for a passage count from the question text alone (`paper_cask/main_revised.tex` lines 445-446 and appendix paragraph Query-only details, line 523). The shipped tables are `results/paper/13_llm_k_baseline`. This is not one of the seven baselines, and `python -m cask pipeline` does not run it.
 
 ## Driving it with the CLI
 
@@ -16,8 +16,8 @@ The shipped tables are already in `results/paper/13_llm_k_baseline`. Regeneratio
 .venv/bin/python -m cask show --experiment 13_llm_k_baseline
 ```
 
-Plan exits 0 and prints `files_written: none`. Show prints a row count for each CSV in the shipped directory. For an estimate config, a real run without `--dry-run` exits 2 while the listed inputs are missing, and it does not create the output file.
+Plan exits 0 and prints `files_written: none`. Show prints a row count for each CSV in the shipped directory.
 
 ## Gotchas
 
-The question-only K call uses max_tokens 16 in the archived script. That cap is not part of CASK. The script writes results/paper/13_llm_k_baseline. Historical script: `archive/legacy_scripts/llm_k_baseline.py`. API flag on the experiment file: true. Plan does not call that script. If `api` is true, running the historical script spends API quota. Verification stops at the plan.
+The historical script is `archive/legacy_scripts/llm_k_baseline.py`. It calls an API and uses `max_tokens` 16. Plan does not call that script. Verification stops at the plan.

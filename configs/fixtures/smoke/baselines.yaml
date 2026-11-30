@@ -40,39 +40,6 @@ fixed_k:
   - 10
   - 100
   - 300
-llm_k:
-  model: google/gemini-2.5-flash
-  temperature: 0
-  max_tokens: 16
-  prompt_file: configs/prompts/llm_k.txt
-  paper: "llm_k_baseline.py. The prompt asks for an integer from 1 to 350. max_tokens 16 is that script."
-ab_rag:
-  schedule: project_scale
-  smoke_selected_k: 2
-  paper_schedule:
-    K0: 5
-    k_step: 5
-    T_max: 3
-  project_scale:
-    K0: 10
-    k_step: 50
-    T_max: 9
-    tau: 0.6
-    alpha: 0.7
-    beta: 0.05
-    gamma: 0.25
-    n_consistency: 3
-    k_clip: 300
-  paper: "Not a reported CASK baseline. Upstream CONFIG is the 5/10/15 schedule. The archived adapter used project_scale and stopped early."
-dynamicrag:
-  models:
-    - gasolsun/DynamicRAG-7B
-    - gasolsun/DynamicRAG-8B
-  selected_model: gasolsun/DynamicRAG-7B
-  candidate_pool: 40
-  k_min: 1
-  k_clip: 300
-  paper: "Not a reported CASK baseline. The stub refused to load either checkpoint."
 hybrid_rrf:
   dense_weight: 0.80
   bm25_weight: 0.20

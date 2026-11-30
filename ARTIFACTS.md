@@ -2,7 +2,7 @@
 
 `_FULL_FILE_MANIFEST.tsv` lists every file in the working folder that this git snapshot did not include, plus the small files that were copied. 31002 files, 3.895 GiB.
 
-The download column is empty. Hosting is not chosen. A Zenodo deposit can hold `results/gte_mainline` and the embedding directories as one versioned archive. A Hugging Face dataset can hold the embedding matrices and the AutoQ packs. GitHub Releases can hold `bge_m3_cache.json` and `caches/bge_m3_rerank_gte_top350.json`, about 10 MB each. Pick one later and fill the download column.
+The download column is empty. Datasets are third-party: obtain them from their original sources and build the passage tables with the chunk recipe in `configs/corpora.yaml`. Embeddings are regenerable with `python -m cask embed` once those tables exist. No separate hosting is needed for this snapshot.
 
 ## Directory totals
 

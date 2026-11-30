@@ -4,7 +4,7 @@
 
 - Dense retrieval of the top-350 pool, then the BGE reranker.
 - Hybrid BM25 plus dense with reciprocal rank fusion.
-- Baselines: fixed K, self-route, Surprise, Adaptive-k, TAA-k, AB-RAG, DynamicRAG, and LLM-K.
+- Baselines: Adaptive-k, TAA-k, Surprise, Self-Route, and Fixed-10/100/300.
 
 ## How to get to it (user POV)
 
@@ -20,4 +20,4 @@ The text names the pool 350, `BAAI/bge-reranker-v2-m3`, the RRF constant 60, and
 
 ## Gotchas
 
-Surprise and TAA-k load functions from `third_party/taa-k` by parsing the file. They do not import that package, because the package imports a client at import time. Adaptive-k is the largest-gap rule from the archived taguchi script, not `_maxdiff_topn` in the vendored Adaptive-k file. AB-RAG's `schedule` is null, so a real primary run raises before calling the checkout. DynamicRAG's `selected_model` is null for the same reason. The smoke fixture sets both so the stub chain can finish, and it records that the weights were not loaded.
+Surprise and TAA-k load functions from `third_party/taa-k` by parsing the file. They do not import that package, because the package imports a client at import time. Adaptive-k follows `find_threshold_largest_gap` and the buffer of 5 in `third_party/adaptive-k-retrieval/retriever.py`. The numpy function is what the pipeline runs. The seven budgets are the ones in `paper_cask/main_revised.tex` lines 187-194 and appendix `app:baselines`.

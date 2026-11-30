@@ -20,7 +20,6 @@ Each file is one paper stage or one pipeline stage. The cheap drive is `python -
 - [14_multihop_rag](14_multihop_rag.md)
 - [15_graphrag_bench](15_graphrag_bench.md)
 - [16_subcorpus](16_subcorpus.md)
-- [17_nfcorpus](17_nfcorpus.md)
 - [paper_formula_smoke](paper_formula_smoke.md)
 - [stage_corpus](stage_corpus.md)
 - [stage_embed](stage_embed.md)

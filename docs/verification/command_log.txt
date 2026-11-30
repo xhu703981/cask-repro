@@ -24,6 +24,7 @@ test_size_rescale_needs_an_explicit_n_ref (test_cask.MethodTests.test_size_resca
 test_soft_support_and_k_hat_match_the_formula (test_cask.MethodTests.test_soft_support_and_k_hat_match_the_formula) ... ok
 test_wide_support_is_not_cut_at_350 (test_cask.MethodTests.test_wide_support_is_not_cut_at_350) ... ok
 test_zero_sigma_and_zero_row_raise (test_cask.MethodTests.test_zero_sigma_and_zero_row_raise) ... ok
+test_ect_chunker_merges_or_drops_the_short_tail (test_pipeline.PipelineTests.test_ect_chunker_merges_or_drops_the_short_tail) ... ok
 test_hybrid_ranks_are_one_based (test_pipeline.PipelineTests.test_hybrid_ranks_are_one_based) ... ok
 test_largest_gap_uses_the_config (test_pipeline.PipelineTests.test_largest_gap_uses_the_config) ... ok
 test_missing_primary_inputs_exit_2 (test_pipeline.PipelineTests.test_missing_primary_inputs_exit_2) ... ok
@@ -32,20 +33,20 @@ test_smoke_pipeline_resumes (test_pipeline.PipelineTests.test_smoke_pipeline_res
 test_sources_do_not_import_archive (test_pipeline.PipelineTests.test_sources_do_not_import_archive) ... ok
 
 ----------------------------------------------------------------------
-Ran 19 tests in 0.551s
+Ran 20 tests in 0.538s
 
 OK
 queries: 2
 matrices_written: 3
-analysis: /tmp/tmptqn2f1il/run/paper_analysis
+analysis: /tmp/tmptnxgunao/run/paper_analysis
 network_calls: no
 === smoke ===
 queries: 2
 matrices_written: 3
-analysis: /tmp/cask-verify-hk2S/pipeline/paper_analysis
+analysis: /tmp/cask-verify-Dj5E/pipeline/paper_analysis
 network_calls: no
 {"k_hat": 560, "k_hat_exceeds_350": true, "pipeline_queries": 2, "pipeline_k_hat": [19, 19], "network_connect_attempts": 0, "openai_imported": false}
-wrote /tmp/cask-verify-hk2S/smoke_evidence.json
+wrote /tmp/cask-verify-Dj5E/smoke_evidence.json
 === pipeline dry-run ===
 pipeline
 config: configs/primary_pipeline.yaml
@@ -172,12 +173,6 @@ adaptive_k: implementation=largest_gap_ignore_tail ignore_extreme=0.0 ignore_ext
 taa_k: candidate_pool=350 min_topn=0 window_step=1 k_min=1 k_clip=300 upstream=third_party/taa-k
 surprise: p=0.1 left_trim=0.05 right_trim=0.05 min_noise_ratio=0.3 min_excess_count=5 candidate_pool=350 k_min=1 k_clip=300 upstream=third_party/taa-k/surprise.py
 self_route: seed_k=10 escalate_k=300 route_max_tokens=512 route_max_context_chars=120000 prompt_file=configs/prompts/self_route.txt
-llm_k: model=google/gemini-2.5-flash temperature=0 max_tokens=16 prompt_file=configs/prompts/llm_k.txt
-dynamicrag: models=['gasolsun/DynamicRAG-7B', 'gasolsun/DynamicRAG-8B'] selected_model=None candidate_pool=40 k_min=1 k_clip=300
-ab_rag.schedule: None
-ab_rag checkout: MISSING third_party/checkouts/ab-rag/experiments/04_adaptive_loop.py
-ab_rag entry: experiments/04_adaptive_loop.py
-ab_rag does not reimplement confidence. A real run imports the checkout.
 network_calls: no
 files_written: none
 stage: generate
@@ -332,12 +327,6 @@ adaptive_k: implementation=largest_gap_ignore_tail ignore_extreme=0.0 ignore_ext
 taa_k: candidate_pool=350 min_topn=0 window_step=1 k_min=1 k_clip=300 upstream=third_party/taa-k
 surprise: p=0.1 left_trim=0.05 right_trim=0.05 min_noise_ratio=0.3 min_excess_count=5 candidate_pool=350 k_min=1 k_clip=300 upstream=third_party/taa-k/surprise.py
 self_route: seed_k=10 escalate_k=300 route_max_tokens=512 route_max_context_chars=120000 prompt_file=configs/prompts/self_route.txt
-llm_k: model=google/gemini-2.5-flash temperature=0 max_tokens=16 prompt_file=configs/prompts/llm_k.txt
-dynamicrag: models=['gasolsun/DynamicRAG-7B', 'gasolsun/DynamicRAG-8B'] selected_model=None candidate_pool=40 k_min=1 k_clip=300
-ab_rag.schedule: None
-ab_rag checkout: MISSING third_party/checkouts/ab-rag/experiments/04_adaptive_loop.py
-ab_rag entry: experiments/04_adaptive_loop.py
-ab_rag does not reimplement confidence. A real run imports the checkout.
 network_calls: no
 files_written: none
 files_written: none
@@ -768,13 +757,13 @@ missing_inputs: 4
 network_calls_from_this_command: no
 
 id: 13_llm_k_baseline
-title: LLM-K baseline
+title: Query-only estimates
 kind: historical
 api: True
 command: python archive/legacy_scripts/llm_k_baseline.py
 shipped_dir: results/paper/13_llm_k_baseline
 historical_script: archive/legacy_scripts/llm_k_baseline.py
-note: The question-only K call uses max_tokens 16 in the archived script. That cap is not part of CASK. The script writes results/paper/13_llm_k_baseline.
+note: Robustness paragraph Query-only estimates, paper_cask/main_revised.tex lines 445-446, and appendix line 523. Not one of the seven baselines. The pipeline does not run this call. The script uses max_tokens 16 and calls an API.
 inputs:
   present  results/paper/00_key_tables/gte_budgets_360.csv
   present  benchmarkqed/ap_news/queries/data_local.json
@@ -835,19 +824,6 @@ inputs:
   MISSING  data/ect_qa/text_units.parquet
   MISSING  results/gte_mainline/relevance_annotations/full_top500_remaining/annotations.jsonl
 missing_inputs: 7
-network_calls_from_this_command: no
-
-id: 17_nfcorpus
-title: NFCorpus external corpus
-kind: historical
-api: False
-command: python archive/legacy_scripts/nfcorpus_ir.py
-shipped_dir: results/paper/17_nfcorpus
-historical_script: archive/legacy_scripts/nfcorpus_ir.py
-note: Offline. nfcorpus_rerank.py adds a partial rerank table and can call a reranker. The manifest lists results/nfcorpus. Those files are not in this clone.
-inputs:
-  MISSING  results/nfcorpus
-missing_inputs: 1
 network_calls_from_this_command: no
 
 dry_run: yes

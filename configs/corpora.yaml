@@ -43,18 +43,18 @@ chunk_recipe:
     overlap_tokens: 100
     short_tail_tokens: null
     short_tail_policy: null
-    source: "2026-09-27 protocol. GraphRAG-style text_units. The producer is not in this snapshot."
+    source: "paper_cask/main_revised.tex line 163: 600-token chunks, 100-token overlap, from GraphRAG and BenchmarkQED. The encoding is not named. Protocol archive/residual_k3/docs/EXPERIMENT_PROTOCOL_mainline.md lines 19-20. No chunker for these corpora is in the parent scripts."
   podcast:
     tokenizer: unknown
     window_tokens: 600
     overlap_tokens: 100
     short_tail_tokens: null
     short_tail_policy: null
-    source: "2026-09-27 protocol. GraphRAG-style text_units. The producer is not in this snapshot."
+    source: "paper_cask/main_revised.tex line 163: 600-token chunks, 100-token overlap, from GraphRAG and BenchmarkQED. The encoding is not named. Protocol archive/residual_k3/docs/EXPERIMENT_PROTOCOL_mainline.md lines 19-20. No chunker for these corpora is in the parent scripts."
   ect_qa:
     tokenizer: cl100k_base
     window_tokens: 600
     overlap_tokens: 0
     short_tail_tokens: 100
     short_tail_policy: merge_into_previous_or_drop
-    source: "2026-09-27 protocol. scripts/ingest_mhrag_ect.py is not in this snapshot."
+    source: "paper_cask/main_revised.tex line 163: non-overlapping 600-token chunks, tails under 100 tokens merged. Encoding is tiktoken cl100k_base in the parent script ingest_mhrag_ect.py lines 14-16 and 23-50."

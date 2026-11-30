@@ -14,12 +14,8 @@ import numpy as np
 import pandas as pd
 
 from cask.baselines import (
-    ab_rag_k,
     adaptive_k,
     describe as describe_baselines,
-    dynamicrag_k,
-    dynamicrag_prompt,
-    llm_k,
     load_baselines,
     self_route_k,
     surprise_k,
@@ -251,7 +247,6 @@ def run_pipeline(path: Path, *, dry_run: bool, run_dir: Path | None, replies: di
     evaluation = load_eval_config(root / cfg["evaluation"])
     prompt = (root / generation["prompt_file"]).read_text(encoding="utf-8")
     route_prompt = (root / baselines["self_route"]["prompt_file"]).read_text(encoding="utf-8")
-    llm_prompt = (root / baselines["llm_k"]["prompt_file"]).read_text(encoding="utf-8")
     judge_prompt = (root / evaluation["judge_prompt_file"]).read_text(encoding="utf-8")
     client = StubClient() if replies is not None else None
     missing = []
@@ -381,47 +376,6 @@ def run_pipeline(path: Path, *, dry_run: bool, run_dir: Path | None, replies: di
                     client,
                 )
                 methods["self_route"] = self_route_k(route_reply, baselines["self_route"])
-                llm_reply = _complete(
-                    "llm_k",
-                    baselines["llm_k"],
-                    [
-                        {
-                            "role": "user",
-                            "content": llm_prompt.format(
-                                desc=corpus["description"], question=row["text"]
-                            ),
-                        }
-                    ],
-                    replies,
-                    client,
-                )
-                methods["llm_k"] = llm_k(llm_reply, int(baselines["evaluation_pool"]))
-                docs = [{"title": unit["document_id"], "text": unit["text"]} for unit in units[: int(baselines["dynamicrag"]["candidate_pool"])]]
-                dynamicrag_prompt(row["text"], docs)
-                dyn_model = baselines["dynamicrag"]["selected_model"]
-                if not dyn_model:
-                    raise ValueError(
-                        "dynamicrag.selected_model is null. Name gasolsun/DynamicRAG-7B or "
-                        "gasolsun/DynamicRAG-8B in the config. The pipeline does not choose."
-                    )
-                dyn_reply = _complete(
-                    "dynamicrag",
-                    {
-                        "model": dyn_model,
-                        "temperature": generation["temperature"],
-                        "max_tokens": generation["max_tokens"],
-                    },
-                    [{"role": "user", "content": "dynamicrag"}],
-                    replies,
-                    client,
-                )
-                methods["dynamicrag"] = dynamicrag_k(dyn_reply, baselines["dynamicrag"], len(docs))
-                if "smoke_selected_k" in baselines["ab_rag"]:
-                    methods["ab_rag"] = ab_rag_k(baselines["ab_rag"], int(baselines["ab_rag"]["smoke_selected_k"]))
-                elif replies is None:
-                    methods["ab_rag"] = ab_rag_k(baselines["ab_rag"], None)
-                else:
-                    methods["ab_rag"] = None
                 budgets.append(
                     {
                         "corpus": corpus["id"],

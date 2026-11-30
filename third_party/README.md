@@ -1,13 +1,7 @@
-# Third-party baselines
+# Third-party code the paper runs
 
-CASK calls these trees for Surprise, TAA-k, AB-RAG, and DynamicRAG. The K estimator does not.
+Surprise and TAA-k load functions from `third_party/taa-k`. That tree is https://github.com/37-ailab/TAA-k at `69dff2557ca0eb4f098cc0f051401b87cfb2a807`, the HEAD in the author's `work_git_heads.tsv`. The parent checkout matches those files. `TAA-k.py` differed only by CRLF.
 
-`pins.lock` records the commit. `scripts/fetch_third_party.sh` clones that commit. The TAA-k Python files and `DynamicRAG/inference.py` are already in this directory so the functions the runners imported can load without a clone. AB-RAG is not vendored. Its loop imports FAISS and sentence-transformers, and a real call needs the clone.
+Adaptive-k is https://github.com/megagonlabs/adaptive-k-retrieval at `fc86f12d7786cc68e7bd21885457c06e07c7a38c`. `retriever.py` is that commit. The pipeline does not import it. `src/cask/baselines.py` follows `find_threshold_largest_gap` and the buffer in `adaptive_retrieve`, with the paper settings in `configs/baselines.yaml`.
 
-The snapshot did not record which commit was checked out when the paper tables were written. The lock is the default-branch tip at the time this file was added. See `docs/OPEN_QUESTIONS.md`.
-
-DynamicRAG `inference.py` parses command-line arguments and imports vLLM at import time. This repo loads `get_prompt_docs` and `map_function` from that file by compiling those functions only. It does not import the module and it does not download `gasolsun/DynamicRAG-7B` or `gasolsun/DynamicRAG-8B`.
-
-The GitHub license endpoint for DynamicRAG returned 404, so this directory has no LICENSE file. `pins.lock` records Apache-2.0 from the repository metadata the adapter cited. Confirm that license before redistributing the vendored `inference.py`.
-
-AB-RAG's own config uses a 5, 10, 15 passage schedule. The archived adapter used a different schedule and stopped early. The pipeline does not pick one. `configs/baselines.yaml` leaves `ab_rag.schedule` null until you set `upstream` or `project_scale`.
+`scripts/fetch_third_party.sh` clones both commits under `third_party/checkouts/`. The functions are loaded by compiling the named function, because the TAA-k modules import an HTTP client at import time.

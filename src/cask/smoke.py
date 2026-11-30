@@ -142,8 +142,6 @@ def run_smoke(evidence: Path) -> int:
         payload["pipeline_pool"] = 5
         payload["pipeline_k_hat_exceeds_pool"] = all(row["K_hat"] > 5 for row in budgets)
         payload["pipeline_methods"] = sorted(key.removeprefix("K_") for key in budgets[0] if key.startswith("K_"))
-        payload["dynamicrag_weights_loaded"] = False
-        payload["ab_rag_backend"] = "smoke_fixture"
         payload["network_connect_attempts"] = len(guard.attempts)
         payload["openai_imported"] = "openai" in sys.modules
         payload["files_written"] = [str(evidence), str(pipeline_dir)]
@@ -151,8 +149,6 @@ def run_smoke(evidence: Path) -> int:
             "The synthetic passages are not AP News, Podcast, or earnings calls.",
             "Embeddings are a local stub. No model weights were downloaded.",
             "No OpenRouter, Gemini, or reranker request was sent.",
-            "DynamicRAG weights were not loaded. The reply is the fixture string.",
-            "AB-RAG confidence was not computed. The fixture supplies smoke_selected_k.",
             "Shipped CSVs in results/paper were not recomputed.",
             "A K_hat above 350 only shows that the estimator itself did not apply the evaluation pool.",
             "A pipeline K_hat above 5 only shows that the smoke pool is applied by executed_k, after the estimator.",

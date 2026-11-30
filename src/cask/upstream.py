@@ -1,8 +1,7 @@
 """Load functions from pinned third-party files without importing those modules.
 
-TAA-k modules import HTTP clients at import time. DynamicRAG inference.py
-imports vLLM and parses argv at import time. Compiling the named function or
-class keeps those side effects out of this process.
+TAA-k modules import HTTP clients at import time. Compiling the named function
+or class keeps those side effects out of this process.
 """
 
 from __future__ import annotations
@@ -15,8 +14,7 @@ from cask.paths import repo_root
 
 PINS = {
     "taa-k": repo_root() / "third_party" / "taa-k",
-    "dynamicrag": repo_root() / "third_party" / "DynamicRAG" / "inference.py",
-    "ab-rag": repo_root() / "third_party" / "checkouts" / "ab-rag",
+    "adaptive-k": repo_root() / "third_party" / "adaptive-k-retrieval" / "retriever.py",
 }
 
 

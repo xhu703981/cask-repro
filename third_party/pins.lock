@@ -1,10 +1,9 @@
-# Checkout commits for baselines whose internals this repo does not reimplement.
-# scripts/fetch_third_party.sh clones these commits under third_party/checkouts/.
-# The TAA-k Python sources and DynamicRAG/inference.py are also vendored so a
-# machine without network can load the functions the paper runners called.
-# The working snapshot did not record the commit that was on disk. These are
-# the default-branch tips retrieved when this reproduction repo was built.
+# Checkout commits for the code the paper runs.
 
+# TAA-k and Surprise: github.com/37-ailab/TAA-k
+# The author's local HEAD in work_git_heads.tsv is this commit.
+# The parent checkout's TAA-k.py matches this tree after newline normalization.
+# No content patch.
 taa-k:
   url: https://github.com/37-ailab/TAA-k
   commit: 69dff2557ca0eb4f098cc0f051401b87cfb2a807
@@ -15,16 +14,15 @@ taa-k:
     - TAA-k.py
     - surprise.py
 
-ab-rag:
-  url: https://github.com/AnshKamthan/adaptive-budgeted-rag
-  commit: ca197d0a518ae7da44f1d7c9aeb30475ff7a0068
-  date: 2026-07-21
-  license: MIT
-  entry: experiments/04_adaptive_loop.py
-
-dynamicrag:
-  url: https://github.com/GasolSun36/DynamicRAG
-  commit: be08b2a93bea37c7b1ae6b589348cde5ee8b5c1e
-  date: 2025-09-28
-  license: Apache-2.0
-  entry: inference.py
+# Adaptive-k: github.com/megagonlabs/adaptive-k-retrieval
+# work_git_heads.tsv records this commit. The parent zip did not include the
+# tree, so retriever.py is the upstream file at this commit and there is no
+# local patch. The pipeline runs the numpy form of find_threshold_largest_gap
+# and retrieve_more. See third_party/adaptive-k-retrieval/NOTE.md.
+adaptive-k:
+  url: https://github.com/megagonlabs/adaptive-k-retrieval
+  commit: fc86f12d7786cc68e7bd21885457c06e07c7a38c
+  date: 2025-09-15
+  license: BSD-3-Clause
+  files_called:
+    - adaptive-k-retrieval/retriever.py

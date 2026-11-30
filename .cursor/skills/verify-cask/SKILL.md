@@ -75,7 +75,7 @@ Exit code 2 is the expected result. `results/runs/should_not_write.csv` must not
 
 Keep these files:
 
-- `docs/verification/smoke_evidence.json`. Smoke writes this content. Required fields: `k_hat_exceeds_350` true, `pipeline_queries` 2, `pipeline_k_hat_exceeds_pool` true, `network_connect_attempts` 0, `openai_imported` false, `dynamicrag_weights_loaded` false, `stub_max_tokens` null, `evaluation_pool_applied_inside_estimator` false.
+- `docs/verification/smoke_evidence.json`. Smoke writes this content. Required fields: `k_hat_exceeds_350` true, `pipeline_queries` 2, `pipeline_k_hat_exceeds_pool` true, `network_connect_attempts` 0, `openai_imported` false, `stub_max_tokens` null, `evaluation_pool_applied_inside_estimator` false.
 - `docs/verification/command_log.txt`. stdout of doctor, unit tests, smoke, the pipeline dry-run, estimate, plan, and show.
 
 Confirm the dry-run by observation, not by the flag name:
@@ -94,7 +94,7 @@ What a green run does not prove:
 - It does not download embeddings or `text_units.parquet`.
 - `k_hat_exceeds_350` only shows that the synthetic formula call did not apply the 350-candidate pool.
 - `pipeline_k_hat_exceeds_pool` only shows that the eight-passage stub applied the pool of 5 in `executed_k`, after `estimate_k`.
-- The smoke chain uses fixture replies. It does not load DynamicRAG weights and it does not run the AB-RAG loop.
+- The smoke replies are fixture strings for generation, self-route, and the judge.
 
 ## Cleanup
 

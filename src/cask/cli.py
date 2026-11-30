@@ -23,7 +23,7 @@ def _doctor() -> int:
         "configs/primary_pipeline.yaml",
         "third_party/taa-k/surprise.py",
         "third_party/taa-k/TAA-k.py",
-        "third_party/DynamicRAG/inference.py",
+        "third_party/adaptive-k-retrieval/retriever.py",
     ):
         if not (root / rel).is_file():
             missing.append(rel)

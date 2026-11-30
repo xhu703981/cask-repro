@@ -10,9 +10,11 @@ These files are the working snapshot that was not promoted to the reproduction e
 
 The original Python runners. Imports and output paths were pointed at this repo root. Windows absolute paths were removed. A script that used to require the directory name `residual_k3_workspace` no longer checks that name.
 
+`compute_ab_rag_k.py`, `compute_dynamicrag_k.py`, and `llm_k_baseline.py` are historical. They are not part of the seven baselines in the manuscript. `compute_dynamicrag_k.py` is a budget-only stub and does not load weights. `nfcorpus_ir.py` is the same status: NFCorpus is not in the manuscript, and its tables are in `archive/not_in_paper/17_nfcorpus/`.
+
 Many of these scripts still clip K at 300, cut judge inputs at 12000 characters, or pass `max_tokens=8192`. Those literals are listed in `docs/CAPS_AUDIT.md`. They were left in place so a rerun can still match the historical calls. They are not defaults of `src/cask`.
 
-`third_party/taa-k`, `third_party/ab-rag`, and `third_party/DynamicRAG` are not in this snapshot. Surprise, TAA-k, AB-RAG, and DynamicRAG adapters import them.
+`third_party/taa-k` is the TAA-k commit `69dff2557ca0eb4f098cc0f051401b87cfb2a807`. `third_party/adaptive-k-retrieval/retriever.py` is megagonlabs/adaptive-k-retrieval at `fc86f12d7786cc68e7bd21885457c06e07c7a38c`.
 
 ## paper_drafts
 

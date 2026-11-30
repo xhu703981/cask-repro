@@ -106,6 +106,22 @@ class PipelineTests(unittest.TestCase):
         self.assertEqual(k, 3)
         self.assertAlmostEqual(gap, 7.0)
 
+    def test_ect_chunker_merges_or_drops_the_short_tail(self) -> None:
+        from cask.corpus import chunk_text
+
+        def encode(text: str) -> list[int]:
+            return [ord(char) for char in text]
+
+        def decode(ids: list[int]) -> str:
+            return "".join(chr(item) for item in ids)
+
+        # 12 tokens, window 5, min_keep 3: windows of 5, 5, 2. The tail of 2
+        # does not fit onto the previous window of 5, so it is dropped.
+        pieces = chunk_text("abcdefghijkl", encode=encode, decode=decode, window_tokens=5, min_keep=3)
+        self.assertEqual(pieces, ["abcde", "fghij"])
+        short = chunk_text("ab", encode=encode, decode=decode, window_tokens=5, min_keep=3)
+        self.assertEqual(short, ["ab"])
+
 
 if __name__ == "__main__":
     unittest.main()

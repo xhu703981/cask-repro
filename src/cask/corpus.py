@@ -74,6 +74,54 @@ def token_windows(
     return windows
 
 
+def chunk_text(
+    text: str,
+    *,
+    encode,
+    decode,
+    window_tokens: int,
+    min_keep: int,
+) -> list[str]:
+    """ECT-QA chunker from the parent script ingest_mhrag_ect.py lines 23-50.
+
+    encode and decode are the tokenizer pair. The script uses tiktoken
+    cl100k_base. A tail shorter than min_keep is merged into the previous
+    chunk when the merge still fits in window_tokens, and dropped otherwise.
+    A document that is itself shorter than min_keep is kept.
+    """
+    if window_tokens < 1 or min_keep < 1:
+        raise ValueError("window_tokens and min_keep must be positive")
+    text = (text or "").strip()
+    if not text:
+        return []
+    ids = list(encode(text))
+    if len(ids) <= window_tokens:
+        return [text]
+    chunks = [decode(ids[i : i + window_tokens]) for i in range(0, len(ids), window_tokens)]
+
+    def n_tokens(value: str) -> int:
+        return len(list(encode(value or "")))
+
+    if len(chunks) >= 2 and n_tokens(chunks[-1]) < min_keep:
+        merged = chunks[-2] + chunks[-1]
+        if n_tokens(merged) <= window_tokens:
+            chunks = chunks[:-2] + [merged]
+        else:
+            chunks = chunks[:-1]
+    out: list[str] = []
+    for piece in chunks:
+        count = n_tokens(piece)
+        if count >= min_keep:
+            out.append(piece)
+        elif out:
+            candidate = out[-1] + piece
+            if n_tokens(candidate) <= window_tokens:
+                out[-1] = candidate
+        elif count > 0:
+            out.append(piece)
+    return out
+
+
 def load_queries(path: Path, id_field: str, text_field: str) -> list[dict]:
     rows = json.loads(path.read_text(encoding="utf-8"))
     if not isinstance(rows, list):

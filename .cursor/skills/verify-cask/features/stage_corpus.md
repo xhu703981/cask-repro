@@ -19,4 +19,4 @@ The text names each corpus, each query pack, and each sentence map as present or
 
 ## Gotchas
 
-The AP News and Podcast tokenizer is `unknown`. The stage prints the recipe and does not rebuild chunks. `sentence_doc_map` for ECT-QA is null in the config. No script in this tree writes those maps. Historical loaders live in `archive/legacy_scripts/` and are not imported.
+Earnings calls use tiktoken `cl100k_base`, a 600-token window, no overlap, and a tail under 100 tokens merged or dropped (`chunk_text` in `src/cask/corpus.py`, from the parent script `ingest_mhrag_ect.py` lines 14-16 and 23-50). AP News and Podcast are 600/100 in the manuscript line 163. Their encoding is not named. See `docs/OPEN_QUESTIONS.md`. `sentence_doc_map` for earnings calls is null.

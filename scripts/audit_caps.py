@@ -45,17 +45,15 @@ def disposition(rel: str, kind: str, text: str) -> str:
             return "CLI default None. The caller must pass the path or the flag."
         if "default=" in text:
             return "CLI store_true or optional flag. It does not set K, temperature, or max_tokens."
-        if "1e-" in text:
-            return "Comment or message only. src/cask does not substitute this floor."
-        if any(token in text for token in ("300", "350", "8192", "12000", "3800000", "120000")):
-            return "Read from config or named in a message. Not a function default. See configs/ and docs/OPEN_QUESTIONS.md."
+        if any(token in text for token in ("8192", "12000", "3800000", "3_800_000")):
+            return "Kept by author decision, matches original runs."
         return "Package source. The estimator is src/cask/method.py."
     if "1e-12" in text or "1e-10" in text:
         return "Author decision. Floor remains in the archived script. src/cask raises instead."
-    if "12000" in text:
-        return "Author decision. Judge text is cut to 12000 characters in the archived runner. The pipeline reads judge_answer_char_limit from configs/evaluation.yaml."
-    if "8192" in text or "max_tokens" in text:
-        return "Author decision. Archived call uses this output limit. configs/generation.yaml sets max_tokens to null. configs/generation_script.yaml sets 8192 for the runner that produced the paper."
+    if any(token in text for token in ("8192", "12000", "3800000", "3_800_000")):
+        return "Kept by author decision, matches original runs."
+    if "max_tokens" in text:
+        return "Author decision. Archived call uses this output limit. The author kept 8192 for the paper generator. Other max_tokens values stay in the archived script."
     if "3037" in text or "N_REF" in text:
         return "Kept as an explicit legacy config. configs/experiments/00_published_budgets.yaml sets n_ref to 3037. The paper formula does not use it. The archived script still has the literal."
     if "cap800" in text or "_cap800" in text:
@@ -104,7 +102,7 @@ def main() -> None:
         "- The main-experiment pool of 350, fixed K of 10, 100, and 300, self-route 10 and 300, Surprise `p=0.1`, and the hybrid weights are written out in `configs/baselines.yaml` and `configs/primary_pipeline.yaml`.",
         "- `n_ref: 3037` is only in `configs/experiments/00_published_budgets.yaml`.",
         "- Floors `1e-10` and `1e-12` stay in `archive/legacy_scripts` and inside the pinned files under `third_party/`. `src/cask` raises on a zero row and a zero sigma. It does not substitute those floors.",
-        "- `max_tokens` 8192 and the 12000-character judge cut are explicit in `configs/generation_script.yaml` and `configs/evaluation.yaml`. `configs/generation.yaml` leaves `max_tokens` null because the manuscript does not state a cap.",
+        "- `max_tokens` 8192, the 12000-character judge cut, and the 3800000-character context cut are kept by author decision, matches original runs. They are explicit in `configs/generation_script.yaml` and `configs/evaluation.yaml`. `configs/generation.yaml` leaves `max_tokens` null because the manuscript does not state a cap.",
         "- A 300 clip on Taguchi, Surprise, and TAA-k is `k_clip` in `configs/baselines.yaml`. The paper says the estimator cap of 300 was removed. Whether those baselines should still clip is an open question.",
         "- Numbers inside `third_party/` are the pinned upstream sources. `src/cask` loads the named functions. It does not rewrite them.",
         "",

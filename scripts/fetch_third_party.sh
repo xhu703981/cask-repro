@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Clone the pinned baseline checkouts. Does not download model weights.
+# Clone the pinned TAA-k and Adaptive-k commits. Does not download model weights.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 fetch() {
@@ -17,5 +17,4 @@ fetch() {
   echo "${name}: ${commit}"
 }
 fetch taa-k https://github.com/37-ailab/TAA-k 69dff2557ca0eb4f098cc0f051401b87cfb2a807
-fetch ab-rag https://github.com/AnshKamthan/adaptive-budgeted-rag ca197d0a518ae7da44f1d7c9aeb30475ff7a0068
-fetch DynamicRAG https://github.com/GasolSun36/DynamicRAG be08b2a93bea37c7b1ae6b589348cde5ee8b5c1e
+fetch adaptive-k https://github.com/megagonlabs/adaptive-k-retrieval fc86f12d7786cc68e7bd21885457c06e07c7a38c

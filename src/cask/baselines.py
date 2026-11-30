@@ -1,10 +1,10 @@
-"""Budget selectors used beside CASK.
+"""The seven budgets the paper compares with CASK.
 
-Adaptive-k is the largest-gap rule in compute_taguchi_k.py, which is the rule
-the paper appendix describes. Surprise and TAA-k call the pinned TAA-k
-functions. Self-route uses the route prompt and parse_route from
-self_route_adapter.py. LLM-K uses the prompt in configs/prompts/llm_k.txt.
-AB-RAG and DynamicRAG do not get a local reimplementation of their loops.
+Adaptive-k is the largest gap in the top 90 percent, then a buffer of 5.
+That is find_threshold_largest_gap and retrieve_more in
+third_party/adaptive-k-retrieval/retriever.py. Surprise and TAA-k call the
+pinned TAA-k functions. Self-route uses the route prompt and parse_route
+from self_route_adapter.py. Fixed budgets are 10, 100, and 300.
 """
 
 from __future__ import annotations
@@ -16,7 +16,6 @@ from pathlib import Path
 import numpy as np
 
 from cask.config import load_yaml
-from cask.method import executed_k
 from cask.paths import repo_root
 from cask.upstream import load_class, load_function
 
@@ -31,9 +30,6 @@ def load_baselines(path: Path | None = None) -> dict:
         "surprise",
         "self_route",
         "fixed_k",
-        "llm_k",
-        "ab_rag",
-        "dynamicrag",
     ):
         if key not in cfg:
             raise ValueError(f"{path} is missing {key}")
@@ -50,7 +46,12 @@ def apply_bounds(raw: int, spec: dict) -> int:
 
 
 def largest_gap_k(sorted_scores: np.ndarray, spec: dict) -> tuple[int, int, float]:
-    """Largest adjacent gap, then add retrieve_more. From compute_taguchi_k.py."""
+    """Largest adjacent gap, then add retrieve_more.
+
+    Numpy form of retriever.py find_threshold_largest_gap (the argmin of the
+    first difference inside the head) and adaptive_retrieve, which keeps
+    every index through threshold + retrieve_more.
+    """
     for key in ("ignore_extreme", "ignore_extreme_tail", "retrieve_more"):
         if key not in spec:
             raise ValueError(f"adaptive_k is missing {key}")
@@ -169,72 +170,6 @@ def self_route_k(reply: str, spec: dict) -> int:
     return int(spec["escalate_k"] if escalated else spec["seed_k"])
 
 
-def llm_k(reply: str, evaluation_pool: int) -> int:
-    match = re.search(r"\d+", reply or "")
-    if not match:
-        raise ValueError("LLM-K reply did not contain an integer")
-    raw = int(match.group())
-    if raw < 1:
-        raise ValueError("LLM-K reply is below 1")
-    return executed_k(raw, evaluation_pool)
-
-
-def dynamicrag_prompt(query: str, docs: list[dict]) -> list[dict]:
-    path = repo_root() / "third_party" / "DynamicRAG" / "inference.py"
-    function = load_function(path, "get_prompt_docs", {})
-    return function(query, docs)
-
-
-def dynamicrag_ids(reply: str) -> list[int]:
-    path = repo_root() / "third_party" / "DynamicRAG" / "inference.py"
-    function = load_function(path, "map_function", {"re": re})
-    parsed = function([reply])
-    return [int(item) for item in parsed[0]]
-
-
-def dynamicrag_k(reply: str, spec: dict, n_docs: int) -> int:
-    if spec.get("selected_model") in (None, ""):
-        raise ValueError(
-            "dynamicrag.selected_model is null. The stub names gasolsun/DynamicRAG-7B and "
-            "gasolsun/DynamicRAG-8B and does not choose one."
-        )
-    ids = [item for item in dynamicrag_ids(reply) if 1 <= item <= n_docs]
-    return apply_bounds(len(set(ids)) if ids else 0, spec)
-
-
-def ab_rag_status(spec: dict) -> str:
-    checkout = repo_root() / "third_party" / "checkouts" / "ab-rag" / "experiments" / "04_adaptive_loop.py"
-    schedule = spec.get("schedule")
-    lines = [
-        f"ab_rag.schedule: {schedule}",
-        f"ab_rag checkout: {'present' if checkout.is_file() else 'MISSING'} {checkout.relative_to(repo_root())}",
-        "ab_rag entry: experiments/04_adaptive_loop.py",
-        "ab_rag does not reimplement confidence. A real run imports the checkout.",
-    ]
-    return "\n".join(lines)
-
-
-def ab_rag_k(spec: dict, smoke_selected_k: int | None) -> int:
-    if smoke_selected_k is not None:
-        return int(smoke_selected_k)
-    if spec.get("schedule") in (None, ""):
-        raise ValueError(
-            "ab_rag.schedule is null. Set upstream to use the cloned CONFIG, or project_scale "
-            "to use the archived adapter schedule. This process does not choose."
-        )
-    checkout = repo_root() / "third_party" / "checkouts" / "ab-rag"
-    if not (checkout / "experiments" / "04_adaptive_loop.py").is_file():
-        raise FileNotFoundError(
-            "AB-RAG checkout is missing. Run scripts/fetch_third_party.sh. "
-            "The confidence loop is not reimplemented here."
-        )
-    raise RuntimeError(
-        "AB-RAG checkout is present, and this runner still does not call 04_adaptive_loop.py. "
-        "That script expects its own corpus, FAISS index, and generator. "
-        "Wire that entry rather than a local confidence formula."
-    )
-
-
 def describe(cfg: dict) -> str:
     lines = [
         "stage: baselines",
@@ -251,12 +186,6 @@ def describe(cfg: dict) -> str:
         "upstream=third_party/taa-k/surprise.py".format(**cfg["surprise"]),
         "self_route: seed_k={seed_k} escalate_k={escalate_k} route_max_tokens={route_max_tokens} "
         "route_max_context_chars={route_max_context_chars} prompt_file={prompt_file}".format(**cfg["self_route"]),
-        "llm_k: model={model} temperature={temperature} max_tokens={max_tokens} prompt_file={prompt_file}".format(
-            **cfg["llm_k"]
-        ),
-        "dynamicrag: models={models} selected_model={selected_model} candidate_pool={candidate_pool} "
-        "k_min={k_min} k_clip={k_clip}".format(**cfg["dynamicrag"]),
-        ab_rag_status(cfg["ab_rag"]),
         "network_calls: no",
         "files_written: none",
     ]
