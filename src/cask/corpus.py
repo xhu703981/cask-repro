@@ -1,9 +1,9 @@
 """Load the passage tables, query packs, and sentence maps the runners used.
 
-The paper retrieval reads text_units.parquet. No script in this snapshot builds
-those tables. configs/corpora.yaml records the chunk recipe from the
-2026-09-27 protocol. token_windows implements the stated token rule when the
-caller supplies token ids. It does not guess a tokenizer.
+Paper retrieval reads data/<corpus>/text_units.parquet. AP News and Podcast
+rows are the GraphRAG / BenchmarkQED distribution. This stage does not
+rechunk them. Earnings-call rows are the cl100k_base ingest. AutoQ's
+o200k_base 600/100 cut is question generation and is not applied here.
 """
 
 from __future__ import annotations
@@ -34,7 +34,47 @@ def load_corpus_config(path: Path | None = None) -> dict:
     for column in ("text", "document_id", "n_tokens"):
         if column not in units["columns"]:
             raise ValueError(f"units.columns must name {column}")
+    _check_recipes(cfg)
     return cfg
+
+
+def _check_recipes(cfg: dict) -> None:
+    recipes = cfg["chunk_recipe"]
+    required = (
+        "producer",
+        "tokenizer",
+        "window_tokens",
+        "overlap_tokens",
+        "rebuild_in_this_repo",
+        "upstream",
+        "evidence",
+    )
+    for corpus in cfg["corpora"]:
+        recipe = recipes.get(corpus["id"])
+        if recipe is None:
+            raise ValueError(f"chunk_recipe is missing {corpus['id']}")
+        missing = [key for key in required if key not in recipe]
+        if missing:
+            raise ValueError(f"chunk_recipe.{corpus['id']} is missing {missing}")
+        producer = recipe["producer"]
+        if producer == "graph_rag_distribution":
+            if recipe["tokenizer"] is not None or recipe["rebuild_in_this_repo"]:
+                raise ValueError(f"{corpus['id']} is an upstream parquet. This stage does not rechunk it.")
+            if recipe["window_tokens"] != 600 or recipe["overlap_tokens"] != 100:
+                raise ValueError(f"{corpus['id']} passage window must stay 600 with overlap 100")
+        elif producer == "ingest_mhrag_ect":
+            if recipe["tokenizer"] != "cl100k_base" or recipe["overlap_tokens"] != 0:
+                raise ValueError("ect retrieval passages use cl100k_base with no overlap")
+            if not recipe["rebuild_in_this_repo"]:
+                raise ValueError("ect retrieval passages are built by the ingest recipe")
+        elif producer != "fixture":
+            raise ValueError(f"unknown chunk producer {producer}")
+        autoq = recipe.get("autoq_internal")
+        if autoq is not None:
+            if autoq.get("applies_to") != "question_generation":
+                raise ValueError(f"{corpus['id']} autoq_internal is not the retrieval cut")
+            if autoq.get("tokenizer") == recipe["tokenizer"] and recipe["tokenizer"] is not None:
+                raise ValueError(f"{corpus['id']} AutoQ encoding must stay separate from the passage tokenizer")
 
 
 def token_windows(
@@ -179,13 +219,20 @@ def describe(cfg: dict, root: Path) -> str:
         path = root / rel
         lines.append(f"units {corpus['id']}: {'present' if path.is_file() else 'MISSING'} {rel}")
         recipe = cfg["chunk_recipe"][corpus["id"]]
+        tokenizer = "null" if recipe["tokenizer"] is None else recipe["tokenizer"]
+        rebuild = "yes" if recipe["rebuild_in_this_repo"] else "no"
         lines.append(
-            "recipe {id}: tokenizer={tokenizer} window_tokens={window_tokens} overlap_tokens={overlap_tokens}".format(
-                id=corpus["id"], **{k: recipe[k] for k in ("tokenizer", "window_tokens", "overlap_tokens")}
-            )
+            f"recipe {corpus['id']}: producer={recipe['producer']} tokenizer={tokenizer} "
+            f"window_tokens={recipe['window_tokens']} overlap_tokens={recipe['overlap_tokens']} rebuild={rebuild}"
         )
-        if recipe["tokenizer"] == "unknown":
-            lines.append(f"chunk_rebuild {corpus['id']}: not run, tokenizer is unknown")
+        lines.append(f"upstream {corpus['id']}: {recipe['upstream']}")
+        autoq = recipe.get("autoq_internal")
+        if autoq is not None:
+            lines.append(
+                f"autoq_not_passages {corpus['id']}: tokenizer={autoq['tokenizer']} "
+                f"window_tokens={autoq['window_tokens']} overlap_tokens={autoq['overlap_tokens']} "
+                f"applies_to={autoq['applies_to']} role={autoq['role']}"
+            )
     q = cfg["queries"]
     lines.append(f"queries: {q['root']} id_field={q['id_field']} text_field={q['text_field']}")
     for corpus in cfg["corpora"]:

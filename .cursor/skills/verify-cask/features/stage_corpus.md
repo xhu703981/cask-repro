@@ -3,7 +3,7 @@
 ## Sub-features
 
 - Load each corpus's passage table, query packs, and sentence map.
-- Record the chunk recipe. When the tokenizer is unknown, leave the passage table unchanged.
+- Record which cut produced the retrieval passages, and which cut is only AutoQ question generation.
 
 ## How to get to it (user POV)
 
@@ -19,4 +19,4 @@ The text names each corpus, each query pack, and each sentence map as present or
 
 ## Gotchas
 
-Earnings calls use tiktoken `cl100k_base`, a 600-token window, no overlap, and a tail under 100 tokens merged or dropped (`chunk_text` in `src/cask/corpus.py`, from the parent script `ingest_mhrag_ect.py` lines 14-16 and 23-50). AP News and Podcast are 600/100 in the manuscript line 163. Their encoding is not named. See `docs/OPEN_QUESTIONS.md`. `sentence_doc_map` for earnings calls is null.
+AP News and Podcast retrieval rows are the GraphRAG / BenchmarkQED `text_units.parquet` files (600-token windows, 100-token overlap). This stage reads them and does not rechunk them. The GraphRAG package version is not in this tree. Podcast `settings_autoq_*.yaml` lines 1-4 set `o200k_base` 600/100 for a diagnostic question run. AP News has no `settings_autoq.yaml`. Earnings-call retrieval rows use tiktoken `cl100k_base`, window 600, no overlap, tails under 100 tokens merged or dropped (`chunk_text`, from `ingest_mhrag_ect.py` lines 14-16 and 23-50). `benchmarkqed/ect_qa/settings_autoq.yaml` lines 1-4 are AutoQ's internal cut for questions. `sentence_doc_map` for earnings calls is null.

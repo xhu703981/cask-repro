@@ -6,7 +6,17 @@
 
 2. Large artifacts are not hosted. Datasets are third-party and come from their original sources. Embeddings are regenerable with the pipeline. `ARTIFACTS.md` says so. The download column stays empty.
 
-3. Earnings-call chunks use tiktoken `cl100k_base`, window 600, no overlap, tails under 100 tokens merged when the merge still fits and dropped otherwise. Evidence: parent `scripts/ingest_mhrag_ect.py` lines 14-16 and 23-50, and `paper_cask/main_revised.tex` line 163 for the window rule. `src/cask/corpus.py` `chunk_text` follows that function. The script does not pin a tiktoken version.
+3. The retrieval passages are the three `text_units.parquet` files, and they match manuscript line 163 and Table `tab:corpora` (lines 172-174: AP News 3,037/1,397, Podcast 1,829/60, earnings calls 3,148/480).
+
+   AP News and Podcast are the GraphRAG / BenchmarkQED tables, used as distributed. `benchmarkqed/ap_news/EXPERIMENT_RECORD.md` lines 8-10 and `benchmarkqed/podcast/EXPERIMENT_RECORD.md` lines 9-10 say the project read those parquet files under the 600-token window and 100-token overlap convention. The same counts are in `archive/residual_k3/docs/EXPERIMENT_PROTOCOL_mainline.md` lines 19-20. This repo has no GraphRAG package version and no indexer settings (the podcast record line 10 says the old `FROZEN_CONFIG.md` was deleted). `configs/corpora.yaml` marks both `producer: graph_rag_distribution` and `rebuild_in_this_repo: false`. The corpus stage reads the files. It does not rechunk them. Podcast `n_tokens` in the record are median 618, min 125, max 623, total 1,116,090, and line 9 says that counter differs slightly from cl100k. AP News `n_tokens` in the record are median 600, min 102, max 600, total 1,480,648. The parquet files are not in this clone, so those counts are the record's, not a fresh read.
+
+   AP News has `benchmarkqed/ap_news/settings_pairwise.yaml` and no `settings_autoq.yaml`. Its queries come from an existing AutoQ CSV sampled by `benchmarkqed/01_setup.py` (record line 19, protocol line 29). That file is not in this repo and not in the attached parent zip `cask_ref_8a27.zip`, so a claim about its lines 187-189 was not checked. The records cite it as the query sampler.
+
+   Podcast `settings_autoq_full.yaml` and `settings_autoq_pilot.yaml` lines 1-4 set `o200k_base`, chunk size 600, overlap 100. Record line 21 says that AutoQ run is diagnostic and is not the main table. The settings point at an existing `text_units.csv`.
+
+   Earnings-call retrieval passages are tiktoken `cl100k_base`, window 600, no overlap, tails under 100 tokens merged when the merge still fits and dropped otherwise. `benchmarkqed/ect_qa/EXPERIMENT_RECORD.md` lines 9-11 and 110 name `data/ect_qa/text_units.parquet` and `ingest_mhrag_ect.py`. The parent script lines 14-16, 23-50, and 151 match that. `src/cask/corpus.py` `chunk_text` follows the function. The script does not pin a tiktoken version, and the raw transcripts are not in this clone.
+
+   The earnings-call AutoQ settings are a different cut. `benchmarkqed/ect_qa/settings_autoq.yaml` lines 1-4 set `o200k_base`, chunk size 600, overlap 100. Record line 20 and protocol line 31 say AutoQ applies that cut internally while generating questions from `benchmarkqed/ect_qa/input/text_units.csv`. Parent `prep_autoq_new_corpora.py` line 18 writes the same block, and lines 57-66 export the already built parquet to that CSV. Manuscript line 163 describes the cl100k ingest, which is the table retrieval reads.
 
 4. TAA-k is https://github.com/37-ailab/TAA-k at `69dff2557ca0eb4f098cc0f051401b87cfb2a807` (`work_git_heads.tsv`). The parent checkout matches the vendored files. `TAA-k.py` differed only by CRLF, so there is no content patch.
 
@@ -32,22 +42,16 @@
 
 6. Surprise and TAA-k adapters clip K to `[1, 300]` after the pool. The appendix describes the rules and the 350 pool, and says the estimator cap of 300 was removed from CASK. `k_clip: 300` remains explicit for those baselines. Should a rerun drop it?
 
-7. AP News and Podcast chunk encoding is not named. Candidates:
-   - Manuscript line 163: 600-token chunks with 100-token overlap, distributed with GraphRAG and BenchmarkQED. No encoding name.
-   - Protocol `archive/residual_k3/docs/EXPERIMENT_PROTOCOL_mainline.md` lines 19-20: the same 600/100 recipe. AP News `n_tokens` median and max are 600. Podcast median 618 and max 623, which the protocol says differs slightly from cl100k.
-   - Parent `scripts/prep_autoq_new_corpora.py` line 18 sets AutoQ `encoding.model_name` to `o200k_base` with chunk size 600 and overlap 100. Protocol line 31 says that setting is AutoQ's internal cut for question generation, not the passage table.
-   - No AP News or Podcast chunker is in the parent `scripts/` directory. `configs/corpora.yaml` leaves their tokenizer as `unknown`.
+7. `sentence_doc_map.json` has no writer in the tree or in the parent scripts.
 
-8. `sentence_doc_map.json` has no writer in the tree or in the parent scripts.
+8. The early protocol says one Podcast query has no residual answer, so some answer-quality comparisons have 359 rows. The shipped CASK tables have 360 rows. Confirm the missing query was filled before those tables.
 
-9. The early protocol says one Podcast query has no residual answer, so some answer-quality comparisons have 359 rows. The shipped CASK tables have 360 rows. Confirm the missing query was filled before those tables.
+9. Jina embeddings are in the manifest and are excluded by `archive/paper_drafts/EXPERIMENT_DECISIONS.md`. The paper's four encoders are GTE, BGE-M3, gte-multilingual-base, and Qwen3 (Table `tab:emb`). e5 is in the old script's model dict and is not in that table.
 
-10. Jina embeddings are in the manifest and are excluded by `archive/paper_drafts/EXPERIMENT_DECISIONS.md`. The paper's four encoders are GTE, BGE-M3, gte-multilingual-base, and Qwen3 (Table `tab:emb`). e5 is in the old script's model dict and is not in that table.
+10. `paper_cask/main_revised.tex` is the manuscript in this tree. `results/paper/CLAUDE_PAPER_HANDOFF.md` still names `paper_cask/main.tex`.
 
-11. `paper_cask/main_revised.tex` is the manuscript in this tree. `results/paper/CLAUDE_PAPER_HANDOFF.md` still names `paper_cask/main.tex`.
+11. `hybrid_no_reranker_full.py` did not pin rank-bm25. `requirements.txt` pins `rank-bm25==0.2.2`.
 
-12. `hybrid_no_reranker_full.py` did not pin rank-bm25. `requirements.txt` pins `rank-bm25==0.2.2`.
+12. The old embedding loader called `torch.cuda.set_per_process_memory_fraction(0.7)`. That machine cap is not in `src/cask`. CUDA half precision and the GTE v1.5 RoPE rebuild are.
 
-13. The old embedding loader called `torch.cuda.set_per_process_memory_fraction(0.7)`. That machine cap is not in `src/cask`. CUDA half precision and the GTE v1.5 RoPE rebuild are.
-
-14. The evaluate stage writes `retrieval_summary.csv`. The shipped directory `results/paper/02_retrieval_metrics/` contains `ir_f1_significance.csv`, `k_oracle_alignment.csv`, `paired_f1_deltas.csv`, and `summary.csv`. `overwrite_shipped` is false, so a run does not replace them.
+13. The evaluate stage writes `retrieval_summary.csv`. The shipped directory `results/paper/02_retrieval_metrics/` contains `ir_f1_significance.csv`, `k_oracle_alignment.csv`, `paired_f1_deltas.csv`, and `summary.csv`. `overwrite_shipped` is false, so a run does not replace them.

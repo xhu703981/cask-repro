@@ -29,24 +29,25 @@ test_hybrid_ranks_are_one_based (test_pipeline.PipelineTests.test_hybrid_ranks_a
 test_largest_gap_uses_the_config (test_pipeline.PipelineTests.test_largest_gap_uses_the_config) ... ok
 test_missing_primary_inputs_exit_2 (test_pipeline.PipelineTests.test_missing_primary_inputs_exit_2) ... ok
 test_primary_dry_run_names_every_stage_and_model (test_pipeline.PipelineTests.test_primary_dry_run_names_every_stage_and_model) ... ok
+test_retrieval_passages_are_not_the_autoq_cut (test_pipeline.PipelineTests.test_retrieval_passages_are_not_the_autoq_cut) ... ok
 test_smoke_pipeline_resumes (test_pipeline.PipelineTests.test_smoke_pipeline_resumes) ... ok
 test_sources_do_not_import_archive (test_pipeline.PipelineTests.test_sources_do_not_import_archive) ... ok
 
 ----------------------------------------------------------------------
-Ran 20 tests in 0.538s
+Ran 21 tests in 0.572s
 
 OK
 queries: 2
 matrices_written: 3
-analysis: /tmp/tmptnxgunao/run/paper_analysis
+analysis: /tmp/tmpgmo0bmfj/run/paper_analysis
 network_calls: no
 === smoke ===
 queries: 2
 matrices_written: 3
-analysis: /tmp/cask-verify-Dj5E/pipeline/paper_analysis
+analysis: /tmp/cask-verify-TJqp/pipeline/paper_analysis
 network_calls: no
 {"k_hat": 560, "k_hat_exceeds_350": true, "pipeline_queries": 2, "pipeline_k_hat": [19, 19], "network_connect_attempts": 0, "openai_imported": false}
-wrote /tmp/cask-verify-Dj5E/smoke_evidence.json
+wrote /tmp/cask-verify-TJqp/smoke_evidence.json
 === pipeline dry-run ===
 pipeline
 config: configs/primary_pipeline.yaml
@@ -60,13 +61,16 @@ stage: corpus
 network_calls: no
 units_format: parquet
 units ap_news: MISSING data/ap_news/text_units.parquet
-recipe ap_news: tokenizer=unknown window_tokens=600 overlap_tokens=100
-chunk_rebuild ap_news: not run, tokenizer is unknown
+recipe ap_news: producer=graph_rag_distribution tokenizer=null window_tokens=600 overlap_tokens=100 rebuild=no
+upstream ap_news: Obtain data/ap_news/text_units.parquet from the GraphRAG / BenchmarkQED distribution. This stage reads that file.
 units podcast: MISSING data/podcast/text_units.parquet
-recipe podcast: tokenizer=unknown window_tokens=600 overlap_tokens=100
-chunk_rebuild podcast: not run, tokenizer is unknown
+recipe podcast: producer=graph_rag_distribution tokenizer=null window_tokens=600 overlap_tokens=100 rebuild=no
+upstream podcast: Obtain data/podcast/text_units.parquet from the GraphRAG / BenchmarkQED distribution. This stage reads that file.
+autoq_not_passages podcast: tokenizer=o200k_base window_tokens=600 overlap_tokens=100 applies_to=question_generation role=diagnostic
 units ect_qa: MISSING data/ect_qa/text_units.parquet
-recipe ect_qa: tokenizer=cl100k_base window_tokens=600 overlap_tokens=0
+recipe ect_qa: producer=ingest_mhrag_ect tokenizer=cl100k_base window_tokens=600 overlap_tokens=0 rebuild=yes
+upstream ect_qa: Build data/ect_qa/text_units.parquet with tiktoken cl100k_base, window 600, no overlap, tails under 100 tokens merged when the merge still fits. Parent script ingest_mhrag_ect.py lines 14-16, 23-50, and 151. chunk_text in src/cask/corpus.py follows that function. The raw transcripts are not in this clone.
+autoq_not_passages ect_qa: tokenizer=o200k_base window_tokens=600 overlap_tokens=100 applies_to=question_generation role=main_queries
 queries: benchmarkqed id_field=id text_field=text
 queries ap_news data_local: present benchmarkqed/ap_news/queries/data_local.json
 queries ap_news activity_local: present benchmarkqed/ap_news/queries/activity_local.json
@@ -210,13 +214,16 @@ stage: corpus
 network_calls: no
 units_format: parquet
 units ap_news: MISSING data/ap_news/text_units.parquet
-recipe ap_news: tokenizer=unknown window_tokens=600 overlap_tokens=100
-chunk_rebuild ap_news: not run, tokenizer is unknown
+recipe ap_news: producer=graph_rag_distribution tokenizer=null window_tokens=600 overlap_tokens=100 rebuild=no
+upstream ap_news: Obtain data/ap_news/text_units.parquet from the GraphRAG / BenchmarkQED distribution. This stage reads that file.
 units podcast: MISSING data/podcast/text_units.parquet
-recipe podcast: tokenizer=unknown window_tokens=600 overlap_tokens=100
-chunk_rebuild podcast: not run, tokenizer is unknown
+recipe podcast: producer=graph_rag_distribution tokenizer=null window_tokens=600 overlap_tokens=100 rebuild=no
+upstream podcast: Obtain data/podcast/text_units.parquet from the GraphRAG / BenchmarkQED distribution. This stage reads that file.
+autoq_not_passages podcast: tokenizer=o200k_base window_tokens=600 overlap_tokens=100 applies_to=question_generation role=diagnostic
 units ect_qa: MISSING data/ect_qa/text_units.parquet
-recipe ect_qa: tokenizer=cl100k_base window_tokens=600 overlap_tokens=0
+recipe ect_qa: producer=ingest_mhrag_ect tokenizer=cl100k_base window_tokens=600 overlap_tokens=0 rebuild=yes
+upstream ect_qa: Build data/ect_qa/text_units.parquet with tiktoken cl100k_base, window 600, no overlap, tails under 100 tokens merged when the merge still fits. Parent script ingest_mhrag_ect.py lines 14-16, 23-50, and 151. chunk_text in src/cask/corpus.py follows that function. The raw transcripts are not in this clone.
+autoq_not_passages ect_qa: tokenizer=o200k_base window_tokens=600 overlap_tokens=100 applies_to=question_generation role=main_queries
 queries: benchmarkqed id_field=id text_field=text
 queries ap_news data_local: present benchmarkqed/ap_news/queries/data_local.json
 queries ap_news activity_local: present benchmarkqed/ap_news/queries/activity_local.json

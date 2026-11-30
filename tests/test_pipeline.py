@@ -14,6 +14,7 @@ import numpy as np
 
 from cask.baselines import largest_gap_k
 from cask.cli import main
+from cask.corpus import describe, load_corpus_config
 from cask.paths import repo_root
 from cask.pipeline import run_pipeline
 from cask.retrieve import hybrid_order
@@ -121,6 +122,33 @@ class PipelineTests(unittest.TestCase):
         self.assertEqual(pieces, ["abcde", "fghij"])
         short = chunk_text("ab", encode=encode, decode=decode, window_tokens=5, min_keep=3)
         self.assertEqual(short, ["ab"])
+
+    def test_retrieval_passages_are_not_the_autoq_cut(self) -> None:
+        cfg = load_corpus_config(ROOT / "configs" / "corpora.yaml")
+        recipes = cfg["chunk_recipe"]
+        for corpus_id in ("ap_news", "podcast"):
+            recipe = recipes[corpus_id]
+            self.assertEqual(recipe["producer"], "graph_rag_distribution")
+            self.assertIsNone(recipe["tokenizer"])
+            self.assertEqual(recipe["window_tokens"], 600)
+            self.assertEqual(recipe["overlap_tokens"], 100)
+            self.assertFalse(recipe["rebuild_in_this_repo"])
+        self.assertFalse((ROOT / "benchmarkqed" / "ap_news" / "settings_autoq.yaml").exists())
+        podcast_autoq = recipes["podcast"]["autoq_internal"]
+        self.assertEqual(podcast_autoq["tokenizer"], "o200k_base")
+        self.assertEqual(podcast_autoq["applies_to"], "question_generation")
+        self.assertEqual(podcast_autoq["role"], "diagnostic")
+        ect = recipes["ect_qa"]
+        self.assertEqual(ect["producer"], "ingest_mhrag_ect")
+        self.assertEqual(ect["tokenizer"], "cl100k_base")
+        self.assertEqual(ect["overlap_tokens"], 0)
+        self.assertEqual(ect["autoq_internal"]["tokenizer"], "o200k_base")
+        self.assertEqual(ect["autoq_internal"]["applies_to"], "question_generation")
+        text = describe(cfg, ROOT)
+        self.assertIn("producer=graph_rag_distribution", text)
+        self.assertIn("rebuild=no", text)
+        self.assertIn("autoq_not_passages ect_qa: tokenizer=o200k_base", text)
+        self.assertIn("applies_to=question_generation", text)
 
 
 if __name__ == "__main__":

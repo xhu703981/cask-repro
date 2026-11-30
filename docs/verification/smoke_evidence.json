@@ -18,8 +18,8 @@
   "generation_temperature": 0,
   "generation_max_tokens_in_config": null,
   "files_written": [
-    "/tmp/cask-verify-Dj5E/smoke_evidence.json",
-    "/tmp/cask-verify-Dj5E/pipeline"
+    "/tmp/cask-verify-TJqp/smoke_evidence.json",
+    "/tmp/cask-verify-TJqp/pipeline"
   ],
   "does_not_prove": [
     "The synthetic passages are not AP News, Podcast, or earnings calls.",

@@ -22,9 +22,12 @@ sentence_doc_map:
   synthetic: configs/fixtures/smoke/sentence_doc_map.json
 chunk_recipe:
   synthetic:
-    tokenizer: unknown
+    producer: fixture
+    tokenizer: null
     window_tokens: 600
     overlap_tokens: 0
     short_tail_tokens: null
     short_tail_policy: null
-    source: "In-memory fixture. Not a paper corpus."
+    rebuild_in_this_repo: false
+    upstream: "In-memory fixture. Not a paper corpus."
+    evidence: "configs/fixtures/smoke/corpora.yaml"
